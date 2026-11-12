@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>MegaGlass Project | Extension privacy</title>
+<main><h1>MegaGlass Project extension privacy</h1>
+<p>MegaGlass Project helps employees associate Gmail messages with projects in the company directory.</p>
+<h2>In Gmail</h2>
+<p>The extension checks the signed-in account and sender. For the connected mailbox it processes draft content, signatures, quoted text, project references and Gmail message identifiers in the browser to display the Project row, recover selections and validate supported send actions.</p>
+<p>In the Gmail editor it detects reply, forward, project selection and send actions, including the send keyboard shortcut. It uses these events locally to identify the relevant message and check the selection. It keeps the most recent send action type, check result and blocked attempt count in the open editor for troubleshooting.</p>
+<h2>Data on the device</h2>
+<p>Extension storage in the Chrome profile holds the connected work email, a mailbox hash, device ID, access credential, cached directory and draft project selections. The extension uses a derived draft key for recovery. Draft records are eligible for recovery for up to 90 days and are pruned on writes. Removing the extension clears its local extension storage.</p>
+<h2>Data sent to MegaGlass</h2>
+<p>During connection, the extension sends the one-time code, a hash of the work email, a generated device ID and a device credential to the MegaGlass project service at pms.megaglassdc.com. It uses authenticated requests for the project directory and sends the mailbox hash and the exact source Gmail message ID when looking up an inherited project. It does not upload email bodies, subjects, recipients or attachments to this service. Sending a message through Gmail delivers its visible project reference to the intended recipients.</p>
+<h2>Limited use</h2>
+<p>MegaGlass uses the data handled by this extension to operate and secure its email project reference feature. Its use and transfer of this data follow the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store Limited Use requirements</a>.</p>
+<h2>Questions and access removal</h2>
+<p>Contact your MegaGlass project administrator through your usual company support channel to request access revocation or ask about data handling. Removing a local installation does not erase messages already sent or server-side project assignments.</p>
+</main></html>
