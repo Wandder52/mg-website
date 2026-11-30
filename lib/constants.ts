@@ -416,7 +416,7 @@ export const FOOTER_CONTENT = {
     // },
     {
       name: "LinkedIn",
-      href: "https://linkedin.com/company/megaglass",
+      href: "https://www.linkedin.com/company/mega-glass-llc/",
       icon: "linkedin",
     },
   ],
