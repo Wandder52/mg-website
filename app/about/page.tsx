@@ -43,7 +43,7 @@ export default function AboutPage() {
   return (
     <>
       <Header />
-      <main className="pt-[72px]">
+      <main className="pt-[84px]">
         <section className="bg-mg-mist py-16 md:py-20">
           <Wrap className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
