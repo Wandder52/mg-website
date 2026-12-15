@@ -27,13 +27,14 @@ export function ButtonLink({
 }: {
   href: string;
   children: ReactNode;
-  variant?: "solid" | "outline" | "outline-light";
+  variant?: "solid" | "accent" | "outline" | "outline-light";
   className?: string;
 }) {
   const styles = {
-    solid: "bg-mg-orange text-white hover:bg-mg-orange-dark",
-    outline: "border border-mg-ink text-mg-ink hover:bg-mg-ink hover:text-white",
-    "outline-light": "border border-white/70 text-white hover:bg-white hover:text-mg-ink",
+    solid: "bg-mg-teal text-white hover:bg-mg-orange",
+    accent: "bg-mg-orange text-white hover:bg-mg-orange-dark",
+    outline: "border border-mg-teal text-mg-teal hover:bg-mg-teal hover:text-white",
+    "outline-light": "border border-white/70 text-white hover:border-mg-teal hover:bg-mg-teal",
   }[variant];
   return (
     <Link href={href} className={cn("inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold transition", styles, className)}>
