@@ -1,232 +1,181 @@
 "use client";
 
-import { useState, FormEvent } from "react";
+import { useState, type ChangeEvent, type FormEvent } from "react";
 import Link from "next/link";
-import { CONTACT_CONTENT, SMS_CONSENT } from "@/lib/constants";
+import { SMS_CONSENT } from "@/lib/constants";
 
-const initialFormData = {
+// Form delivery: Web3Forms, same access key as the previous site.
+const WEB3FORMS_KEY = "1c622b54-d498-48ed-ae76-708c3288eecc";
+
+const TOPICS = ["Project inquiry", "Prequalification / references", "Bid invitation", "Careers", "Other"];
+const SOURCES = ["Select (optional)", "General contractor referral", "Search engine", "LinkedIn", "Job site", "Other"];
+
+const initial = {
   name: "",
+  company: "",
   email: "",
   mobilePhone: "",
+  topic: TOPICS[0],
+  source: SOURCES[0],
   message: "",
   smsConsent: false,
 };
 
+const field =
+  "mt-1 block w-full border border-mg-line bg-white px-3 py-3 text-sm text-mg-ink placeholder-gray-400 focus:border-mg-teal focus:outline-none focus:ring-2 focus:ring-mg-teal/20";
+
 export function ContactForm() {
-  const [formData, setFormData] = useState(initialFormData);
-  const [isSubmitted, setIsSubmitted] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [errorMessage, setErrorMessage] = useState("");
+  const [data, setData] = useState(initial);
+  const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
 
-  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+  const onChange = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+    const { name, type, value } = e.target;
+    setData({ ...data, [name]: type === "checkbox" ? (e.target as HTMLInputElement).checked : value });
+  };
+
+  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    setErrorMessage("");
-
+    setSending(true);
+    setError("");
     try {
-      const submittedAt = new Date().toISOString();
-      const formUrl = window.location.href;
-      const formDataToSend = new FormData();
-      formDataToSend.append("access_key", "1c622b54-d498-48ed-ae76-708c3288eecc");
-      formDataToSend.append("subject", "New contact request from Mega Glass website");
-      formDataToSend.append("from_name", "Mega Glass Website");
-      formDataToSend.append("name", formData.name);
-      formDataToSend.append("email", formData.email);
-      formDataToSend.append("Mobile Phone Number", formData.mobilePhone || "Not provided");
-      formDataToSend.append("message", formData.message);
-      formDataToSend.append(
-        "SMS Consent",
-        formData.smsConsent ? "Yes - opted in" : "No - not opted in"
-      );
-      formDataToSend.append("Submission Date and Time", submittedAt);
-      formDataToSend.append("Form URL", formUrl);
-      formDataToSend.append("SMS Consent Text Version", SMS_CONSENT.version);
-      formDataToSend.append("SMS Consent Text", SMS_CONSENT.text);
+      const fd = new FormData();
+      fd.append("access_key", WEB3FORMS_KEY);
+      fd.append("subject", `New ${data.topic.toLowerCase()} from Mega Glass website`);
+      fd.append("from_name", "Mega Glass Website");
+      fd.append("name", data.name);
+      fd.append("Company", data.company || "Not provided");
+      fd.append("email", data.email);
+      fd.append("Mobile Phone Number", data.mobilePhone || "Not provided");
+      fd.append("Topic", data.topic);
+      fd.append("How did you hear about us", data.source === SOURCES[0] ? "Not provided" : data.source);
+      fd.append("message", data.message);
+      fd.append("SMS Consent", data.smsConsent ? "Yes - opted in" : "No - not opted in");
+      fd.append("Submission Date and Time", new Date().toISOString());
+      fd.append("Form URL", window.location.href);
+      fd.append("SMS Consent Text Version", SMS_CONSENT.version);
+      fd.append("SMS Consent Text", SMS_CONSENT.text);
 
-      const response = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        body: formDataToSend,
-      });
-
-      const data = await response.json();
-
-      if (response.ok && data.success) {
-        setIsSubmitted(true);
-        setFormData(initialFormData);
-        setTimeout(() => setIsSubmitted(false), 5000);
+      const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
+      const json = await res.json();
+      if (res.ok && json.success) {
+        setSent(true);
+        setData(initial);
       } else {
-        setErrorMessage(data.message || "We could not send your message. Please try again.");
+        setError(json.message || "We could not send your message. Please try again.");
       }
     } catch {
-      setErrorMessage("Something went wrong. Please try again.");
+      setError("Something went wrong. Please try again.");
     } finally {
-      setIsSubmitting(false);
+      setSending(false);
     }
   };
 
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-  ) => {
-    const { name, type, value } = e.target;
-
-    setFormData({
-      ...formData,
-      [name]:
-        type === "checkbox" ? (e.target as HTMLInputElement).checked : value,
-    });
-  };
+  if (sent) {
+    return (
+      <div className="border border-mg-line bg-mg-mist p-8" role="status" aria-live="polite">
+        <p className="text-lg font-semibold text-mg-ink">Thank you. Your message has been sent.</p>
+        <p className="mt-2 text-sm text-mg-muted">We will get back to you as soon as possible.</p>
+        <button type="button" onClick={() => setSent(false)} className="mt-6 text-sm font-semibold text-mg-teal">
+          Send another message
+        </button>
+      </div>
+    );
+  }
 
   return (
-    <div className="flex flex-col gap-6">
-      {isSubmitted && (
-        <div
-          className="rounded-lg bg-green-50 p-4 text-green-800"
-          role="status"
-          aria-live="polite"
-        >
-          <p className="font-medium">Message sent successfully!</p>
-          <p className="text-sm">We&apos;ll get back to you as soon as possible.</p>
+    <form onSubmit={onSubmit} className="space-y-5">
+      {error && (
+        <div className="bg-red-50 p-4 text-sm text-red-800" role="alert">
+          {error}
         </div>
       )}
-
-      {errorMessage && (
-        <div
-          className="rounded-lg bg-red-50 p-4 text-red-800"
-          role="alert"
-          aria-live="assertive"
-        >
-          {errorMessage}
-        </div>
-      )}
-
-      <form onSubmit={handleSubmit} className="flex flex-col gap-6" noValidate={false}>
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-          <div className="flex flex-col gap-2">
-            <label htmlFor="name" className="text-sm font-medium text-gray-900">
-              {CONTACT_CONTENT.form.nameLabel}
-            </label>
-            <input
-              type="text"
-              id="name"
-              name="name"
-              value={formData.name}
-              onChange={handleChange}
-              placeholder={CONTACT_CONTENT.form.namePlaceholder}
-              className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-mega-teal focus:outline-none focus:ring-2 focus:ring-mega-teal focus:ring-opacity-20"
-              required
-            />
-          </div>
-
-          <div className="flex flex-col gap-2">
-            <label htmlFor="email" className="text-sm font-medium text-gray-900">
-              {CONTACT_CONTENT.form.emailLabel}
-            </label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              value={formData.email}
-              onChange={handleChange}
-              placeholder={CONTACT_CONTENT.form.emailPlaceholder}
-              className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-mega-teal focus:outline-none focus:ring-2 focus:ring-mega-teal focus:ring-opacity-20"
-              required
-            />
-          </div>
-        </div>
-
-        <div className="flex flex-col gap-2">
-          <label htmlFor="mobilePhone" className="text-sm font-medium text-gray-900">
-            {CONTACT_CONTENT.form.mobilePhoneLabel}{" "}
-            <span className="font-normal text-gray-500">(optional)</span>
-          </label>
+      <div className="grid gap-5 sm:grid-cols-2">
+        <label className="text-sm text-mg-ink">
+          Name
+          <input name="name" required value={data.name} onChange={onChange} className={field} autoComplete="name" />
+        </label>
+        <label className="text-sm text-mg-ink">
+          Company
+          <input name="company" value={data.company} onChange={onChange} className={field} autoComplete="organization" />
+        </label>
+        <label className="text-sm text-mg-ink">
+          Email
+          <input type="email" name="email" required value={data.email} onChange={onChange} className={field} autoComplete="email" />
+        </label>
+        <label className="text-sm text-mg-ink">
+          Phone <span className="text-mg-muted">(optional)</span>
           <input
             type="tel"
-            id="mobilePhone"
             name="mobilePhone"
-            value={formData.mobilePhone}
-            onChange={handleChange}
-            placeholder={CONTACT_CONTENT.form.mobilePhonePlaceholder}
+            value={data.mobilePhone}
+            onChange={onChange}
+            className={field}
             autoComplete="tel"
             inputMode="tel"
-            className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-mega-teal focus:outline-none focus:ring-2 focus:ring-mega-teal focus:ring-opacity-20"
           />
-        </div>
+        </label>
+        <label className="text-sm text-mg-ink">
+          Topic
+          <select name="topic" value={data.topic} onChange={onChange} className={field}>
+            {TOPICS.map((t) => (
+              <option key={t}>{t}</option>
+            ))}
+          </select>
+        </label>
+        <label className="text-sm text-mg-ink">
+          How did you hear about us?
+          <select name="source" value={data.source} onChange={onChange} className={field}>
+            {SOURCES.map((t) => (
+              <option key={t}>{t}</option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <label className="block text-sm text-mg-ink">
+        Message
+        <textarea name="message" required rows={6} value={data.message} onChange={onChange} className={field} />
+      </label>
 
-        <div className="flex flex-col gap-2">
-          <label htmlFor="message" className="text-sm font-medium text-gray-900">
-            {CONTACT_CONTENT.form.messageLabel}
-          </label>
-          <textarea
-            id="message"
-            name="message"
-            value={formData.message}
-            onChange={handleChange}
-            placeholder={CONTACT_CONTENT.form.messagePlaceholder}
-            rows={6}
-            className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-3 text-gray-900 placeholder-gray-400 transition-colors focus:border-mega-teal focus:outline-none focus:ring-2 focus:ring-mega-teal focus:ring-opacity-20"
-            required
-          />
-        </div>
+      <div className="flex items-start gap-3 border border-mg-line bg-mg-mist p-4">
+        <input
+          type="checkbox"
+          id="smsConsent"
+          name="smsConsent"
+          checked={data.smsConsent}
+          onChange={onChange}
+          aria-describedby="smsConsentLinks"
+          className="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-mg-teal"
+        />
+        <p className="text-xs leading-5 text-mg-ink/80">
+          <label htmlFor="smsConsent" className="cursor-pointer">
+            By checking this box, I agree to receive conversational and informational text messages from Mega Glass
+            LLC regarding estimates, scheduling, project updates, and customer support. Message frequency varies.
+            Message and data rates may apply. Reply STOP to opt out or HELP for assistance. Consent is not a condition
+            of purchase.
+          </label>{" "}
+          <span id="smsConsentLinks">
+            View our{" "}
+            <Link href="/privacy-policy" className="font-medium text-mg-teal underline underline-offset-2">
+              Privacy Policy
+            </Link>{" "}
+            and{" "}
+            <Link href="/sms-terms" className="font-medium text-mg-teal underline underline-offset-2">
+              SMS Terms and Conditions
+            </Link>
+            .
+          </span>
+        </p>
+      </div>
 
-        <div className="rounded-lg border border-gray-200 bg-gray-50 p-4">
-          <div className="flex items-start gap-3">
-            <input
-              type="checkbox"
-              id="smsConsent"
-              name="smsConsent"
-              checked={formData.smsConsent}
-              onChange={handleChange}
-              aria-describedby="smsConsentLinks"
-              className="mt-1 h-5 w-5 shrink-0 cursor-pointer rounded border-gray-300 text-mega-teal accent-mega-teal focus:ring-2 focus:ring-mega-teal focus:ring-offset-2"
-            />
-            <p className="text-sm leading-6 text-gray-700">
-              <label htmlFor="smsConsent" className="cursor-pointer">
-                By checking this box, I agree to receive conversational and informational
-                text messages from Mega Glass LLC regarding estimates, scheduling,
-                project updates, and customer support. Message frequency varies. Message
-                and data rates may apply. Reply STOP to opt out or HELP for assistance.
-                Consent is not a condition of purchase.
-              </label>{" "}
-              <span id="smsConsentLinks">
-                View our{" "}
-                <Link
-                  href="/privacy-policy"
-                  className="inline-block font-medium text-mega-teal underline underline-offset-2 hover:text-mega-dark-teal"
-                >
-                  Privacy Policy
-                </Link>{" "}
-                and{" "}
-                <Link
-                  href="/sms-terms"
-                  className="inline-block font-medium text-mega-teal underline underline-offset-2 hover:text-mega-dark-teal"
-                >
-                  SMS Terms and Conditions
-                </Link>
-                .
-              </span>
-            </p>
-          </div>
-        </div>
-
-        <div className="flex justify-center">
-          <button
-            type="submit"
-            disabled={isSubmitting}
-            aria-disabled={isSubmitting}
-            className="group flex items-center gap-2 rounded-full bg-mega-teal px-8 py-4 font-medium text-white transition-all duration-300 hover:bg-mega-dark-teal hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60"
-          >
-            {isSubmitting ? "Sending..." : CONTACT_CONTENT.form.submitText}
-            <svg
-              className="h-5 w-5 transition-transform group-hover:translate-x-1"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-            </svg>
-          </button>
-        </div>
-      </form>
-    </div>
+      <button
+        type="submit"
+        disabled={sending}
+        className="bg-mg-teal px-8 py-3.5 text-sm font-semibold text-white hover:bg-mg-teal-dark disabled:opacity-60"
+      >
+        {sending ? "Sending..." : "Send message"}
+      </button>
+    </form>
   );
 }
