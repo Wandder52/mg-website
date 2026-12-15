@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { NAV, SITE } from "@/lib/site";
 import { IS_PREVIEW } from "@/lib/preview";
@@ -10,6 +11,20 @@ import { IS_PREVIEW } from "@/lib/preview";
 export function Header() {
   const [open, setOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const isHome = usePathname() === "/";
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // On the homepage the header sits transparent over the hero photo until the page scrolls.
+  const overlay = isHome && !scrolled && !open;
+  const linkColor = overlay ? "text-white hover:text-white/75" : "text-mg-ink hover:text-mg-teal";
+  const subColor = overlay ? "text-white/80 hover:text-white" : "text-mg-muted hover:text-mg-teal";
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -26,10 +41,10 @@ export function Header() {
           &ldquo;photo pending&rdquo; need approval before launch.
         </div>
       )}
-      <div className="border-b border-mg-line bg-white/95 backdrop-blur">
-        <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className={`transition-colors duration-300 ${overlay ? "border-b border-transparent bg-transparent" : "border-b border-mg-line bg-white/95 backdrop-blur"}`}>
+        <div className="mx-auto flex h-[84px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link href="/" className="flex items-center" aria-label="Mega Glass home">
-            <Image src={SITE.logo} alt="Mega Glass" width={128} height={60} priority className="h-10 w-auto" />
+            <Image src={SITE.logo} alt="Mega Glass" width={128} height={60} priority className={`h-12 w-auto transition ${overlay ? "brightness-0 invert" : ""}`} />
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -37,7 +52,7 @@ export function Header() {
               <div key={g.label} className="group relative">
                 <Link
                   href={g.href}
-                  className="flex items-center gap-1 px-3 py-6 text-[13px] font-medium text-mg-ink hover:text-mg-teal"
+                  className={`flex items-center gap-1 px-3 py-7 text-sm font-medium ${linkColor}`}
                 >
                   {g.label}
                   <ChevronDown className="h-3.5 w-3.5 opacity-60" />
@@ -59,16 +74,16 @@ export function Header() {
               href={SITE.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3 text-[13px] text-mg-muted hover:text-mg-teal"
+              className={`px-3 text-sm ${subColor}`}
             >
               LinkedIn
             </a>
-            <a href={SITE.phoneHref} className="px-3 text-[13px] text-mg-muted hover:text-mg-teal">
+            <a href={SITE.phoneHref} className={`px-3 text-sm ${subColor}`}>
               {SITE.phone}
             </a>
             <Link
               href="/contact"
-              className="ml-2 bg-mg-teal px-5 py-2.5 text-sm font-semibold text-white hover:bg-mg-teal-dark"
+              className="ml-2 bg-mg-orange px-5 py-2.5 text-sm font-semibold text-white hover:bg-mg-orange-dark"
             >
               Contact
             </Link>
@@ -76,7 +91,7 @@ export function Header() {
 
           <button
             type="button"
-            className="p-2 text-mg-ink lg:hidden"
+            className={`p-2 lg:hidden ${overlay ? "text-white" : "text-mg-ink"}`}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen(!open)}
@@ -87,7 +102,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="h-[calc(100vh-72px)] overflow-y-auto border-b border-mg-line bg-white px-4 pb-10 lg:hidden">
+        <div className="h-[calc(100vh-84px)] overflow-y-auto border-b border-mg-line bg-white px-4 pb-10 lg:hidden">
           {NAV.map((g) => (
             <div key={g.label} className="border-b border-mg-line">
               <button
@@ -123,7 +138,7 @@ export function Header() {
             <Link
               href="/contact"
               onClick={() => setOpen(false)}
-              className="mt-2 bg-mg-teal px-5 py-3 text-center font-semibold text-white"
+              className="mt-2 bg-mg-orange px-5 py-3 text-center font-semibold text-white"
             >
               Contact
             </Link>
