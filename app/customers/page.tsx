@@ -13,11 +13,11 @@ export default function CustomersPage() {
   return (
     <>
       <Header />
-      <main className="pt-[72px]">
+      <main className="pt-[84px]">
         <section className="bg-mg-mist py-16 md:py-20">
           <Wrap>
             <Eyebrow>Company / Our customers</Eyebrow>
-            <h1 className="mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">
+            <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">
               Relationships built on expertise.
             </h1>
             <p className="mt-5 max-w-2xl text-mg-muted">
