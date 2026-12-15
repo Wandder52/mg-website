@@ -5,8 +5,7 @@ export const SITE = {
   phoneHref: "tel:+17034454005",
   address: "8466-A Tyco Rd, Vienna, VA 22182",
   city: "Vienna, VA",
-  // TODO: confirm the company LinkedIn page URL
-  linkedin: "https://www.linkedin.com/search/results/companies/?keywords=Mega%20Glass%20LLC",
+  linkedin: "https://www.linkedin.com/company/mega-glass-llc/",
   logo: "/images/mega_glass_logo.png",
 };
 
