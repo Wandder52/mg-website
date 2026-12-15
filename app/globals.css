@@ -184,7 +184,19 @@ html {
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--color-mg-orange);
+  color: var(--color-mg-teal);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Small orange accent mark before section labels */
+.mg-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 1.75rem;
+  height: 2px;
+  background: var(--color-mg-orange);
 }
 
 body {

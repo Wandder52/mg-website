@@ -27,7 +27,7 @@ export default function Home() {
             sizes="100vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0b2d33]/90 via-[#103c43]/55 to-[#103c43]/10" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#103c43]/92 via-[#00676b]/55 to-[#008f95]/15" />
           <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/45 to-transparent" />
           <Wrap className="relative flex min-h-[640px] flex-col justify-center pb-20 pt-36 md:min-h-[760px]">
             <span className="block h-1 w-14 bg-mg-orange" />
@@ -44,7 +44,7 @@ export default function Home() {
               Commercial glazing partner for general contractors across Virginia, Maryland, Washington, DC and beyond.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <ButtonLink href="/projects">View our projects</ButtonLink>
+              <ButtonLink href="/projects" variant="accent">View our projects</ButtonLink>
               <ButtonLink href="/contact" variant="outline-light">Contact us</ButtonLink>
             </div>
             <p className="absolute bottom-6 left-4 text-xs text-white/70 sm:left-6 lg:left-8">
@@ -125,7 +125,7 @@ export default function Home() {
                 <Link
                   key={m}
                   href={`/projects?market=${encodeURIComponent(m)}`}
-                  className="flex min-h-[72px] items-center justify-center bg-mg-teal px-3 text-center text-sm font-semibold text-white hover:bg-mg-teal-dark"
+                  className="flex min-h-[72px] items-center justify-center bg-mg-teal px-3 text-center text-sm font-semibold text-white transition hover:bg-mg-orange"
                 >
                   {m}
                 </Link>
