@@ -14,7 +14,7 @@ export default function CompanyProfilePage() {
   return (
     <>
       <Header />
-      <main className="bg-mg-mist pt-[72px] print:bg-white print:pt-0">
+      <main className="bg-mg-mist pt-[84px] print:bg-white print:pt-0">
         <section className="py-14 md:py-20 print:py-0">
           <Wrap className="max-w-4xl">
             <div className="bg-white p-8 shadow-sm md:p-12 print:p-0 print:shadow-none">
