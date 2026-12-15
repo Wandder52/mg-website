@@ -15,11 +15,11 @@ export default function ProjectsPage() {
   return (
     <>
       <Header />
-      <main className="pt-[72px]">
+      <main className="pt-[84px]">
         <section className="py-16 md:py-20">
           <Wrap>
             <Eyebrow>Portfolio</Eyebrow>
-            <h1 className="mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">Selected commercial work</h1>
+            <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">Selected commercial work</h1>
             <p className="mt-5 max-w-2xl text-mg-muted">
               Explore projects by market. Repeat-client programs are grouped by brand. Select a project to view location,
               general contractor and scope.
