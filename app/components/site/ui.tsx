@@ -13,7 +13,7 @@ export function Eyebrow({ children, className }: { children: ReactNode; classNam
 
 export function H2({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <h2 className={cn("mt-3 text-3xl font-bold tracking-tight text-mg-ink md:text-[42px] md:leading-[1.1]", className)}>
+    <h2 className={cn("mg-hang mt-3 text-3xl font-bold tracking-tight text-mg-ink md:text-[42px] md:leading-[1.1]", className)}>
       {children}
     </h2>
   );
@@ -31,7 +31,7 @@ export function ButtonLink({
   className?: string;
 }) {
   const styles = {
-    solid: "bg-mg-teal text-white hover:bg-mg-teal-dark",
+    solid: "bg-mg-orange text-white hover:bg-mg-orange-dark",
     outline: "border border-mg-ink text-mg-ink hover:bg-mg-ink hover:text-white",
     "outline-light": "border border-white/70 text-white hover:bg-white hover:text-mg-ink",
   }[variant];

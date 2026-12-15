@@ -5,7 +5,7 @@ export function PrintButton() {
     <button
       type="button"
       onClick={() => window.print()}
-      className="bg-mg-teal px-5 py-3 text-sm font-semibold text-white hover:bg-mg-teal-dark"
+      className="bg-mg-orange px-5 py-3 text-sm font-semibold text-white hover:bg-mg-orange-dark"
     >
       Print / save as PDF
     </button>
