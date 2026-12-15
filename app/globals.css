@@ -8,17 +8,19 @@
   --color-mega-yellow: #fdb913;
   --color-mega-teal: #007D82;
   --color-mega-dark-teal: #2c7a7b;
-  --color-mg-teal: #0b7f83;
-  --color-mg-teal-dark: #08666a;
-  --color-mg-ink: #16313a;
-  --color-mg-night: #102a31;
-  --color-mg-deep: #0c1f25;
-  --color-mg-mist: #eef3f3;
-  --color-mg-line: #d7e2e3;
-  --color-mg-muted: #5b6d72;
+  --color-mg-teal: #008f95;
+  --color-mg-teal-dark: #00767b;
+  --color-mg-ink: #103c43;
+  --color-mg-orange: #ff5c14;
+  --color-mg-orange-dark: #e64d08;
+  --color-mg-night: #103c43;
+  --color-mg-deep: #0b2d33;
+  --color-mg-mist: #dce8e8;
+  --color-mg-line: #c9dada;
+  --color-mg-muted: #4f6569;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-mono: var(--font-geist-mono);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -178,17 +180,28 @@ html {
 }
 
 .mg-eyebrow {
-  font-size: 0.72rem;
-  letter-spacing: 0.22em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--color-mg-muted);
+  color: var(--color-mg-orange);
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-mg-ink);
+}
+
+/* Optical alignment: pull big headings so the first letter sits on the grid line */
+.mg-hang {
+  margin-left: -0.05em;
 }
 
 .mg-pending {
   background:
     linear-gradient(115deg, transparent 0 18%, rgba(255,255,255,.55) 18% 19%, transparent 19% 100%),
     linear-gradient(90deg, transparent 0 30%, rgba(120,150,155,.25) 30% 32%, transparent 32% 66%, rgba(120,150,155,.25) 66% 68%, transparent 68%),
-    #dbe6e7;
+    #e6eeee;
 }
 
 @media print {

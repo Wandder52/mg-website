@@ -16,9 +16,9 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="pt-[72px]">
+      <main>
         {/* Hero */}
-        <section className="relative min-h-[620px] overflow-hidden bg-mg-deep text-white md:min-h-[700px]">
+        <section className="relative min-h-[640px] overflow-hidden bg-mg-deep text-white md:min-h-[760px]">
           <Image
             src="/images/work/hero-pinnacle.jpg"
             alt="Pinnacle Towers, McLean, VA: aluminum curtain wall by Mega Glass"
@@ -27,15 +27,20 @@ export default function Home() {
             sizes="100vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/10" />
-          <Wrap className="relative flex min-h-[620px] flex-col justify-center py-20 md:min-h-[700px]">
-            <p className="text-xs uppercase tracking-[0.3em] text-white/80">Design. Supply. Install.</p>
-            <h1 className="mt-5 max-w-3xl text-5xl font-bold leading-[1.02] tracking-tight md:text-7xl">
-              Commercial glazing.
-              <br />
-              Built on expertise.
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0b2d33]/90 via-[#103c43]/55 to-[#103c43]/10" />
+          <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/45 to-transparent" />
+          <Wrap className="relative flex min-h-[640px] flex-col justify-center pb-20 pt-36 md:min-h-[760px]">
+            <span className="block h-1 w-14 bg-mg-orange" />
+            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.3em] text-white/85">
+              Design <span className="mx-2 text-mg-orange">/</span> Supply <span className="mx-2 text-mg-orange">/</span> Install
+            </p>
+            <h1 className="mg-hang mt-5 max-w-4xl text-5xl font-bold leading-[1.02] tracking-tight md:text-[84px]">
+              Commercial glazing
             </h1>
-            <p className="mt-6 max-w-xl text-lg text-white/85">
+            <p className="mg-hang mt-2 max-w-4xl text-4xl font-light leading-[1.08] tracking-tight text-white/90 md:text-[60px]">
+              Built on expertise
+            </p>
+            <p className="mt-7 max-w-xl text-lg text-white/80">
               Commercial glazing partner for general contractors across Virginia, Maryland, Washington, DC and beyond.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
@@ -50,7 +55,7 @@ export default function Home() {
 
         {/* General contractors */}
         <section className="py-20">
-          <Wrap className="text-center">
+          <Wrap>
             <Eyebrow>General contractors</Eyebrow>
             <H2>Relationships built on expertise.</H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
@@ -58,7 +63,7 @@ export default function Home() {
                 <NameTile key={c} name={c} />
               ))}
             </div>
-            <p className="mt-3 text-left text-xs text-mg-muted">
+            <p className="mt-3 text-xs text-mg-muted">
               Contractor logos will be shown once approved.<ToConfirm note="logos pending" />
             </p>
             <div className="mt-8">
