@@ -79,7 +79,7 @@ export default function Home() {
               <div>
                 <Eyebrow>Selected work</Eyebrow>
                 <H2>Selected <span className="text-mg-teal">projects</span></H2>
-                <p className="mt-3 text-mg-muted">Select a project to view location, contractor and scope.</p>
+                <p className="mt-3 text-mg-muted">Select a project to view scope of work, technical highlights and project facts.</p>
               </div>
               <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
             </div>
