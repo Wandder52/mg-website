@@ -80,7 +80,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 </h3>
                 <p className="mt-3 leading-7 text-mg-ink/85">
                   {p.highlights ?? (p.systems ? `Systems: ${p.systems}.` : "Technical details to be added.")}
-                  {!p.highlights && <ToConfirm />}
+                  {(!p.highlights || p.scopeToConfirm || p.highlightsToConfirm) && <ToConfirm />}
                 </p>
               </div>
 
