@@ -81,7 +81,7 @@ export function CtaBand({ id }: { id?: string }) {
   return (
     <section id={id} className="bg-mg-night py-16 text-white md:py-20">
       <Wrap>
-        <h2 className="text-3xl font-bold tracking-tight md:text-5xl">Get to know Mega Glass.</h2>
+        <h2 className="text-3xl font-bold tracking-tight md:text-5xl">Get to know <span className="text-[#3fc1c6]">Mega Glass</span></h2>
         <p className="mt-4 max-w-xl text-white/75">
           Prequalifying Mega Glass, checking references or have a question about a project? We are happy to help.
         </p>
