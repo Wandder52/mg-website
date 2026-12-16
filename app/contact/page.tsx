@@ -18,7 +18,7 @@ export default function ContactPage() {
         <section className="py-16 md:py-24">
           <Wrap className="grid gap-14 lg:grid-cols-[1fr_1.2fr]">
             <div>
-              <h1 className="mg-hang text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">Contact us</h1>
+              <h1 className="mg-hang text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">Contact <span className="text-mg-teal">us</span></h1>
               <p className="mt-6 max-w-md leading-7 text-mg-muted">
                 Prequalifying Mega Glass, checking references or have a question about a project?
               </p>
