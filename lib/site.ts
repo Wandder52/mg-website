@@ -6,7 +6,8 @@ export const SITE = {
   address: "8466-A Tyco Rd, Vienna, VA 22182",
   city: "Vienna, VA",
   linkedin: "https://www.linkedin.com/company/mega-glass-llc/",
-  logo: "/images/mega_glass_logo.png",
+  logo: "/images/brand/logo-color.png",
+  logoWhite: "/images/brand/logo-white.png",
 };
 
 export type NavGroup = { label: string; href: string; items: { label: string; href: string }[] };
