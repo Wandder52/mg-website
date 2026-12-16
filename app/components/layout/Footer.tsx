@@ -1,11 +1,13 @@
 import Link from "next/link";
+import Image from "next/image";
 import { NAV, SITE } from "@/lib/site";
 
 export function Footer() {
   return (
     <footer className="bg-mg-deep text-white/80 mg-noprint">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <p className="text-lg font-semibold text-white">{SITE.name}</p>
+        <Image src={SITE.logoWhite} alt="Mega Glass" width={640} height={315} className="h-14 w-auto" />
+        <p className="mt-5 text-lg font-semibold text-white">{SITE.name}</p>
         <p className="mt-2 text-sm">
           {SITE.tagline} · {SITE.city} ·{" "}
           <a href={SITE.phoneHref} className="hover:text-white">
