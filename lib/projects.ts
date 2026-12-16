@@ -48,6 +48,8 @@ export interface Project {
   glazingArea?: string;
   /** Scope drafted from contract documents, needs confirmation */
   scopeToConfirm?: boolean;
+  /** Highlights drafted from offers, need confirmation */
+  highlightsToConfirm?: boolean;
   photos: { src: string; alt: string }[];
 }
 
@@ -61,6 +63,10 @@ export const PROJECTS: Project[] = [
     states: ["TX"],
     gc: "Remington",
     featured: true,
+    scope: "Digitally printed glass shower enclosures for 303 guest rooms, frameless glass doors on the 9th floor, an aluminum pair of doors, a fire-rated door and mirrors.",
+    highlights: "3/8\" low-iron tempered glass with a white gradient print and polished stainless shower hardware. 1/2\" tempered glass doors with panic hardware and electric strikes for access control.",
+    systems: "Low-iron glass shower enclosures; frameless glass doors",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -73,6 +79,9 @@ export const PROJECTS: Project[] = [
     gc: "Doyle",
     locations: "8 locations",
     featured: true,
+    scope: "Kawneer exterior storefronts and vestibules in black anodized finish, with spandrel glass, column wraps, door lites and restroom mirrors.",
+    systems: "Kawneer 451T, black anodized",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -84,8 +93,10 @@ export const PROJECTS: Project[] = [
     states: ["VA"],
     gc: "Doyle",
     featured: true,
-    scope: "Storefront, glass and glazing, and sliding doors for the Tesla Center.",
+    scope: "Kawneer exterior storefronts with a double entry door, 11 aluminum single doors with hardware, and window sill flashings.",
     scopeToConfirm: true,
+    highlights: "1\" insulated glass with Solarban 60 Low-E coating, clear anodized finish.",
+    systems: "Kawneer storefront, clear anodized",
     photos: [],
   },
   {
@@ -96,6 +107,9 @@ export const PROJECTS: Project[] = [
     location: "Nashville, TN",
     states: ["TN"],
     gc: "Digney York",
+    scope: "ACM panels for the entrance canopy, mirrors on the stair wall and glass stair railings.",
+    systems: "ACM panels; glass stair railings",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -107,6 +121,8 @@ export const PROJECTS: Project[] = [
     states: ["NY"],
     gc: "Doyle",
     locations: "2 locations",
+    scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance.",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -133,7 +149,9 @@ export const PROJECTS: Project[] = [
     gc: "TWC",
     scope:
       "Frameless CRL doors and interior glass walls, plus glass panels, mirrors and metal panels.",
-    systems: "CRL frameless doors, interior glass walls",
+    systems: "Kawneer 1600 curtain wall; CRL Entice and frameless doors",
+    highlights: "Entry in Kawneer 1600 curtain wall with a CRL Entice pair of doors, black anodized, 1\" insulated glass and a metal panel portal inside the entry.",
+    highlightsToConfirm: true,
     photos: [
       { src: "/images/work/gdit-innovation-1.jpg", alt: "GDIT Innovation Center interior glass" },
       { src: "/images/work/gdit-innovation-2.jpg", alt: "GDIT Innovation Center frameless doors" },
@@ -149,7 +167,9 @@ export const PROJECTS: Project[] = [
     gc: "Step 1",
     scope:
       "Dorma sliding doors and office fronts, plus white glass panels for the interior design.",
-    systems: "Dorma sliding doors",
+    systems: "DormaKaba MUTO sliding doors; patch-pivot glass doors",
+    highlights: "1/2\" clear tempered glass fronts for 19 offices and 3 conference rooms, DormaKaba MUTO sliding doors, and a 13'-10\" x 8'-7\" back-painted white glass wall.",
+    highlightsToConfirm: true,
     photos: [
       { src: "/images/work/kw-tysons-1.jpg", alt: "Keller Williams Tysons office fronts" },
       { src: "/images/work/kw-tysons-2.jpg", alt: "Keller Williams Tysons sliding doors" },
@@ -181,6 +201,8 @@ export const PROJECTS: Project[] = [
     scope:
       "Kawneer Trifab storefronts in black anodized finish, exterior doors, vision glass and LED backlit mirrors.",
     systems: "Kawneer Trifab 451T VersaGlaze, black anodized",
+    highlights: "Kawneer Trifab 451T VersaGlaze thermally broken storefronts with Insulpour doors, black anodized. One-way film at the manager's office and Bobrick LED backlit restroom mirrors.",
+    highlightsToConfirm: true,
     photos: [{ src: "/images/work/shake-shack-1.jpg", alt: "Shake Shack storefront" }],
   },
   {
@@ -194,6 +216,8 @@ export const PROJECTS: Project[] = [
     scope:
       "YKK AP storefront windows and doors, and a custom backlit Honey Onyx bar wall.",
     systems: "YKK AP storefront; backlit Honey Onyx bar wall",
+    highlights: "YKK AP YES 45 TU frames in dark bronze anodized finish, backlit Honey Onyx panels, a frameless arched window and arched mirrors. We also installed two NanaWall bi-folding partitions.",
+    highlightsToConfirm: true,
     photos: [
       { src: "/images/work/guapos-1.jpg", alt: "Guapos restaurant storefront" },
       { src: "/images/work/guapos-2.jpg", alt: "Guapos backlit onyx bar wall" },
@@ -209,6 +233,9 @@ export const PROJECTS: Project[] = [
     states: ["VA", "MD"],
     gc: "Morgan-Keller and others",
     locations: "4 locations",
+    scope: "Kawneer exterior and interior vestibule storefronts with wide stile double doors, installation of Pella windows, and removal of the old storefronts.",
+    systems: "Kawneer Trifab 451T",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -220,6 +247,9 @@ export const PROJECTS: Project[] = [
     states: ["VA"],
     gc: "Morgan-Keller",
     locations: "2 locations",
+    scope: "A YKK AP aluminum door matched to the existing storefront, and all-glass interior fronts with glass doors for three offices.",
+    systems: "YKK AP; 1/2\" tempered all-glass fronts",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -231,6 +261,9 @@ export const PROJECTS: Project[] = [
     states: ["MD"],
     gc: "TEEL",
     locations: "2 locations",
+    scope: "YKK AP exterior and interior vestibule storefronts with transoms over the sliding doors, clear anodized, plus Mirropane glass for the office window.",
+    systems: "YKK AP storefront, clear anodized",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -241,8 +274,9 @@ export const PROJECTS: Project[] = [
     location: "Beckley, WV",
     states: ["WV"],
     gc: "Doyle",
-    scope: "Glazing and aluminum storefront, including exterior windows.",
+    scope: "YKK AP exterior transom window and interior vestibule storefront, clear anodized, with 1\" Low-E glass.",
     scopeToConfirm: true,
+    systems: "YKK AP, clear anodized",
     photos: [],
   },
   {
@@ -253,6 +287,8 @@ export const PROJECTS: Project[] = [
     location: "Annapolis, MD",
     states: ["MD"],
     gc: "Chesapeake",
+    scope: "An aluminum storefront entrance door with hardware.",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -263,6 +299,9 @@ export const PROJECTS: Project[] = [
     location: "Chantilly, VA",
     states: ["VA"],
     gc: "Chesapeake",
+    scope: "Kawneer Trifab 450 storefront with three entrance doors, interior glass walls in the sales manager area, five sliding glass doors, custom mirrors and safety marker lines.",
+    systems: "Kawneer Trifab 450; 1/2\" tempered glass sliding doors",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -273,6 +312,10 @@ export const PROJECTS: Project[] = [
     location: "Falls Church, VA",
     states: ["VA"],
     gc: "LF Jennings",
+    scope: "YKK AP exterior and interior storefronts in black anodized finish, 5 exterior and 10 interior doors, and fitness mirrors.",
+    highlights: "YES 60 TU exterior system with 1\" insulated Low-E tempered glass. YES 40 FS interior system with 1/4\" tempered glass. Break metal sill flashings.",
+    systems: "YKK AP YES 60 TU, YES 40 FS",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -283,6 +326,10 @@ export const PROJECTS: Project[] = [
     location: "Aldie, VA",
     states: ["VA"],
     gc: "Hubert",
+    scope: "Kawneer interior and exterior storefronts in dark bronze anodized finish, 9 narrow stile doors, fitness mirrors, and sill and head flashings.",
+    highlights: "Thermally broken exterior doors. 1\" insulated tempered glass with Solarban 60 Low-E; all glass is tempered.",
+    systems: "Kawneer Trifab 450 and 451T",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -293,6 +340,10 @@ export const PROJECTS: Project[] = [
     location: "Haymarket, VA",
     states: ["VA"],
     gc: "Hubert",
+    scope: "Kawneer thermally broken aluminum doors with sidelites and transoms in Classic Bronze, glass vision panels for other doors, and mirrors in the fitness and movement studio.",
+    highlights: "Falcon panic devices and door operators, Norton closers, Schlage ALX locksets.",
+    systems: "Kawneer thermally broken doors, Classic Bronze",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -303,6 +354,10 @@ export const PROJECTS: Project[] = [
     location: "Ashburn, VA",
     states: ["VA"],
     gc: "Morgan-Keller",
+    scope: "YKK AP thermally broken exterior storefronts and interior storefronts in dark bronze anodized finish, with doors and glass vision panels.",
+    highlights: "1\" Low-E insulated glass with grids. The package meets the project energy values (U-factor 0.36, SHGC 0.36).",
+    systems: "YKK AP YES 45 TU, YES 45 FS",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -313,6 +368,9 @@ export const PROJECTS: Project[] = [
     location: "Laurel, MD",
     states: ["MD"],
     gc: "Hubert",
+    scope: "Kawneer storefronts and 7 aluminum doors, 40 operable windows, door vision panels and column covers, all in black anodized finish.",
+    systems: "Kawneer Trifab 451T, black anodized",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -320,9 +378,13 @@ export const PROJECTS: Project[] = [
     name: "FAZ DayCare",
     market: "Childcare & Education",
     status: "Completed",
-    location: "",
-    states: [],
+    location: "McLean, VA",
+    states: ["VA"],
     gc: "Remington",
+    scope: "YKK AP thermally broken storefront windows, an awning window and a double entry door.",
+    highlights: "Bone White painted finish and 1\" tempered Low-E glass. 39 window units, many with operable vents, including clerestory windows.",
+    systems: "YKK AP YES 45 TU, YOW 225 TU, 35D door",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -335,6 +397,9 @@ export const PROJECTS: Project[] = [
     gc: "Weitz",
     scope:
       "Interior glass systems and protective glass guardrails for a new undergraduate residential complex.",
+    highlights: "Frameless guardrails in 9/16\" clear tempered laminated glass with SGP structural interlayer, floor-mounted clamps and a brushed stainless cap rail, 3'-6\" high.",
+    systems: "Frameless glass balustrades",
+    highlightsToConfirm: true,
     photos: [],
   },
   {
@@ -345,6 +410,9 @@ export const PROJECTS: Project[] = [
     location: "Washington, DC",
     states: ["DC"],
     gc: "Remington",
+    scope: "New aluminum storefronts with doors for six retail spaces.",
+    systems: "Aluminum storefront",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -355,6 +423,9 @@ export const PROJECTS: Project[] = [
     location: "Silver Spring, MD",
     states: ["MD"],
     gc: "LF Jennings",
+    scope: "Kawneer exterior storefronts and medium stile doors in 70% PVDF Kynar finish, plus brake metal trims at columns and corners.",
+    systems: "Kawneer Trifab 451T, PVDF Kynar finish",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -375,6 +446,9 @@ export const PROJECTS: Project[] = [
     location: "Lexington Park, MD",
     states: ["MD"],
     gc: "Doyle",
+    scope: "YKK AP thermally broken storefronts and medium stile doors in black anodized finish.",
+    systems: "YKK AP YES 45 TU, 35T doors",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -412,6 +486,10 @@ export const PROJECTS: Project[] = [
     location: "Waldorf, MD",
     states: ["MD"],
     gc: "Doyle",
+    scope: "Kawneer curtain wall and storefront, four aluminum doors, glass for hollow metal doors including fire-protective glass, two transaction windows and privacy film.",
+    highlights: "Clear anodized finish. Insulated Low-E, spandrel and shadow box glass. Welded aluminum box frames with custom powder coat.",
+    systems: "Kawneer 1600 curtain wall, 451T storefront",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -422,6 +500,9 @@ export const PROJECTS: Project[] = [
     location: "Triangle, VA",
     states: ["VA"],
     gc: "Miller Brothers",
+    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window.",
+    systems: "YKK AP YES 45 TU",
+    scopeToConfirm: true,
     photos: [],
   },
   {
