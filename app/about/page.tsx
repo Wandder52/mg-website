@@ -49,7 +49,7 @@ export default function AboutPage() {
             <div>
               <Eyebrow>Company / About us</Eyebrow>
               <h1 className="mt-4 text-4xl font-bold leading-[1.05] tracking-tight text-mg-ink md:text-6xl">
-                International expertise. American experience.
+                International expertise <br /><span className="text-mg-teal">American experience</span>
               </h1>
               <p className="mt-6 max-w-xl leading-7 text-mg-muted">
                 Mega Glass LLC is a commercial glazing contractor based in Vienna, Virginia. We support general contractors
@@ -72,7 +72,7 @@ export default function AboutPage() {
         <section className="py-20">
           <Wrap>
             <Eyebrow>Who we are</Eyebrow>
-            <H2>Commercial glazing, from design to installation.</H2>
+            <H2>Commercial glazing, <span className="text-mg-teal">from design to installation</span></H2>
             <p className="mt-6 max-w-3xl leading-7 text-mg-muted">
               <strong className="text-mg-ink">Bonded commercial glazing contractor.</strong> Mega Glass brings together
               international glazing experience and U.S. commercial project delivery. Based in Vienna, Virginia, we support
@@ -99,7 +99,7 @@ export default function AboutPage() {
           <Wrap className="grid gap-12 md:grid-cols-2">
             <div>
               <Eyebrow>Our story</Eyebrow>
-              <H2>Building a stronger company.</H2>
+              <H2>Building a <span className="text-mg-teal">stronger company</span></H2>
               <p className="mt-5 leading-7 text-mg-muted">
                 Beginning U.S. operations in April 2022, Mega Glass combines the experience of its specialists with a
                 growing portfolio of commercial projects. Our ambition is to develop long-term relationships with general
@@ -108,7 +108,7 @@ export default function AboutPage() {
             </div>
             <div>
               <Eyebrow>Our approach</Eyebrow>
-              <H2>One coordinated team.</H2>
+              <H2>One <span className="text-mg-teal">coordinated team</span></H2>
               <p className="mt-5 leading-7 text-mg-muted">
                 Estimating, engineering, project management and field operations work together to clarify scope and
                 support project delivery.
@@ -117,7 +117,7 @@ export default function AboutPage() {
           </Wrap>
           <Wrap className="mt-16">
             <Eyebrow>Our journey</Eyebrow>
-            <H2>Built on experience. Growing with purpose.</H2>
+            <H2>Built on experience <br /><span className="text-mg-teal">Growing with purpose</span></H2>
             <div className="mt-10 grid gap-6 md:grid-cols-4">
               {JOURNEY.map((j) => (
                 <div key={j.step} className="border-t-2 border-mg-teal bg-white p-5">
@@ -133,7 +133,7 @@ export default function AboutPage() {
         <section className="py-20">
           <Wrap>
             <Eyebrow>Our customers</Eyebrow>
-            <H2>Long-term relationships.</H2>
+            <H2>Long-term <span className="text-mg-teal">relationships</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {KEY_CONTRACTORS.map((c) => (
                 <NameTile key={c} name={c} />
@@ -145,7 +145,7 @@ export default function AboutPage() {
         <section id="team" className="bg-mg-mist py-20">
           <Wrap>
             <Eyebrow>Our people</Eyebrow>
-            <H2>Leadership & core team</H2>
+            <H2>Leadership & <span className="text-mg-teal">core team</span></H2>
             <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {TEAM.map((t) => (
                 <div key={t.name} className="bg-white">
@@ -169,7 +169,7 @@ export default function AboutPage() {
         <section id="values" className="py-20">
           <Wrap>
             <Eyebrow>Our values</Eyebrow>
-            <H2>What drives our work</H2>
+            <H2>What drives <span className="text-mg-teal">our work</span></H2>
             <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {VALUES.map((v) => (
                 <div key={v.title} className="border-t-2 border-mg-teal pt-5">
@@ -226,7 +226,7 @@ export default function AboutPage() {
         <section id="engineering" className="py-20">
           <Wrap>
             <Eyebrow>Design & engineering</Eyebrow>
-            <H2>Engineering that supports the field</H2>
+            <H2>Engineering that <span className="text-mg-teal">supports the field</span></H2>
             <div className="mt-10 grid gap-8 md:grid-cols-3">
               <div>
                 <p className="font-bold text-mg-ink">Shop drawings & submittals</p>
