@@ -18,7 +18,7 @@ export default function CustomersPage() {
           <Wrap>
             <Eyebrow>Company / Our customers</Eyebrow>
             <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">
-              Relationships built on expertise.
+              Relationships <span className="text-mg-teal">built on expertise</span>
             </h1>
             <p className="mt-5 max-w-2xl text-mg-muted">
               General contractors and brands represented in our commercial project portfolio.
@@ -29,7 +29,7 @@ export default function CustomersPage() {
         <section id="contractors" className="py-20">
           <Wrap>
             <Eyebrow>General contractors</Eyebrow>
-            <H2>Selected contractor relationships.</H2>
+            <H2>Selected contractor <span className="text-mg-teal">relationships</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {KEY_CONTRACTORS.map((c) => (
                 <NameTile key={c} name={c} className="min-h-[96px] text-base" />
