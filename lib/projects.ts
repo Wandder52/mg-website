@@ -41,6 +41,13 @@ export interface Project {
   year?: string;
   featured?: boolean;
   scope?: string;
+  /** Technical highlights: systems, special glass, coordination details */
+  highlights?: string;
+  completion?: string;
+  systems?: string;
+  glazingArea?: string;
+  /** Scope drafted from contract documents, needs confirmation */
+  scopeToConfirm?: boolean;
   photos: { src: string; alt: string }[];
 }
 
@@ -77,6 +84,8 @@ export const PROJECTS: Project[] = [
     states: ["VA"],
     gc: "Doyle",
     featured: true,
+    scope: "Storefront, glass and glazing, and sliding doors for the Tesla Center.",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -108,9 +117,10 @@ export const PROJECTS: Project[] = [
     location: "McLean, VA",
     states: ["VA"],
     gc: "TWC",
-    year: "2023",
-    scope:
+      scope:
       "Supply and installation of aluminum curtain wall elevations for the tower facade.",
+    completion: "2023",
+    systems: "Aluminum curtain wall",
     photos: [{ src: "/images/work/pinnacle-towers-1.jpg", alt: "Pinnacle Towers, McLean, VA" }],
   },
   {
@@ -123,6 +133,7 @@ export const PROJECTS: Project[] = [
     gc: "TWC",
     scope:
       "Frameless CRL doors and interior glass walls, plus glass panels, mirrors and metal panels.",
+    systems: "CRL frameless doors, interior glass walls",
     photos: [
       { src: "/images/work/gdit-innovation-1.jpg", alt: "GDIT Innovation Center interior glass" },
       { src: "/images/work/gdit-innovation-2.jpg", alt: "GDIT Innovation Center frameless doors" },
@@ -138,6 +149,7 @@ export const PROJECTS: Project[] = [
     gc: "Step 1",
     scope:
       "Dorma sliding doors and office fronts, plus white glass panels for the interior design.",
+    systems: "Dorma sliding doors",
     photos: [
       { src: "/images/work/kw-tysons-1.jpg", alt: "Keller Williams Tysons office fronts" },
       { src: "/images/work/kw-tysons-2.jpg", alt: "Keller Williams Tysons sliding doors" },
@@ -154,6 +166,7 @@ export const PROJECTS: Project[] = [
     gc: "Herman Stewart",
     scope:
       "YKK AP aluminum storefronts and glass doors, plus large mirrors throughout the gym.",
+    systems: "YKK AP storefronts",
     photos: [{ src: "/images/work/one-life-fitness-1.jpg", alt: "One Life Fitness, Washington, DC" }],
   },
   {
@@ -167,6 +180,7 @@ export const PROJECTS: Project[] = [
     locations: "5 locations",
     scope:
       "Kawneer Trifab storefronts in black anodized finish, exterior doors, vision glass and LED backlit mirrors.",
+    systems: "Kawneer Trifab 451T VersaGlaze, black anodized",
     photos: [{ src: "/images/work/shake-shack-1.jpg", alt: "Shake Shack storefront" }],
   },
   {
@@ -179,6 +193,7 @@ export const PROJECTS: Project[] = [
     gc: "Maizel",
     scope:
       "YKK AP storefront windows and doors, and a custom backlit Honey Onyx bar wall.",
+    systems: "YKK AP storefront; backlit Honey Onyx bar wall",
     photos: [
       { src: "/images/work/guapos-1.jpg", alt: "Guapos restaurant storefront" },
       { src: "/images/work/guapos-2.jpg", alt: "Guapos backlit onyx bar wall" },
@@ -226,6 +241,8 @@ export const PROJECTS: Project[] = [
     location: "Beckley, WV",
     states: ["WV"],
     gc: "Doyle",
+    scope: "Glazing and aluminum storefront, including exterior windows.",
+    scopeToConfirm: true,
     photos: [],
   },
   {
@@ -368,8 +385,9 @@ export const PROJECTS: Project[] = [
     location: "Emmitsburg, MD",
     states: ["MD"],
     gc: "Morgan-Keller",
-    year: "2023",
-    scope: "SAFTI FIRST fire-rated doors for the C-wing renovation.",
+      scope: "SAFTI FIRST fire-rated doors for the C-wing renovation.",
+    completion: "2023",
+    systems: "SAFTI FIRST fire-rated doors",
     photos: [{ src: "/images/work/st-josephs-1.jpg", alt: "St. Joseph's House fire-rated doors" }],
   },
   {
@@ -380,9 +398,10 @@ export const PROJECTS: Project[] = [
     location: "Chantilly, VA",
     states: ["VA"],
     gc: "Uniwest",
-    year: "2023",
-    scope:
+      scope:
       "YKK exterior aluminum windows, glass doors and architectural hardware.",
+    completion: "2023",
+    systems: "YKK exterior aluminum windows and doors",
     photos: [{ src: "/images/work/silver-diner-1.jpg", alt: "Silver Diner, Chantilly, VA" }],
   },
   {
@@ -428,5 +447,5 @@ export const STATE_NAMES: Record<string, string> = {
 };
 
 export function projectMeta(p: Project) {
-  return [p.location, p.year, p.gc ? `GC ${p.gc}` : undefined].filter(Boolean).join(" · ");
+  return [p.location, p.completion, p.gc ? `GC ${p.gc}` : undefined].filter(Boolean).join(" · ");
 }
