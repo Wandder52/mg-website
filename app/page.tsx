@@ -27,7 +27,7 @@ export default function Home() {
             sizes="100vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#103c43]/92 via-[#00676b]/55 to-[#008f95]/15" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0b2d33]/95 via-[#103c43]/75 to-[#008f95]/20" />
           <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/45 to-transparent" />
           <Wrap className="relative flex min-h-[640px] flex-col justify-center pb-20 pt-36 md:min-h-[760px]">
             <span className="block h-1 w-14 bg-mg-orange" />
@@ -37,7 +37,7 @@ export default function Home() {
             <h1 className="mg-hang mt-5 max-w-4xl text-5xl font-bold leading-[1.02] tracking-tight md:text-[84px]">
               Commercial glazing
             </h1>
-            <p className="mg-hang mt-2 max-w-4xl text-4xl font-light leading-[1.08] tracking-tight text-white/90 md:text-[60px]">
+            <p className="mg-hang mt-2 max-w-4xl text-4xl font-medium leading-[1.08] tracking-tight text-[#19a9ae] md:text-[60px]">
               Built on expertise
             </p>
             <p className="mt-7 max-w-xl text-lg text-white/80">
@@ -57,7 +57,7 @@ export default function Home() {
         <section className="py-20">
           <Wrap>
             <Eyebrow>General contractors</Eyebrow>
-            <H2>Relationships built on expertise.</H2>
+            <H2>Relationships <span className="text-mg-teal">built on expertise</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {KEY_CONTRACTORS.map((c) => (
                 <NameTile key={c} name={c} />
@@ -78,7 +78,7 @@ export default function Home() {
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
               <div>
                 <Eyebrow>Selected work</Eyebrow>
-                <H2>Selected projects</H2>
+                <H2>Selected <span className="text-mg-teal">projects</span></H2>
                 <p className="mt-3 text-mg-muted">Select a project to view location, contractor and scope.</p>
               </div>
               <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
@@ -91,7 +91,7 @@ export default function Home() {
         <section id="capabilities" className="py-20">
           <Wrap>
             <Eyebrow>Capabilities</Eyebrow>
-            <H2>Commercial glazing services</H2>
+            <H2>Commercial glazing <span className="text-mg-teal">services</span></H2>
             <div className="mt-12 grid gap-10 md:grid-cols-3">
               {CAPABILITIES.map((c) => (
                 <div key={c.title} className="border-t-2 border-mg-teal pt-5">
@@ -119,7 +119,7 @@ export default function Home() {
         <section id="markets" className="pb-20">
           <Wrap>
             <Eyebrow>Markets</Eyebrow>
-            <H2>Commercial environments.</H2>
+            <H2>Commercial <span className="text-mg-teal">environments</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
               {MARKETS.map((m) => (
                 <Link
@@ -140,9 +140,9 @@ export default function Home() {
             <div>
               <Eyebrow>Who we are</Eyebrow>
               <H2>
-                A growing company.
+                A growing company
                 <br />
-                An experienced team.
+                <span className="text-mg-teal">An experienced team</span>
               </H2>
               <p className="mt-6 max-w-xl leading-7 text-mg-muted">
                 Based in Vienna, Virginia, Mega Glass specializes in commercial glass and aluminum packages. Our team
@@ -167,7 +167,7 @@ export default function Home() {
         <section className="py-20">
           <Wrap>
             <Eyebrow>Our people</Eyebrow>
-            <H2>Meet the core team</H2>
+            <H2>Meet the <span className="text-mg-teal">core team</span></H2>
             <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {TEAM.map((t) => (
                 <div key={t.name} className="border border-mg-line bg-white">
@@ -206,7 +206,7 @@ export default function Home() {
         <section id="footprint" className="bg-mg-mist pb-20 pt-4">
           <Wrap>
             <Eyebrow>Our footprint</Eyebrow>
-            <H2>Based in Virginia. Building beyond.</H2>
+            <H2>Based in Virginia <span className="text-mg-teal">Building beyond</span></H2>
             <p className="mt-4 max-w-2xl text-mg-muted">
               Project experience across 13 states and Washington, DC, including current work. Select a highlighted state
               to explore selected references.
