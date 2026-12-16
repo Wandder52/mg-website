@@ -23,8 +23,8 @@ export function Header() {
 
   // On the homepage the header sits transparent over the hero photo until the page scrolls.
   const overlay = isHome && !scrolled && !open;
-  const linkColor = overlay ? "text-white hover:text-white/75" : "text-mg-ink hover:text-mg-teal";
-  const subColor = overlay ? "text-white/80 hover:text-white" : "text-mg-muted hover:text-mg-teal";
+  const linkColor = "text-mg-ink hover:text-mg-teal";
+  const subColor = "text-mg-muted hover:text-mg-teal";
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -41,10 +41,10 @@ export function Header() {
           &ldquo;photo pending&rdquo; need approval before launch.
         </div>
       )}
-      <div className={`transition-colors duration-300 ${overlay ? "border-b border-transparent bg-transparent" : "border-b border-mg-line bg-white/95 backdrop-blur"}`}>
+      <div className={`transition-colors duration-300 ${overlay ? "border-b border-white/30 bg-white/70 backdrop-blur-md" : "border-b border-mg-line bg-white/95 backdrop-blur"}`}>
         <div className="mx-auto flex h-[84px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link href="/" className="flex items-center" aria-label="Mega Glass home">
-            <Image src={SITE.logo} alt="Mega Glass" width={128} height={60} priority className={`h-12 w-auto transition ${overlay ? "brightness-0 invert" : ""}`} />
+            <Image src={SITE.logo} alt="Mega Glass" width={128} height={60} priority className="h-12 w-auto" />
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -91,7 +91,7 @@ export function Header() {
 
           <button
             type="button"
-            className={`p-2 lg:hidden ${overlay ? "text-white" : "text-mg-ink"}`}
+            className="p-2 text-mg-ink lg:hidden"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen(!open)}
