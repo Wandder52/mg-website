@@ -67,7 +67,13 @@ export const PROJECTS: Project[] = [
     highlights: "3/8\" low-iron tempered glass with a white gradient print and polished stainless shower hardware. 1/2\" tempered glass doors with panic hardware and electric strikes for access control.",
     systems: "Low-iron glass shower enclosures; frameless glass doors",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/dfw-hyatt-1.jpg", alt: "Grand Hyatt DFW, Dallas, TX" },
+      { src: "/images/work/dfw-hyatt-4.jpg", alt: "Frameless glass doors to a conference room" },
+      { src: "/images/work/dfw-hyatt-5.jpg", alt: "Glass doors at a meeting room" },
+      { src: "/images/work/dfw-hyatt-2.jpg", alt: "Glass partition with door" },
+      { src: "/images/work/dfw-hyatt-3.jpg", alt: "Aluminum doors to the pool terrace" },
+    ],
   },
   {
     slug: "academy-sports",
@@ -82,7 +88,12 @@ export const PROJECTS: Project[] = [
     scope: "Kawneer exterior storefronts and vestibules in black anodized finish, with spandrel glass, column wraps, door lites and restroom mirrors.",
     systems: "Kawneer 451T, black anodized",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/academy-1.jpg", alt: "Academy Sports + Outdoors storefront" },
+      { src: "/images/work/academy-4.jpg", alt: "Academy Sports + Outdoors storefront glazing" },
+      { src: "/images/work/academy-3.jpg", alt: "Academy Sports + Outdoors entrance at night" },
+      { src: "/images/work/academy-2.jpg", alt: "Academy Sports + Outdoors store front" },
+    ],
   },
   {
     slug: "tesla",
@@ -97,7 +108,11 @@ export const PROJECTS: Project[] = [
     scopeToConfirm: true,
     highlights: "1\" insulated glass with Solarban 60 Low-E coating, clear anodized finish.",
     systems: "Kawneer storefront, clear anodized",
-    photos: [],
+    photos: [
+      { src: "/images/work/tesla-1.jpg", alt: "Tesla, Haymarket, VA" },
+      { src: "/images/work/tesla-2.jpg", alt: "Tesla, Haymarket, VA: exterior storefront" },
+      { src: "/images/work/tesla-3.jpg", alt: "Tesla service area glass walls" },
+    ],
   },
   {
     slug: "loews-nashville",

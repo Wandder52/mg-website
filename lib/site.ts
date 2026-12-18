@@ -7,6 +7,7 @@ export const SITE = {
   city: "Vienna, VA",
   linkedin: "https://www.linkedin.com/company/mega-glass-llc/",
   logo: "/images/brand/logo-color.png",
+  logoHero: "/images/brand/logo-hero.png",
   logoWhite: "/images/brand/logo-white.png",
 };
 
@@ -114,13 +115,13 @@ export const PROCESS = [
   { title: "Closeout", text: "Review completion and required documentation." },
 ];
 
-export const KEY_CONTRACTORS = [
-  "Doyle",
-  "Morgan-Keller",
-  "Remington Construction",
-  "Hubert Construction",
-  "Digney York",
-  "LF Jennings",
+export const KEY_CONTRACTORS: { name: string; logo?: string; ratio?: number }[] = [
+  { name: "Doyle", logo: "/images/clients/doyle.svg", ratio: 142 / 48 },
+  { name: "Morgan-Keller", logo: "/images/clients/morgan-keller.png", ratio: 449 / 57 },
+  { name: "Remington Construction" },
+  { name: "Hubert Construction", logo: "/images/clients/hubert.png", ratio: 178 / 63 },
+  { name: "Digney York", logo: "/images/clients/digney-york.png", ratio: 107 / 61 },
+  { name: "LF Jennings", logo: "/images/clients/lf-jennings.png", ratio: 245 / 64 },
 ];
 
 export const CONTRACTORS = [
