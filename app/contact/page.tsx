@@ -22,7 +22,7 @@ export default function ContactPage() {
               <p className="mt-6 max-w-md leading-7 text-mg-muted">
                 Prequalifying Mega Glass, checking references or have a question about a project?
               </p>
-              <a href={SITE.phoneHref} className="mt-8 block text-2xl font-bold text-mg-ink hover:text-mg-teal">
+              <a href={SITE.phoneHref} className="mt-8 block text-2xl font-bold text-mg-ink hover:text-mg-orange">
                 {SITE.phone}
               </a>
               <p className="mt-2 text-mg-muted">{SITE.address}</p>
