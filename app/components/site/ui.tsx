@@ -33,11 +33,11 @@ export function ButtonLink({
   const styles = {
     solid: "bg-mg-teal text-white hover:bg-mg-orange",
     accent: "bg-mg-orange text-white hover:bg-mg-orange-dark",
-    outline: "border border-mg-teal text-mg-teal hover:bg-mg-teal hover:text-white",
-    "outline-light": "border border-white/70 text-white hover:border-mg-teal hover:bg-mg-teal",
+    outline: "border border-mg-teal text-mg-teal hover:border-mg-orange hover:bg-mg-orange hover:text-white",
+    "outline-light": "border border-white/70 text-white hover:border-mg-orange hover:bg-mg-orange",
   }[variant];
   return (
-    <Link href={href} className={cn("inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold transition", styles, className)}>
+    <Link href={href} className={cn("inline-flex items-center gap-2 px-6 py-3.5 text-[15px] font-semibold transition duration-200", styles, className)}>
       {children}
     </Link>
   );
@@ -91,5 +91,53 @@ export function CtaBand({ id }: { id?: string }) {
         </div>
       </Wrap>
     </section>
+  );
+}
+
+/** Contractor logo tile. The logo is drawn as a mask, so it can change colour on hover (ink, then orange). */
+export function LogoTile({
+  name,
+  logo,
+  ratio = 3,
+  className,
+}: {
+  name: string;
+  logo?: string;
+  ratio?: number;
+  className?: string;
+}) {
+  const h = ratio > 5 ? 30 : ratio > 3.2 ? 42 : ratio > 2.6 ? 50 : 54;
+  return (
+    <div
+      className={cn(
+        "group flex min-h-[112px] items-center justify-center border border-mg-line bg-white px-5 py-6 transition duration-200 hover:border-mg-orange hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)]",
+        className,
+      )}
+      title={name}
+    >
+      {logo ? (
+        <span
+          role="img"
+          aria-label={name}
+          className="block max-w-full bg-mg-ink transition-colors duration-200 group-hover:bg-mg-orange"
+          style={{
+            height: h,
+            width: Math.round(h * ratio),
+            WebkitMaskImage: `url(${logo})`,
+            maskImage: `url(${logo})`,
+            WebkitMaskSize: "contain",
+            maskSize: "contain",
+            WebkitMaskRepeat: "no-repeat",
+            maskRepeat: "no-repeat",
+            WebkitMaskPosition: "center",
+            maskPosition: "center",
+          }}
+        />
+      ) : (
+        <span className="text-center text-base font-bold uppercase tracking-[0.08em] text-mg-ink transition-colors group-hover:text-mg-orange">
+          {name}
+        </span>
+      )}
+    </div>
   );
 }

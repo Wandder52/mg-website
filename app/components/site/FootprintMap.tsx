@@ -33,8 +33,7 @@ export function FootprintMap() {
                 key={s.id}
                 d={s.d}
                 onClick={on ? () => setState(selected ? "" : s.id) : undefined}
-                className={on ? "cursor-pointer transition-colors" : undefined}
-                fill={selected ? "#08666a" : on ? "#0b7f83" : "#e4eaeb"}
+                className={on ? (selected ? "cursor-pointer fill-[#ff5c14] transition-colors" : "cursor-pointer fill-[#0b7f83] transition-colors duration-200 hover:fill-[#ff5c14]") : "fill-[#e4eaeb]"}
                 stroke="#ffffff"
                 strokeWidth={1}
               >
@@ -61,10 +60,9 @@ export function FootprintMap() {
             cx={DC_POINT.x}
             cy={DC_POINT.y}
             r={7}
-            fill={state === "DC" ? "#08666a" : "#0b7f83"}
             stroke="#fff"
             strokeWidth={2}
-            className="cursor-pointer"
+            className={state === "DC" ? "cursor-pointer fill-[#ff5c14]" : "cursor-pointer fill-[#0b7f83] transition-colors hover:fill-[#ff5c14]"}
             onClick={() => setState(state === "DC" ? "" : "DC")}
           >
             <title>Washington, DC: project experience</title>
@@ -74,7 +72,7 @@ export function FootprintMap() {
           </circle>
         </svg>
         <p className="mt-3 text-xs text-mg-muted">
-          Teal: project footprint · Dark dot: HQ Vienna, VA · Continental U.S.
+          Teal: project footprint · Orange: selected state · Dark dot: HQ Vienna, VA
         </p>
       </div>
 
@@ -85,7 +83,7 @@ export function FootprintMap() {
             <select
               value={state}
               onChange={(e) => setState(e.target.value)}
-              className="mt-1 block w-full border border-mg-line bg-white px-3 py-2.5 text-sm"
+              className="mt-1 block w-full border border-mg-line bg-white px-3 py-2.5 text-sm transition focus:border-mg-orange focus:outline-none hover:border-mg-orange"
             >
               <option value="">All states</option>
               {FOOTPRINT_STATES.map((s) => (
@@ -100,7 +98,7 @@ export function FootprintMap() {
             <select
               value={market}
               onChange={(e) => setMarket(e.target.value as Market | "")}
-              className="mt-1 block w-full border border-mg-line bg-white px-3 py-2.5 text-sm"
+              className="mt-1 block w-full border border-mg-line bg-white px-3 py-2.5 text-sm transition focus:border-mg-orange focus:outline-none hover:border-mg-orange"
             >
               <option value="">All markets</option>
               {MARKETS.map((m) => (
@@ -119,7 +117,7 @@ export function FootprintMap() {
         <ul className="mt-3 max-h-[340px] divide-y divide-mg-line overflow-y-auto border-y border-mg-line">
           {results.map((p) => (
             <li key={p.slug} className="py-3">
-              <p className="text-sm font-semibold text-mg-ink">{p.name}</p>
+              <a href={`/projects/${p.slug}`} className="text-sm font-semibold text-mg-ink transition-colors hover:text-mg-orange">{p.name}</a>
               <p className="text-xs text-mg-muted">
                 {p.market}
                 {p.location ? ` · ${p.location}` : ""}

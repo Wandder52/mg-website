@@ -28,7 +28,7 @@ function ProjectCard({ p }: { p: Project }) {
       <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-mg-teal">
         {p.market} · {p.status}
       </p>
-      <h3 className="mt-1 text-xl font-bold text-mg-ink group-hover:text-mg-teal">{p.name}</h3>
+      <h3 className="mt-1 text-xl font-bold text-mg-ink group-hover:text-mg-orange">{p.name}</h3>
       <p className="mt-1 text-sm text-mg-muted">{projectMeta(p)}</p>
       {p.scope && <p className="mt-2 line-clamp-2 text-sm leading-6 text-mg-ink/80">{p.scope}</p>}
       {p.locations && (
@@ -71,10 +71,10 @@ export function ProjectsGrid({
               aria-selected={market === m}
               onClick={() => setMarket(m)}
               className={cn(
-                "border px-3 py-2 text-xs font-semibold transition",
+                "border px-4 py-2.5 text-sm font-semibold transition duration-200",
                 market === m
-                  ? "border-mg-teal bg-mg-teal text-white"
-                  : "border-mg-line bg-white text-mg-ink hover:border-mg-teal",
+                  ? "border-mg-orange bg-mg-orange text-white"
+                  : "border-mg-line bg-white text-mg-ink hover:border-mg-orange hover:text-mg-orange",
               )}
             >
               {m === "All" ? "All projects" : m}
