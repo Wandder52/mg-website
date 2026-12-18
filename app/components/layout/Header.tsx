@@ -23,8 +23,8 @@ export function Header() {
 
   // On the homepage the header sits transparent over the hero photo until the page scrolls.
   const overlay = isHome && !scrolled && !open;
-  const linkColor = "text-mg-ink hover:text-mg-teal";
-  const subColor = "text-mg-muted hover:text-mg-teal";
+  const linkColor = overlay ? "text-white hover:text-mg-orange" : "text-mg-ink hover:text-mg-orange";
+  const subColor = overlay ? "text-white/80 hover:text-mg-orange" : "text-mg-muted hover:text-mg-orange";
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -41,10 +41,17 @@ export function Header() {
           &ldquo;photo pending&rdquo; need approval before launch.
         </div>
       )}
-      <div className={`transition-colors duration-300 ${overlay ? "border-b border-white/30 bg-white/70 backdrop-blur-md" : "border-b border-mg-line bg-white/95 backdrop-blur"}`}>
-        <div className="mx-auto flex h-[84px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className={`transition-all duration-300 ${overlay ? "border-b border-transparent bg-transparent" : "border-b border-mg-line bg-white/95 shadow-[0_1px_12px_rgba(16,60,67,0.06)] backdrop-blur"}`}>
+        <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 transition-all duration-300 sm:px-6 lg:px-8 ${overlay ? "h-[108px]" : "h-[84px]"}`}>
           <Link href="/" className="flex items-center" aria-label="Mega Glass home">
-            <Image src={SITE.logo} alt="Mega Glass" width={640} height={315} priority className="h-12 w-auto" />
+            <Image
+              src={overlay ? SITE.logoHero : SITE.logo}
+              alt="Mega Glass"
+              width={640}
+              height={315}
+              priority
+              className={`w-auto transition-all duration-300 ${overlay ? "h-16" : "h-12"}`}
+            />
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -52,17 +59,17 @@ export function Header() {
               <div key={g.label} className="group relative">
                 <Link
                   href={g.href}
-                  className={`flex items-center gap-1 px-3 py-7 text-sm font-medium ${linkColor}`}
+                  className={`flex items-center gap-1.5 px-3.5 py-7 text-[15px] font-semibold tracking-tight transition-colors ${linkColor}`}
                 >
                   {g.label}
-                  <ChevronDown className="h-3.5 w-3.5 opacity-60" />
+                  <ChevronDown className="h-4 w-4 opacity-70 transition group-hover:rotate-180" />
                 </Link>
                 <div className="invisible absolute left-0 top-full w-60 border border-mg-line bg-white py-2 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                   {g.items.map((it) => (
                     <Link
                       key={it.label}
                       href={it.href}
-                      className="block px-4 py-2 text-sm text-mg-ink hover:bg-mg-mist hover:text-mg-teal"
+                      className="block border-l-2 border-transparent px-4 py-2.5 text-sm text-mg-ink transition hover:border-mg-orange hover:bg-mg-mist hover:text-mg-orange"
                     >
                       {it.label}
                     </Link>
@@ -74,16 +81,16 @@ export function Header() {
               href={SITE.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className={`px-3 text-sm ${subColor}`}
+              className={`px-3 text-[15px] transition-colors ${subColor}`}
             >
               LinkedIn
             </a>
-            <a href={SITE.phoneHref} className={`px-3 text-sm ${subColor}`}>
+            <a href={SITE.phoneHref} className={`px-3 text-[15px] transition-colors ${subColor}`}>
               {SITE.phone}
             </a>
             <Link
               href="/contact"
-              className="ml-2 bg-mg-orange px-5 py-2.5 text-sm font-semibold text-white hover:bg-mg-orange-dark"
+              className="ml-3 bg-mg-orange px-6 py-3 text-[15px] font-semibold text-white transition hover:bg-mg-orange-dark"
             >
               Contact
             </Link>
@@ -91,7 +98,7 @@ export function Header() {
 
           <button
             type="button"
-            className="p-2 text-mg-ink lg:hidden"
+            className={`p-2 lg:hidden ${overlay ? "text-white" : "text-mg-ink"}`}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen(!open)}
@@ -121,7 +128,7 @@ export function Header() {
                       key={it.label}
                       href={it.href}
                       onClick={() => setOpen(false)}
-                      className="block py-2 pl-3 text-sm text-mg-muted"
+                      className="block py-2 pl-3 text-sm text-mg-muted hover:text-mg-orange"
                     >
                       {it.label}
                     </Link>
