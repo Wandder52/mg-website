@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Header } from "../components/layout/Header";
 import { Footer } from "../components/layout/Footer";
 import { CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap, LogoTile } from "../components/site/ui";
-import { BRANDS, CONTRACTORS, KEY_CONTRACTORS } from "@/lib/site";
+import { BRAND_LOGOS, BRANDS, CONTRACTORS, KEY_CONTRACTORS, MORE_CONTRACTOR_LOGOS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Our Customers | Mega Glass LLC",
@@ -31,7 +31,7 @@ export default function CustomersPage() {
             <Eyebrow>General contractors</Eyebrow>
             <H2>Selected contractor <span className="text-mg-teal">relationships</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-              {KEY_CONTRACTORS.map((c) => (
+              {[...KEY_CONTRACTORS, ...MORE_CONTRACTOR_LOGOS].map((c) => (
                 <LogoTile key={c.name} name={c.name} logo={c.logo} ratio={c.ratio} />
               ))}
             </div>
@@ -46,13 +46,15 @@ export default function CustomersPage() {
         <section id="brands" className="bg-mg-mist py-20">
           <Wrap>
             <Eyebrow>Portfolio</Eyebrow>
-            <H2>
-              Brands represented in our work.
-              <ToConfirm note="logo use to approve" />
-            </H2>
-            <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+            <H2>Brands represented in our work.</H2>
+            <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+              {BRAND_LOGOS.map((b) => (
+                <LogoTile key={b.name} name={b.name} logo={b.logo} ratio={b.ratio} />
+              ))}
+            </div>
+            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {BRANDS.map((b) => (
-                <NameTile key={b} name={b} />
+                <NameTile key={b} name={b} className="min-h-[64px] text-xs font-medium" />
               ))}
             </div>
             <p className="mt-4 text-xs text-mg-muted">
