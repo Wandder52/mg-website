@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Header } from "./components/layout/Header";
 import { Footer } from "./components/layout/Footer";
-import { ButtonLink, CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap } from "./components/site/ui";
+import { ButtonLink, CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap, LogoTile } from "./components/site/ui";
 import { ProjectsGrid } from "./components/site/ProjectsGrid";
 import { FootprintMap } from "./components/site/FootprintMap";
 import { MARKETS, PROJECTS } from "@/lib/projects";
@@ -18,18 +18,18 @@ export default function Home() {
       <Header />
       <main>
         {/* Hero */}
-        <section className="relative min-h-[640px] overflow-hidden bg-mg-deep text-white md:min-h-[760px]">
+        <section className="relative min-h-[680px] overflow-hidden bg-mg-deep text-white md:min-h-[820px]">
           <Image
-            src="/images/work/hero-pinnacle.jpg"
-            alt="Pinnacle Towers, McLean, VA: aluminum curtain wall by Mega Glass"
+            src="/images/work/dfw-hyatt-1.jpg"
+            alt="Grand Hyatt DFW, Dallas, TX"
             fill
             priority
             sizes="100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0b2d33]/95 via-[#103c43]/75 to-[#008f95]/20" />
-          <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/45 to-transparent" />
-          <Wrap className="relative flex min-h-[640px] flex-col justify-center pb-20 pt-36 md:min-h-[760px]">
+          <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-[#0b2d33]/80 to-transparent" />
+          <Wrap className="relative flex min-h-[680px] flex-col justify-center pb-20 pt-40 md:min-h-[820px]">
             <span className="block h-1 w-14 bg-mg-orange" />
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.3em] text-white/85">
               Design <span className="mx-2 text-mg-orange">/</span> Supply <span className="mx-2 text-mg-orange">/</span> Install
@@ -48,7 +48,7 @@ export default function Home() {
               <ButtonLink href="/contact" variant="outline-light">Contact us</ButtonLink>
             </div>
             <p className="absolute bottom-6 left-4 text-xs text-white/70 sm:left-6 lg:left-8">
-              Pinnacle Towers · McLean, VA
+              Grand Hyatt DFW · Dallas, TX
             </p>
           </Wrap>
         </section>
@@ -60,12 +60,9 @@ export default function Home() {
             <H2>Relationships <span className="text-mg-teal">built on expertise</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {KEY_CONTRACTORS.map((c) => (
-                <NameTile key={c} name={c} />
+                <LogoTile key={c.name} name={c.name} logo={c.logo} ratio={c.ratio} />
               ))}
             </div>
-            <p className="mt-3 text-xs text-mg-muted">
-              Contractor logos will be shown once approved.<ToConfirm note="logos pending" />
-            </p>
             <div className="mt-8">
               <ButtonLink href="/customers" variant="outline">Explore our customers →</ButtonLink>
             </div>
