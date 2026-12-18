@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Header } from "../components/layout/Header";
 import { Footer } from "../components/layout/Footer";
-import { CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap } from "../components/site/ui";
+import { CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap, LogoTile } from "../components/site/ui";
 import { BRANDS, CONTRACTORS, KEY_CONTRACTORS } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -32,7 +32,7 @@ export default function CustomersPage() {
             <H2>Selected contractor <span className="text-mg-teal">relationships</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {KEY_CONTRACTORS.map((c) => (
-                <NameTile key={c} name={c} className="min-h-[96px] text-base" />
+                <LogoTile key={c.name} name={c.name} logo={c.logo} ratio={c.ratio} />
               ))}
             </div>
             <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
