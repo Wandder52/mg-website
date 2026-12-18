@@ -152,7 +152,11 @@ export const PROJECTS: Project[] = [
       "Supply and installation of aluminum curtain wall elevations for the tower facade.",
     completion: "2023",
     systems: "Aluminum curtain wall",
-    photos: [{ src: "/images/work/pinnacle-towers-1.jpg", alt: "Pinnacle Towers, McLean, VA" }],
+    photos: [
+      { src: "/images/work/pinnacle-a1.jpg", alt: "Pinnacle Towers, McLean, VA: storefront and interior glass" },
+      { src: "/images/work/pinnacle-a2.jpg", alt: "Pinnacle Towers facade at dusk" },
+      { src: "/images/work/pinnacle-a3.jpg", alt: "Pinnacle Towers: glazed office corner" },
+    ],
   },
   {
     slug: "gdit-innovation-center",
@@ -168,8 +172,9 @@ export const PROJECTS: Project[] = [
     highlights: "Entry in Kawneer 1600 curtain wall with a CRL Entice pair of doors, black anodized, 1\" insulated glass and a metal panel portal inside the entry.",
     highlightsToConfirm: true,
     photos: [
-      { src: "/images/work/gdit-innovation-1.jpg", alt: "GDIT Innovation Center interior glass" },
-      { src: "/images/work/gdit-innovation-2.jpg", alt: "GDIT Innovation Center frameless doors" },
+      { src: "/images/work/gdit-a1.jpg", alt: "GDIT Innovation Center: glass lobby" },
+      { src: "/images/work/gdit-a2.jpg", alt: "GDIT Innovation Center reception" },
+      { src: "/images/work/gdit-a3.jpg", alt: "GDIT Innovation Center: glass hall" },
     ],
   },
   {
@@ -186,9 +191,9 @@ export const PROJECTS: Project[] = [
     highlights: "1/2\" clear tempered glass fronts for 19 offices and 3 conference rooms, DormaKaba MUTO sliding doors, and a 13'-10\" x 8'-7\" back-painted white glass wall.",
     highlightsToConfirm: true,
     photos: [
-      { src: "/images/work/kw-tysons-1.jpg", alt: "Keller Williams Tysons office fronts" },
-      { src: "/images/work/kw-tysons-2.jpg", alt: "Keller Williams Tysons sliding doors" },
-      { src: "/images/work/kw-tysons-3.jpg", alt: "Keller Williams Tysons glass panels" },
+      { src: "/images/work/kw-a1.jpg", alt: "Keller Williams Tysons: glass office fronts" },
+      { src: "/images/work/kw-a2.jpg", alt: "Keller Williams Tysons: waiting area" },
+      { src: "/images/work/kw-a3.jpg", alt: "Upton Place, Tysons, VA" },
     ],
   },
   {
@@ -202,7 +207,10 @@ export const PROJECTS: Project[] = [
     scope:
       "YKK AP aluminum storefronts and glass doors, plus large mirrors throughout the gym.",
     systems: "YKK AP storefronts",
-    photos: [{ src: "/images/work/one-life-fitness-1.jpg", alt: "One Life Fitness, Washington, DC" }],
+    photos: [
+      { src: "/images/work/onelife-a1.jpg", alt: "One Life Fitness reception" },
+      { src: "/images/work/onelife-a2.jpg", alt: "One Life Fitness studio with mirror wall" },
+    ],
   },
   {
     slug: "shake-shack",
@@ -218,7 +226,11 @@ export const PROJECTS: Project[] = [
     systems: "Kawneer Trifab 451T VersaGlaze, black anodized",
     highlights: "Kawneer Trifab 451T VersaGlaze thermally broken storefronts with Insulpour doors, black anodized. One-way film at the manager's office and Bobrick LED backlit restroom mirrors.",
     highlightsToConfirm: true,
-    photos: [{ src: "/images/work/shake-shack-1.jpg", alt: "Shake Shack storefront" }],
+    photos: [
+      { src: "/images/work/shake-a1.jpg", alt: "Shake Shack, Gainesville, VA: storefront" },
+      { src: "/images/work/shake-a2.jpg", alt: "Shake Shack, Bethesda, MD: entrance" },
+      { src: "/images/work/shake-a3.jpg", alt: "Shake Shack, Union Station, Washington, DC" },
+    ],
   },
   {
     slug: "guapos",
@@ -234,9 +246,9 @@ export const PROJECTS: Project[] = [
     highlights: "YKK AP YES 45 TU frames in dark bronze anodized finish, backlit Honey Onyx panels, a frameless arched window and arched mirrors. We also installed two NanaWall bi-folding partitions.",
     highlightsToConfirm: true,
     photos: [
-      { src: "/images/work/guapos-1.jpg", alt: "Guapos restaurant storefront" },
-      { src: "/images/work/guapos-2.jpg", alt: "Guapos backlit onyx bar wall" },
-      { src: "/images/work/guapos-3.jpg", alt: "Guapos interior" },
+      { src: "/images/work/guapos-a1.jpg", alt: "Guapos: entrance and storefront" },
+      { src: "/images/work/guapos-a2.jpg", alt: "Guapos: bar with backlit onyx panels" },
+      { src: "/images/work/guapos-a3.jpg", alt: "Guapos: backlit onyx panels" },
     ],
   },
   {
