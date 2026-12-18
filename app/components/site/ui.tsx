@@ -106,37 +106,21 @@ export function LogoTile({
   ratio?: number;
   className?: string;
 }) {
-  const h = ratio > 5 ? 30 : ratio > 3.2 ? 42 : ratio > 2.6 ? 50 : 54;
+  // Original-colour logos, one tile size for all. Square marks get more height, wide wordmarks more width.
+  const box = ratio < 1.4 ? "max-h-[76px] max-w-[64%]" : ratio < 3 ? "max-h-[58px] max-w-[78%]" : ratio < 6 ? "max-h-[46px] max-w-[84%]" : "max-h-[40px] max-w-[92%]";
   return (
     <div
       className={cn(
-        "group flex min-h-[112px] items-center justify-center border border-mg-line bg-white px-5 py-6 transition duration-200 hover:border-mg-orange hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)]",
+        "flex h-[120px] items-center justify-center border border-mg-line bg-white px-4 transition duration-200 hover:border-mg-teal/40 hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)]",
         className,
       )}
       title={name}
     >
       {logo ? (
-        <span
-          role="img"
-          aria-label={name}
-          className="block max-w-full bg-mg-ink transition-colors duration-200 group-hover:bg-mg-orange"
-          style={{
-            height: h,
-            width: Math.round(h * ratio),
-            WebkitMaskImage: `url(${logo})`,
-            maskImage: `url(${logo})`,
-            WebkitMaskSize: "contain",
-            maskSize: "contain",
-            WebkitMaskRepeat: "no-repeat",
-            maskRepeat: "no-repeat",
-            WebkitMaskPosition: "center",
-            maskPosition: "center",
-          }}
-        />
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={logo} alt={name} loading="lazy" className={cn("h-auto w-auto object-contain", box)} />
       ) : (
-        <span className="text-center text-base font-bold uppercase tracking-[0.08em] text-mg-ink transition-colors group-hover:text-mg-orange">
-          {name}
-        </span>
+        <span className="text-center text-base font-bold uppercase tracking-[0.08em] text-mg-ink">{name}</span>
       )}
     </div>
   );
