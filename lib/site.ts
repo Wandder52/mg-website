@@ -115,27 +115,61 @@ export const PROCESS = [
   { title: "Closeout", text: "Review completion and required documentation." },
 ];
 
-export const KEY_CONTRACTORS: { name: string; logo?: string; ratio?: number }[] = [
-  { name: "Doyle", logo: "/images/clients/doyle.svg", ratio: 142 / 48 },
-  { name: "Morgan-Keller", logo: "/images/clients/morgan-keller.png", ratio: 449 / 57 },
-  { name: "Remington Construction" },
-  { name: "Hubert Construction", logo: "/images/clients/hubert.png", ratio: 178 / 63 },
-  { name: "Digney York", logo: "/images/clients/digney-york.png", ratio: 107 / 61 },
-  { name: "LF Jennings", logo: "/images/clients/lf-jennings.png", ratio: 245 / 64 },
+export type Logo = { name: string; logo: string; ratio: number };
+
+export const KEY_CONTRACTORS: Logo[] = [
+  { name: "Remington Construction", logo: "/images/clients/remington.png", ratio: 3.28 },
+  { name: "Doyle", logo: "/images/clients/doyle.jpg", ratio: 1.0 },
+  { name: "Morgan-Keller", logo: "/images/clients/morgan-keller.png", ratio: 7.89 },
+  { name: "Hubert Construction", logo: "/images/clients/hubert.png", ratio: 2.83 },
+  { name: "Digney York", logo: "/images/clients/digney-york.png", ratio: 1.75 },
+  { name: "LF Jennings", logo: "/images/clients/lf-jennings.png", ratio: 3.85 },
+];
+
+export const MORE_CONTRACTOR_LOGOS: Logo[] = [
+  { name: "James Barb Construction", logo: "/images/clients/barb.png", ratio: 3.6 },
+  { name: "Mazzuca Contracting", logo: "/images/clients/mazzuca.png", ratio: 3.17 },
+  { name: "TEEL Construction", logo: "/images/clients/teel.png", ratio: 2.0 },
+  { name: "TWC Contracting", logo: "/images/clients/twc.png", ratio: 1.88 },
+  { name: "Vericon Construction", logo: "/images/clients/vericon.png", ratio: 1.64 },
+  { name: "Weekes Construction", logo: "/images/clients/weekes.png", ratio: 2.71 },
+  { name: "The Weitz Company", logo: "/images/clients/weitz.png", ratio: 2.14 },
+];
+
+export const BRAND_LOGOS: Logo[] = [
+  { name: "Academy Sports + Outdoors", logo: "/images/brands/academy.png", ratio: 1.34 },
+  { name: "Hyatt", logo: "/images/brands/hyatt.jpg", ratio: 1.0 },
+  { name: "Shake Shack", logo: "/images/brands/shake-shack.png", ratio: 4.44 },
+  { name: "Aldi", logo: "/images/brands/aldi.png", ratio: 0.83 },
+  { name: "Wells Fargo", logo: "/images/brands/wells-fargo.jpg", ratio: 0.98 },
+  { name: "Abercrombie & Fitch", logo: "/images/brands/abercrombie.png", ratio: 1.2 },
+  { name: "GAP", logo: "/images/brands/gap.jpg", ratio: 1.0 },
+  { name: "Michaels", logo: "/images/brands/michaels.png", ratio: 3.75 },
+  { name: "T.J. Maxx", logo: "/images/brands/tj-maxx.png", ratio: 4.17 },
+  { name: "Five Below", logo: "/images/brands/five-below.jpg", ratio: 1.0 },
+  { name: "Barnes & Noble", logo: "/images/brands/barnes-noble.jpg", ratio: 1.0 },
+  { name: "Warby Parker", logo: "/images/brands/warby-parker.jpg", ratio: 1.0 },
+  { name: "Sherwin-Williams", logo: "/images/brands/sherwin-williams.jpg", ratio: 1.0 },
+  { name: "General Dynamics IT", logo: "/images/brands/gdit.png", ratio: 8.37 },
+  { name: "Rheinmetall", logo: "/images/brands/rheinmetall.png", ratio: 3.67 },
+  { name: "Silkway West Airlines", logo: "/images/brands/silkway.png", ratio: 2.63 },
+  { name: "Northwest Federal Credit Union", logo: "/images/brands/nwfcu.jpg", ratio: 1.0 },
+  { name: "Lafayette Federal Credit Union", logo: "/images/brands/lafayette-fcu.png", ratio: 4.56 },
+  { name: "Industrial Bank", logo: "/images/brands/industrial-bank.png", ratio: 3.54 },
+  { name: "Tanishq", logo: "/images/brands/tanishq.jpg", ratio: 1.13 },
+  { name: "AKA", logo: "/images/brands/aka.png", ratio: 0.42 },
+  { name: "Hen Quarter", logo: "/images/brands/hen-quarter.png", ratio: 0.91 },
+  { name: "Guapos", logo: "/images/brands/guapos.png", ratio: 1.49 },
+  { name: "NVERS", logo: "/images/brands/nvers.png", ratio: 5.78 },
 ];
 
 export const CONTRACTORS = [
-  "Independence", "TWC", "Step 1", "Herman Stewart", "Renovo", "Chesapeake",
-  "Southpaw Construction", "Berks Construction Group", "Aspen Group", "Barb Construction",
-  "MCON Building Services", "Paddox", "TEEL", "Connor Construction", "Miller Brothers",
-  "Thirdwall Construction", "Strayer Contracting", "LEVELS", "Corenic", "The Weitz Company",
-  "Maizel Construction", "Jackovic Construction", "CDO Group", "GCS-SIGAL", "Coakley & Williams",
-  "Vericon", "Dugan Building Company", "Weekes", "JRM Construction Management", "KasCon",
-  "Mazzuca", "KBR", "JKT Construction", "Planit Construction", "Eastern Contractors",
+  "Independence", "Step 1", "Herman Stewart", "Renovo", "Chesapeake",
+  "Southpaw Construction", "Berks Construction Group", "Aspen Group", "MCON Building Services", "Paddox", "Connor Construction", "Miller Brothers",
+  "Thirdwall Construction", "Strayer Contracting", "LEVELS", "Corenic", "Maizel Construction", "Jackovic Construction", "CDO Group", "GCS-SIGAL", "Coakley & Williams",
+  "Dugan Building Company", "JRM Construction Management", "KasCon",
+  "KBR", "JKT Construction", "Planit Construction", "Eastern Contractors",
   "Uniwest", "Silver Line Development", "GLR",
 ];
 
-export const BRANDS = [
-  "Tesla", "Academy Sports + Outdoors", "Hyatt", "Chase", "Aldi", "Shake Shack",
-  "Loews Hotels", "Club Studio", "Kia", "Cadillac",
-];
+export const BRANDS = ["Tesla", "Chase", "Loews Hotels", "Club Studio", "Kia", "Cadillac"];
