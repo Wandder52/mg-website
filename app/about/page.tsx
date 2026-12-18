@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "../components/layout/Header";
 import { Footer } from "../components/layout/Footer";
-import { ButtonLink, CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap } from "../components/site/ui";
+import { ButtonLink, CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap, LogoTile } from "../components/site/ui";
 import { KEY_CONTRACTORS, PROCESS, TEAM, VALUES } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -136,7 +136,7 @@ export default function AboutPage() {
             <H2>Long-term <span className="text-mg-teal">relationships</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {KEY_CONTRACTORS.map((c) => (
-                <NameTile key={c} name={c} />
+                <LogoTile key={c.name} name={c.name} logo={c.logo} ratio={c.ratio} />
               ))}
             </div>
           </Wrap>
