@@ -137,11 +137,19 @@ export const MORE_CONTRACTOR_LOGOS: Logo[] = [
 ];
 
 export const BRAND_LOGOS: Logo[] = [
+  { name: "Tesla", logo: "/images/brands/tesla.svg", ratio: 9.77 },
+  { name: "Marriott", logo: "/images/brands/marriott.png", ratio: 1.33 },
   { name: "Academy Sports + Outdoors", logo: "/images/brands/academy.png", ratio: 1.34 },
   { name: "Hyatt", logo: "/images/brands/hyatt.jpg", ratio: 1.0 },
+  { name: "Loews Hotels", logo: "/images/brands/loews.svg", ratio: 3.92 },
   { name: "Shake Shack", logo: "/images/brands/shake-shack.png", ratio: 4.44 },
   { name: "Aldi", logo: "/images/brands/aldi.png", ratio: 0.83 },
   { name: "Wells Fargo", logo: "/images/brands/wells-fargo.jpg", ratio: 0.98 },
+  { name: "Chase", logo: "/images/brands/chase.svg", ratio: 5.25 },
+  { name: "BMW", logo: "/images/brands/bmw.svg", ratio: 1.0 },
+  { name: "Cadillac", logo: "/images/brands/cadillac.svg", ratio: 2.65 },
+  { name: "Kia", logo: "/images/brands/kia.svg", ratio: 4.1 },
+  { name: "Club Studio", logo: "/images/brands/club-studio.png", ratio: 7.22 },
   { name: "Abercrombie & Fitch", logo: "/images/brands/abercrombie.png", ratio: 1.2 },
   { name: "GAP", logo: "/images/brands/gap.jpg", ratio: 1.0 },
   { name: "Michaels", logo: "/images/brands/michaels.png", ratio: 3.75 },
@@ -172,4 +180,3 @@ export const CONTRACTORS = [
   "Uniwest", "Silver Line Development", "GLR",
 ];
 
-export const BRANDS = ["Tesla", "Chase", "Loews Hotels", "Club Studio", "Kia", "Cadillac"];
