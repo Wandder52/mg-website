@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Header } from "../components/layout/Header";
 import { Footer } from "../components/layout/Footer";
 import { CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap, LogoTile } from "../components/site/ui";
-import { BRAND_LOGOS, BRANDS, CONTRACTORS, KEY_CONTRACTORS, MORE_CONTRACTOR_LOGOS } from "@/lib/site";
+import { BRAND_LOGOS, CONTRACTORS, KEY_CONTRACTORS, MORE_CONTRACTOR_LOGOS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Our Customers | Mega Glass LLC",
@@ -50,11 +50,6 @@ export default function CustomersPage() {
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {BRAND_LOGOS.map((b) => (
                 <LogoTile key={b.name} name={b.name} logo={b.logo} ratio={b.ratio} />
-              ))}
-            </div>
-            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-              {BRANDS.map((b) => (
-                <NameTile key={b} name={b} className="min-h-[64px] text-xs font-medium" />
               ))}
             </div>
             <p className="mt-4 text-xs text-mg-muted">
