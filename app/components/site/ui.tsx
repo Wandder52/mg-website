@@ -87,7 +87,6 @@ export function CtaBand({ id }: { id?: string }) {
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <ButtonLink href="/contact" variant="outline-light">Contact us</ButtonLink>
-          <ButtonLink href="/company-profile" variant="outline-light">Capability statement</ButtonLink>
         </div>
       </Wrap>
     </section>
