@@ -70,7 +70,7 @@ export default function Home() {
         </section>
 
         {/* Who we are */}
-        <section className="bg-mg-mist py-20">
+        <section id="who-we-are" className="scroll-mt-24 bg-mg-mist py-20">
           <Wrap className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-center">
             <div>
               <Eyebrow>Who we are</Eyebrow>
@@ -115,11 +115,23 @@ export default function Home() {
           <Wrap>
             <Eyebrow>Capabilities</Eyebrow>
             <H2>Commercial glazing <span className="text-mg-teal">services</span></H2>
-            <div className="mt-12 grid gap-10 md:grid-cols-3">
-              {CAPABILITIES.map((c) => (
-                <div key={c.title} className="border-t-2 border-mg-teal pt-5">
-                  <h3 className="text-lg font-bold text-mg-ink">{c.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-mg-muted">{c.text}</p>
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {CAPABILITIES.map((c, i) => (
+                <div key={c.title} className="group overflow-hidden border border-mg-line bg-white">
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    <Image
+                      src={c.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="border-t-2 border-mg-teal p-5">
+                    <p className="text-[11px] font-semibold text-mg-orange">{String(i + 1).padStart(2, "0")}</p>
+                    <h3 className="mt-1 text-lg font-bold text-mg-ink">{c.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-mg-muted">{c.text}</p>
+                  </div>
                 </div>
               ))}
             </div>
