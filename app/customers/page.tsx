@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Header } from "../components/layout/Header";
 import { Footer } from "../components/layout/Footer";
-import { CtaBand, Eyebrow, H2, ToConfirm, Wrap, LogoTile } from "../components/site/ui";
+import { CtaBand, Eyebrow, H2, Wrap, LogoTile } from "../components/site/ui";
 import { BRAND_LOGOS, KEY_CONTRACTORS, MORE_CONTRACTOR_LOGOS } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -18,7 +18,7 @@ export default function CustomersPage() {
           <Wrap>
             <Eyebrow>Company / Our customers</Eyebrow>
             <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">
-              Relationships <span className="text-mg-teal">built on expertise</span>
+              Our <span className="text-mg-teal">customers</span>
             </h1>
             <p className="mt-5 max-w-2xl text-mg-muted">
               General contractors and brands represented in our commercial project portfolio.
@@ -28,8 +28,8 @@ export default function CustomersPage() {
 
         <section id="contractors" className="py-20">
           <Wrap>
-            <Eyebrow>General contractors</Eyebrow>
-            <H2>Selected contractor <span className="text-mg-teal">relationships</span></H2>
+            <Eyebrow>Who we work with</Eyebrow>
+            <H2>General <span className="text-mg-teal">contractors</span></H2>
             <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
               {[...KEY_CONTRACTORS, ...MORE_CONTRACTOR_LOGOS].map((c) => (
                 <LogoTile key={c.name} name={c.name} logo={c.logo} ratio={c.ratio} />
