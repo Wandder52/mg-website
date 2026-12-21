@@ -154,6 +154,8 @@ export const MORE_CONTRACTOR_LOGOS: Logo[] = [
   { name: "Connor Construction", logo: "/images/clients/connor.png", ratio: 3.27 },
   { name: "PLANiT Construction", logo: "/images/clients/planit.png", ratio: 3.19 },
   { name: "GLR", logo: "/images/clients/glr.png", ratio: 1.13 },
+  { name: "Renovo Construction", logo: "/images/clients/renovo.png", ratio: 5.0 },
+  { name: "Southpaw Solutions", logo: "/images/clients/southpaw.png", ratio: 5.0 },
 ];
 
 export const BRAND_LOGOS: Logo[] = [
@@ -192,6 +194,6 @@ export const BRAND_LOGOS: Logo[] = [
 ];
 
 export const CONTRACTORS = [
-  "Renovo", "Southpaw Construction", "Aspen Group", "Paddox", "Miller Brothers", "LEVELS", "Maizel Construction", "Jackovic Construction", "JKT Construction", "Eastern Contractors", "Silver Line Development",
+  "Aspen Group", "Paddox", "Miller Brothers", "LEVELS", "Maizel Construction", "Jackovic Construction", "JKT Construction", "Eastern Contractors", "Silver Line Development",
 ];
 
