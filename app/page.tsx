@@ -2,11 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Header } from "./components/layout/Header";
 import { Footer } from "./components/layout/Footer";
-import { ButtonLink, CtaBand, Eyebrow, H2, NameTile, ToConfirm, Wrap, LogoTile } from "./components/site/ui";
+import { ButtonLink, CtaBand, Eyebrow, H2, Wrap, LogoTile } from "./components/site/ui";
 import { ProjectsGrid } from "./components/site/ProjectsGrid";
 import { FootprintMap } from "./components/site/FootprintMap";
 import { MARKETS, PROJECTS } from "@/lib/projects";
-import { CAPABILITIES, KEY_CONTRACTORS, SERVICES, SITE, STATS, SYSTEMS, TEAM } from "@/lib/site";
+import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, SERVICES, SITE, STATS, SYSTEMS } from "@/lib/site";
 
 const HOME_PROJECTS = ["dfw-hyatt", "academy-sports", "tesla", "pinnacle-towers", "gdit-innovation-center", "keller-williams-tysons"]
   .map((s) => PROJECTS.find((p) => p.slug === s)!)
@@ -69,18 +69,44 @@ export default function Home() {
           </Wrap>
         </section>
 
-        {/* Selected projects */}
-        <section id="projects" className="bg-mg-mist py-20">
-          <Wrap>
-            <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-              <div>
-                <Eyebrow>Selected work</Eyebrow>
-                <H2>Selected <span className="text-mg-teal">projects</span></H2>
-                <p className="mt-3 text-mg-muted">Select a project to view scope of work, technical highlights and project facts.</p>
+        {/* Who we are */}
+        <section className="bg-mg-mist py-20">
+          <Wrap className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-center">
+            <div>
+              <Eyebrow>Who we are</Eyebrow>
+              <H2>
+                International experience
+                <br />
+                <span className="text-mg-teal">Built for U.S. general contractors</span>
+              </H2>
+              <p className="mt-6 max-w-xl leading-7 text-mg-muted">
+                Mega Glass was founded by Ilia Lukoianov. Our team brings international experience from glazing projects
+                in different countries. Since 2022 we have delivered commercial glass and aluminum packages for general
+                contractors, from estimating to installation.
+              </p>
+              <div className="mt-8 grid max-w-xl grid-cols-3 gap-3">
+                {STATS.map((s) => (
+                  <div key={s.label} className="bg-white p-5">
+                    <p className="text-3xl font-bold text-mg-ink md:text-4xl">{s.value}</p>
+                    <p className="mt-2 text-xs leading-5 text-mg-muted">{s.label}</p>
+                  </div>
+                ))}
               </div>
-              <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
             </div>
-            <ProjectsGrid projects={HOME_PROJECTS} className="mt-12" />
+            <div className="mx-auto w-full max-w-sm border border-mg-line bg-white">
+              <Image
+                src={FOUNDER.photo}
+                alt={FOUNDER.name}
+                width={800}
+                height={800}
+                className="aspect-square w-full object-cover object-top"
+              />
+              <div className="p-6">
+                <p className="text-lg font-bold text-mg-ink">{FOUNDER.name}</p>
+                <p className="mt-1 text-sm text-mg-teal">{FOUNDER.role}</p>
+                <p className="mt-3 text-sm leading-6 text-mg-muted">{FOUNDER.text}</p>
+              </div>
+            </div>
           </Wrap>
         </section>
 
@@ -112,6 +138,21 @@ export default function Home() {
           </Wrap>
         </section>
 
+        {/* Selected projects */}
+        <section id="projects" className="bg-mg-mist py-20">
+          <Wrap>
+            <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+              <div>
+                <Eyebrow>Selected work</Eyebrow>
+                <H2>Selected <span className="text-mg-teal">projects</span></H2>
+                <p className="mt-3 text-mg-muted">Select a project to view scope of work, technical highlights and project facts.</p>
+              </div>
+              <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
+            </div>
+            <ProjectsGrid projects={HOME_PROJECTS} className="mt-12" />
+          </Wrap>
+        </section>
+
         {/* Markets */}
         <section id="markets" className="pb-20">
           <Wrap>
@@ -127,74 +168,6 @@ export default function Home() {
                   {m}
                 </Link>
               ))}
-            </div>
-          </Wrap>
-        </section>
-
-        {/* Who we are */}
-        <section className="bg-mg-mist py-20">
-          <Wrap className="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-center">
-            <div>
-              <Eyebrow>Who we are</Eyebrow>
-              <H2>
-                A growing company
-                <br />
-                <span className="text-mg-teal">An experienced team</span>
-              </H2>
-              <p className="mt-6 max-w-xl leading-7 text-mg-muted">
-                Based in Vienna, Virginia, Mega Glass specializes in commercial glass and aluminum packages. Our team
-                brings technical knowledge, project coordination and field experience to general contractors.
-              </p>
-              <div className="mt-8">
-                <ButtonLink href="/about">Discover Mega Glass →</ButtonLink>
-              </div>
-            </div>
-            <div className="grid grid-cols-3 gap-3">
-              {STATS.map((s) => (
-                <div key={s.label} className="bg-white p-5">
-                  <p className="text-3xl font-bold text-mg-ink md:text-4xl">{s.value}</p>
-                  <p className="mt-2 text-xs leading-5 text-mg-muted">{s.label}</p>
-                </div>
-              ))}
-            </div>
-          </Wrap>
-        </section>
-
-        {/* Team */}
-        <section className="py-20">
-          <Wrap>
-            <Eyebrow>Our people</Eyebrow>
-            <H2>Meet the <span className="text-mg-teal">core team</span></H2>
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {TEAM.map((t) => (
-                <div key={t.name} className="border border-mg-line bg-white">
-                  <div className="mg-pending flex aspect-[16/7] items-center justify-center text-xs text-mg-muted">
-                    Portrait pending
-                  </div>
-                  <div className="p-5">
-                    <p className="font-bold text-mg-ink">{t.name}</p>
-                    <p className="mt-1 text-sm text-mg-teal">
-                      {t.role}
-                      {t.needsConfirm && <ToConfirm />}
-                    </p>
-                    {t.text && <p className="mt-2 text-sm leading-6 text-mg-muted">{t.text}</p>}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </Wrap>
-        </section>
-
-        {/* Safety */}
-        <section className="bg-mg-mist py-16">
-          <Wrap>
-            <div className="border border-mg-line bg-white p-8 md:p-10">
-              <p className="text-xl font-bold text-mg-ink">Safety. Quality. Accountability.</p>
-              <p className="mt-2 text-mg-muted">Site readiness, PPE, technical coordination and installation quality.</p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <ButtonLink href="/about#safety">Our approach to safety</ButtonLink>
-                <ButtonLink href={SITE.phoneHref} variant="outline">Call {SITE.phone}</ButtonLink>
-              </div>
             </div>
           </Wrap>
         </section>
