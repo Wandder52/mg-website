@@ -8,7 +8,7 @@ import { FootprintMap } from "./components/site/FootprintMap";
 import { MARKETS, PROJECTS } from "@/lib/projects";
 import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, MATERIALS, STATS } from "@/lib/site";
 
-const HOME_PROJECTS = ["dfw-hyatt", "academy-sports", "tesla", "pinnacle-towers", "gdit-innovation-center", "keller-williams-tysons"]
+const HOME_PROJECTS = ["dfw-hyatt", "academy-sports", "tesla", "university-of-florida", "gdit-innovation-center", "keller-williams-tysons"]
   .map((s) => PROJECTS.find((p) => p.slug === s)!)
   .filter(Boolean);
 
