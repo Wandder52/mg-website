@@ -62,8 +62,9 @@ export function Header() {
                   className={`flex items-center gap-1.5 px-3.5 py-7 text-[15px] font-semibold tracking-tight transition-colors ${linkColor}`}
                 >
                   {g.label}
-                  <ChevronDown className="h-4 w-4 opacity-70 transition group-hover:rotate-180" />
+                  {g.items.length > 0 && <ChevronDown className="h-4 w-4 opacity-70 transition group-hover:rotate-180" />}
                 </Link>
+                {g.items.length > 0 && (
                 <div className="invisible absolute left-0 top-full w-60 border border-mg-line bg-white py-2 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                   {g.items.map((it) => (
                     <Link
@@ -75,6 +76,7 @@ export function Header() {
                     </Link>
                   ))}
                 </div>
+                )}
               </div>
             ))}
             <a
@@ -112,6 +114,16 @@ export function Header() {
         <div className="h-[calc(100vh-84px)] overflow-y-auto border-b border-mg-line bg-white px-4 pb-10 lg:hidden">
           {NAV.map((g) => (
             <div key={g.label} className="border-b border-mg-line">
+              {g.items.length === 0 ? (
+                <Link
+                  href={g.href}
+                  onClick={() => setOpen(false)}
+                  className="block py-4 font-medium text-mg-ink"
+                >
+                  {g.label}
+                </Link>
+              ) : (
+              <>
               <button
                 type="button"
                 className="flex w-full items-center justify-between py-4 text-left font-medium text-mg-ink"
@@ -134,6 +146,8 @@ export function Header() {
                     </Link>
                   ))}
                 </div>
+              )}
+              </>
               )}
             </div>
           ))}

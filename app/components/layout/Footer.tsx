@@ -18,7 +18,7 @@ export function Footer() {
         <div className="mt-10 grid grid-cols-2 gap-8 md:grid-cols-5">
           {NAV.map((g) => (
             <div key={g.label}>
-              <p className="text-sm font-semibold text-white">{g.label}</p>
+              <Link href={g.href} className="text-sm font-semibold text-white hover:text-mg-orange">{g.label}</Link>
               <ul className="mt-3 space-y-2 text-[13px]">
                 {g.items.map((it) => (
                   <li key={it.label}>
