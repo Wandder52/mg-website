@@ -20,7 +20,7 @@ export const NAV: NavGroup[] = [
     href: "/#capabilities",
     items: [
       { label: "Our services", href: "/#capabilities" },
-      { label: "Glazing Systems", href: "/#systems" },
+      { label: "Materials", href: "/#materials" },
     ],
   },
   {
@@ -30,7 +30,7 @@ export const NAV: NavGroup[] = [
       { label: "Featured Projects", href: "/#projects" },
       { label: "All Projects", href: "/projects" },
       { label: "Markets", href: "/#markets" },
-      { label: "Interactive Project Map", href: "/#footprint" },
+      { label: "Project Map", href: "/#footprint" },
     ],
   },
   {
@@ -38,8 +38,7 @@ export const NAV: NavGroup[] = [
     href: "/customers",
     items: [
       { label: "General Contractors", href: "/customers#contractors" },
-      { label: "Brands & Organizations", href: "/customers#brands" },
-      { label: "Project Relationships", href: "/customers" },
+      { label: "Brands", href: "/customers#brands" },
     ],
   },
 ];
@@ -80,6 +79,29 @@ export const SERVICES = [
   "Mirrors",
   "Fire-rated & security glazing",
   "Engineering & submittals",
+];
+
+export const MATERIALS = [
+  {
+    title: "Glass",
+    text: "Insulated, tempered, laminated and fire-rated glass for storefronts, curtain walls and interiors.",
+    image: "/images/materials/glass.jpg",
+  },
+  {
+    title: "Aluminum",
+    text: "Storefront, curtain wall and entrance systems from leading manufacturers.",
+    image: "/images/materials/aluminum.jpg",
+  },
+  {
+    title: "ACM panels",
+    text: "Aluminum composite metal panels for facades, canopies and accents.",
+    image: "/images/materials/acm.jpg",
+  },
+  {
+    title: "Fiber cement panels",
+    text: "Durable fiber cement cladding for exterior walls.",
+    image: "/images/materials/fiber-cement.jpg",
+  },
 ];
 
 export const SYSTEMS = ["YKK AP", "Kawneer", "CRL", "Dorma", "SAFTI FIRST"];
