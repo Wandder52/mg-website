@@ -15,26 +15,13 @@ export type NavGroup = { label: string; href: string; items: { label: string; hr
 
 export const NAV: NavGroup[] = [
   {
-    label: "About Us",
-    href: "/about",
-    items: [
-      { label: "Company Overview", href: "/about" },
-      { label: "Our Story", href: "/about#story" },
-      { label: "Leadership & Team", href: "/about#team" },
-      { label: "Our Values", href: "/about#values" },
-      { label: "Safety & Quality", href: "/about#safety" },
-      { label: "Company Profile", href: "/company-profile" },
-    ],
-  },
-  {
     label: "Capabilities",
     href: "/#capabilities",
     items: [
-      { label: "Design & Engineering", href: "/about#engineering" },
+      { label: "Design & Engineering", href: "/#capabilities" },
       { label: "Supply", href: "/#capabilities" },
       { label: "Installation", href: "/#capabilities" },
       { label: "Glazing Systems", href: "/#systems" },
-      { label: "Technical Expertise", href: "/about#engineering" },
     ],
   },
   {
@@ -85,6 +72,13 @@ export const SERVICES = [
 export const SYSTEMS = ["YKK AP", "Kawneer", "CRL", "Dorma", "SAFTI FIRST"];
 
 // needsConfirm: shown with a "to confirm" marker on the preview build.
+export const FOUNDER = {
+  name: "Ilia Lukoianov",
+  role: "Founder & President",
+  photo: "/images/team/ilia-lukoianov.jpg",
+  text: "Brings international experience in glazing and construction to every Mega Glass project.",
+};
+
 export const TEAM = [
   {
     name: "Ilia Lukoianov",
