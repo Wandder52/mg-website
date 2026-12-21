@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Header } from "../components/layout/Header";
 import { Footer } from "../components/layout/Footer";
-import { ButtonLink, Wrap } from "../components/site/ui";
+import { Wrap } from "../components/site/ui";
 import { ContactForm } from "../components/contact/ContactForm";
 import { SITE } from "@/lib/site";
 
@@ -26,9 +26,6 @@ export default function ContactPage() {
                 {SITE.phone}
               </a>
               <p className="mt-2 text-mg-muted">{SITE.address}</p>
-              <div className="mt-8">
-                <ButtonLink href="/company-profile">Company profile</ButtonLink>
-              </div>
             </div>
             <div id="contact">
               <ContactForm />
