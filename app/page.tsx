@@ -6,7 +6,7 @@ import { ButtonLink, CtaBand, Eyebrow, H2, Wrap, LogoTile } from "./components/s
 import { ProjectsGrid } from "./components/site/ProjectsGrid";
 import { FootprintMap } from "./components/site/FootprintMap";
 import { MARKETS, PROJECTS } from "@/lib/projects";
-import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, SERVICES, SITE, STATS, SYSTEMS } from "@/lib/site";
+import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, MATERIALS, STATS } from "@/lib/site";
 
 const HOME_PROJECTS = ["dfw-hyatt", "academy-sports", "tesla", "pinnacle-towers", "gdit-innovation-center", "keller-williams-tysons"]
   .map((s) => PROJECTS.find((p) => p.slug === s)!)
@@ -135,17 +135,32 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <div id="systems" className="mt-14 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
-              {SERVICES.map((s, i) => (
-                <div key={s} className="border-b border-mg-line py-5">
-                  <p className="text-[11px] text-mg-muted">{String(i + 1).padStart(2, "0")}</p>
-                  <p className="mt-1 font-semibold text-mg-ink">{s}</p>
+          </Wrap>
+        </section>
+
+        {/* Materials */}
+        <section id="materials" className="scroll-mt-24 pb-20">
+          <Wrap>
+            <Eyebrow>Materials</Eyebrow>
+            <H2>Materials <span className="text-mg-teal">we work with</span></H2>
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {MATERIALS.map((m) => (
+                <div key={m.title} className="group overflow-hidden border border-mg-line bg-white">
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    <Image
+                      src={m.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="text-lg font-bold text-mg-ink">{m.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-mg-muted">{m.text}</p>
+                  </div>
                 </div>
               ))}
-            </div>
-            <div className="mt-12 text-center">
-              <p className="text-sm font-semibold text-mg-ink">Systems used in project references</p>
-              <p className="mt-2 text-lg font-semibold text-mg-muted">{SYSTEMS.join(" · ")}</p>
             </div>
           </Wrap>
         </section>
