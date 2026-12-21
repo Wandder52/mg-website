@@ -14,13 +14,12 @@ export const SITE = {
 export type NavGroup = { label: string; href: string; items: { label: string; href: string }[] };
 
 export const NAV: NavGroup[] = [
+  { label: "Who we are", href: "/#who-we-are", items: [] },
   {
     label: "Capabilities",
     href: "/#capabilities",
     items: [
-      { label: "Design & Engineering", href: "/#capabilities" },
-      { label: "Supply", href: "/#capabilities" },
-      { label: "Installation", href: "/#capabilities" },
+      { label: "Our services", href: "/#capabilities" },
       { label: "Glazing Systems", href: "/#systems" },
     ],
   },
@@ -53,11 +52,25 @@ export const STATS = [
 
 export const CAPABILITIES = [
   {
-    title: "Design",
-    text: "Shop drawings and submittals in-house. Structural calculations and PE stamps through licensed engineering partners (delegated design).",
+    title: "Pre-construction estimating",
+    text: "Scope review, takeoffs and clear pricing so general contractors can budget and bid with confidence.",
+    image: "/images/services/design-assist.jpg",
   },
-  { title: "Supply", text: "Glass, aluminum systems and hardware." },
-  { title: "Install", text: "Qualified in-house and subcontractor installers." },
+  {
+    title: "Design assist",
+    text: "Shop drawings and submittals in-house. Structural calculations and PE stamps through licensed engineering partners.",
+    image: "/images/services/estimating.jpg",
+  },
+  {
+    title: "Procurement & fabrication",
+    text: "Glass, aluminum systems and hardware sourced and prepared for the project schedule.",
+    image: "/images/services/procurement.jpg",
+  },
+  {
+    title: "Installation",
+    text: "Qualified in-house and subcontractor installers, coordinated with the site team from start to finish.",
+    image: "/images/services/installation.jpg",
+  },
 ];
 
 export const SERVICES = [
