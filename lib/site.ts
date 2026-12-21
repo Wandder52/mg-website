@@ -134,6 +134,26 @@ export const MORE_CONTRACTOR_LOGOS: Logo[] = [
   { name: "Vericon Construction", logo: "/images/clients/vericon.png", ratio: 1.64 },
   { name: "Weekes Construction", logo: "/images/clients/weekes.png", ratio: 2.71 },
   { name: "The Weitz Company", logo: "/images/clients/weitz.png", ratio: 2.14 },
+  { name: "Herman/Stewart Construction", logo: "/images/clients/herman-stewart.png", ratio: 3.91 },
+  { name: "Chesapeake Contracting Group", logo: "/images/clients/chesapeake.png", ratio: 4.14 },
+  { name: "Coakley & Williams", logo: "/images/clients/coakley-williams.png", ratio: 1.83 },
+  { name: "KasCon", logo: "/images/clients/kascon.png", ratio: 4.62 },
+  { name: "Independence Construction", logo: "/images/clients/independence.png", ratio: 1.76 },
+  { name: "Step 1", logo: "/images/clients/step1.png", ratio: 3.64 },
+  { name: "Corenic Construction", logo: "/images/clients/corenic.png", ratio: 4.44 },
+  { name: "GCS-SIGAL", logo: "/images/clients/gcs-sigal.png", ratio: 3.87 },
+  { name: "ThirdWall Construction", logo: "/images/clients/thirdwall.png", ratio: 3.87 },
+  { name: "KBR", logo: "/images/clients/kbr.png", ratio: 1.82 },
+  { name: "Berks Construction Group", logo: "/images/clients/berks.png", ratio: 3.46 },
+  { name: "Strayer Contracting", logo: "/images/clients/strayer.png", ratio: 3.05 },
+  { name: "CDO Group", logo: "/images/clients/cdo.png", ratio: 2.9 },
+  { name: "Dugan Building Company", logo: "/images/clients/dugan.png", ratio: 3.64 },
+  { name: "JRM Construction Management", logo: "/images/clients/jrm.png", ratio: 14.4 },
+  { name: "Uniwest", logo: "/images/clients/uniwest.png", ratio: 4.24 },
+  { name: "MCON Building Services", logo: "/images/clients/mcon.png", ratio: 2.77 },
+  { name: "Connor Construction", logo: "/images/clients/connor.png", ratio: 3.27 },
+  { name: "PLANiT Construction", logo: "/images/clients/planit.png", ratio: 3.19 },
+  { name: "GLR", logo: "/images/clients/glr.png", ratio: 1.13 },
 ];
 
 export const BRAND_LOGOS: Logo[] = [
@@ -172,11 +192,6 @@ export const BRAND_LOGOS: Logo[] = [
 ];
 
 export const CONTRACTORS = [
-  "Independence", "Step 1", "Herman Stewart", "Renovo", "Chesapeake",
-  "Southpaw Construction", "Berks Construction Group", "Aspen Group", "MCON Building Services", "Paddox", "Connor Construction", "Miller Brothers",
-  "Thirdwall Construction", "Strayer Contracting", "LEVELS", "Corenic", "Maizel Construction", "Jackovic Construction", "CDO Group", "GCS-SIGAL", "Coakley & Williams",
-  "Dugan Building Company", "JRM Construction Management", "KasCon",
-  "KBR", "JKT Construction", "Planit Construction", "Eastern Contractors",
-  "Uniwest", "Silver Line Development", "GLR",
+  "Renovo", "Southpaw Construction", "Aspen Group", "Paddox", "Miller Brothers", "LEVELS", "Maizel Construction", "Jackovic Construction", "JKT Construction", "Eastern Contractors", "Silver Line Development",
 ];
 
