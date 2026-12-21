@@ -153,9 +153,10 @@ export const PROJECTS: Project[] = [
     completion: "2023",
     systems: "Aluminum curtain wall",
     photos: [
-      { src: "/images/work/pinnacle-a1.jpg", alt: "Pinnacle Towers, McLean, VA: storefront and interior glass" },
-      { src: "/images/work/pinnacle-a2.jpg", alt: "Pinnacle Towers facade at dusk" },
-      { src: "/images/work/pinnacle-a3.jpg", alt: "Pinnacle Towers: glazed office corner" },
+      { src: "/images/work/pinnacle-a2.jpg", alt: "Pinnacle Towers, McLean, VA: ground floor storefront" },
+      { src: "/images/work/pinnacle-interior.jpg", alt: "Pinnacle Towers tenant amenity space with glass walls" },
+      { src: "/images/work/pinnacle-entrance.jpg", alt: "Pinnacle Towers entrance and storefront" },
+      { src: "/images/work/pinnacle-a3.jpg", alt: "Pinnacle Towers: glazed corner" },
     ],
   },
   {
@@ -427,7 +428,11 @@ export const PROJECTS: Project[] = [
     highlights: "Frameless guardrails in 9/16\" clear tempered laminated glass with SGP structural interlayer, floor-mounted clamps and a brushed stainless cap rail, 3'-6\" high.",
     systems: "Frameless glass balustrades",
     highlightsToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/uf-1.jpg", alt: "University of Florida residential complex: interior glass" },
+      { src: "/images/work/uf-2.jpg", alt: "University of Florida residential complex: glass guardrail" },
+      { src: "/images/work/uf-3.jpg", alt: "University of Florida New Undergraduate Residential Complex" },
+    ],
   },
   {
     slug: "3400-connecticut",
