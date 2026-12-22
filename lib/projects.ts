@@ -460,9 +460,11 @@ export const PROJECTS: Project[] = [
     systems: "Frameless glass balustrades",
     highlightsToConfirm: true,
     photos: [
-      { src: "/images/work/uf-1.jpg", alt: "University of Florida residential complex: interior glass" },
-      { src: "/images/work/uf-2.jpg", alt: "University of Florida residential complex: glass guardrail" },
-      { src: "/images/work/uf-3.jpg", alt: "University of Florida New Undergraduate Residential Complex" },
+      { src: "/images/work/uf-1.jpg", alt: "University of Florida Honors Village exterior" },
+      { src: "/images/work/uf-2.jpg", alt: "University of Florida Honors Village: lounge with glass walls" },
+      { src: "/images/work/uf-3.jpg", alt: "University of Florida: interior glass partitions" },
+      { src: "/images/work/uf-4.jpg", alt: "University of Florida Honors Village: glazing at dusk" },
+      { src: "/images/work/uf-5.jpg", alt: "University of Florida: study room glazing" },
     ],
   },
   {
