@@ -292,10 +292,14 @@ export const PROJECTS: Project[] = [
     states: ["VA"],
     gc: "Morgan-Keller",
     locations: "2 locations",
-    scope: "A YKK AP aluminum door matched to the existing storefront, and all-glass interior fronts with glass doors for three offices.",
-    systems: "YKK AP; 1/2\" tempered all-glass fronts",
+    scope: "McLean: YKK AP aluminum double entrance door in NWFCU brand color, 1/2\" tempered all-glass fronts for the lobby and offices with glass doors, and a laminated glass guardrail. Great Falls: YKK AP door matched to the existing storefront and all-glass fronts with glass doors for three offices.",
+    systems: "YKK AP; 1/2\" tempered all-glass fronts; 9/16\" laminated glass guardrail",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/nwfcu-2.jpg", alt: "Northwest FCU McLean: all-glass office fronts and glass guardrail" },
+      { src: "/images/work/nwfcu-1.jpg", alt: "Northwest FCU McLean: storefront entrance door" },
+      { src: "/images/work/nwfcu-3.jpg", alt: "Northwest FCU Great Falls: branch interior" },
+    ],
   },
   {
     slug: "dicks-sporting-goods-towson",
