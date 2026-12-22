@@ -75,15 +75,25 @@ export default function Home() {
             <div>
               <Eyebrow>Who we are</Eyebrow>
               <H2>
-                International experience
+                Manufacturing discipline
                 <br />
                 <span className="text-mg-teal">Built for U.S. general contractors</span>
               </H2>
-              <p className="mt-6 max-w-xl leading-7 text-mg-muted">
-                Mega Glass was founded by Ilia Lukoianov. Our team brings international experience from glazing projects
-                in different countries. Since 2022 we have delivered commercial glass and aluminum packages for general
-                contractors, from estimating to installation.
-              </p>
+              <div className="mt-6 max-w-xl space-y-4 leading-7 text-mg-muted">
+                <p>
+                  Mega Glass was founded by Ilia Lukoianov, who spent more than 20 years running manufacturing
+                  businesses before building a commercial glazing company in the U.S. Our team has delivered glass and
+                  facade work in several countries and knows both European and U.S. systems.
+                </p>
+                <p>
+                  Since 2022 we have completed 150+ glass and aluminum packages for general contractors in 13 states
+                  and Washington, DC: hotels, retail chains, auto dealerships, banks, fitness clubs and offices.
+                </p>
+                <p>
+                  We run every job the way a plant runs a production line: scope checked before the contract is signed,
+                  drawings approved on time, material ordered once, crews on site when the site is ready.
+                </p>
+              </div>
               <div className="mt-8 grid max-w-xl grid-cols-3 gap-3">
                 {STATS.map((s) => (
                   <div key={s.label} className="bg-white p-5">
