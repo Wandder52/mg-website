@@ -93,6 +93,7 @@ export const PROJECTS: Project[] = [
       { src: "/images/work/academy-4.jpg", alt: "Academy Sports + Outdoors storefront glazing" },
       { src: "/images/work/academy-3.jpg", alt: "Academy Sports + Outdoors entrance at night" },
       { src: "/images/work/academy-2.jpg", alt: "Academy Sports + Outdoors store front" },
+      { src: "/images/work/academy-5.jpg", alt: "Academy Sports + Outdoors storefront" },
     ],
   },
   {
@@ -125,7 +126,14 @@ export const PROJECTS: Project[] = [
     scope: "ACM panels for the entrance canopy, mirrors on the stair wall and glass stair railings.",
     systems: "ACM panels; glass stair railings",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/loews-1.jpg", alt: "Loews Nashville: hotel entrance canopy" },
+      { src: "/images/work/loews-2.jpg", alt: "Loews Nashville: porte-cochere and glass lobby" },
+      { src: "/images/work/loews-3.jpg", alt: "Loews Nashville: entrance canopy" },
+      { src: "/images/work/loews-4.jpg", alt: "Loews Nashville: glass entrance under the canopy" },
+      { src: "/images/work/loews-5.jpg", alt: "Loews Nashville: canopy and storefront" },
+      { src: "/images/work/loews-6.jpg", alt: "Loews Nashville: hotel entrance doors" },
+    ],
   },
   {
     slug: "club-studio",
@@ -176,6 +184,7 @@ export const PROJECTS: Project[] = [
       { src: "/images/work/gdit-a1.jpg", alt: "GDIT Innovation Center: glass lobby" },
       { src: "/images/work/gdit-a2.jpg", alt: "GDIT Innovation Center reception" },
       { src: "/images/work/gdit-a3.jpg", alt: "GDIT Innovation Center: glass hall" },
+      { src: "/images/work/gdit-a4.jpg", alt: "General Dynamics IT building" },
     ],
   },
   {
@@ -264,7 +273,15 @@ export const PROJECTS: Project[] = [
     scope: "Kawneer exterior and interior vestibule storefronts with wide stile double doors, installation of Pella windows, and removal of the old storefronts.",
     systems: "Kawneer Trifab 451T",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/chase-1.jpg", alt: "Chase bank branch: storefront and entrance" },
+      { src: "/images/work/chase-2.jpg", alt: "Chase bank branch exterior" },
+      { src: "/images/work/chase-3.jpg", alt: "Chase bank branch exterior" },
+      { src: "/images/work/chase-4.jpg", alt: "Chase bank branch with ATM vestibule" },
+      { src: "/images/work/chase-5.jpg", alt: "Chase bank branch entrance" },
+      { src: "/images/work/chase-6.jpg", alt: "Chase bank branch: interior glass offices" },
+      { src: "/images/work/chase-7.jpg", alt: "Chase bank branch: aluminum entrance doors" },
+    ],
   },
   {
     slug: "northwest-federal-credit-union",
@@ -359,8 +376,12 @@ export const PROJECTS: Project[] = [
     systems: "Kawneer Trifab 450; 1/2\" tempered glass sliding doors",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/cadillac-1.jpg", alt: "Cadillac Chantilly: frameless glass entrance to the showroom" },
-      { src: "/images/work/cadillac-2.jpg", alt: "Cadillac Chantilly: interior glass wall" },
+      { src: "/images/work/cadillac-1.jpg", alt: "Cadillac Chantilly: dealership exterior" },
+      { src: "/images/work/cadillac-2.jpg", alt: "Cadillac Chantilly: showroom curtain wall" },
+      { src: "/images/work/cadillac-3.jpg", alt: "Cadillac Chantilly: frameless glass entrance" },
+      { src: "/images/work/cadillac-4.jpg", alt: "Cadillac Chantilly: glass conference room" },
+      { src: "/images/work/cadillac-5.jpg", alt: "Cadillac Chantilly: aluminum storefront corridor" },
+      { src: "/images/work/cadillac-6.jpg", alt: "Cadillac Chantilly: frameless glass offices" },
     ],
   },
   {
@@ -375,7 +396,13 @@ export const PROJECTS: Project[] = [
     highlights: "YES 60 TU exterior system with 1\" insulated Low-E tempered glass. YES 40 FS interior system with 1/4\" tempered glass. Break metal sill flashings.",
     systems: "YKK AP YES 60 TU, YES 40 FS",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/tysons-glen-1.jpg", alt: "Tysons Glen Clubhouse: main entrance" },
+      { src: "/images/work/tysons-glen-2.jpg", alt: "Tysons Glen Clubhouse exterior" },
+      { src: "/images/work/tysons-glen-3.jpg", alt: "Tysons Glen Clubhouse: interior storefront doors" },
+      { src: "/images/work/tysons-glen-4.jpg", alt: "Tysons Glen Clubhouse: lounge with glass walls" },
+      { src: "/images/work/tysons-glen-5.jpg", alt: "Tysons Glen Clubhouse: fitness room" },
+    ],
   },
   {
     slug: "parkside-village-clubhouse",
@@ -475,7 +502,12 @@ export const PROJECTS: Project[] = [
     scope: "Kawneer storefronts and 7 aluminum doors, 40 operable windows, door vision panels and column covers, all in black anodized finish.",
     systems: "Kawneer Trifab 451T, black anodized",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/lightbridge-1.jpg", alt: "Lightbridge Academy: storefront entrance" },
+      { src: "/images/work/lightbridge-2.jpg", alt: "Lightbridge Academy: interior windows and doors" },
+      { src: "/images/work/lightbridge-3.jpg", alt: "Lightbridge Academy exterior" },
+      { src: "/images/work/lightbridge-4.jpg", alt: "Lightbridge Academy: facade detail" },
+    ],
   },
   {
     slug: "faz-daycare",
