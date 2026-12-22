@@ -339,7 +339,10 @@ export const PROJECTS: Project[] = [
     scope: "YKK AP exterior transom window and interior vestibule storefront, clear anodized, with 1\" Low-E glass.",
     scopeToConfirm: true,
     systems: "YKK AP, clear anodized",
-    photos: [],
+    photos: [
+      { src: "/images/work/michaels-1.jpg", alt: "Michaels Beckley, WV: storefront entrance and transom" },
+      { src: "/images/work/michaels-2.jpg", alt: "Michaels Beckley, WV: interior entrance vestibule" },
+    ],
   },
   {
     slug: "bmw-fairfax",
