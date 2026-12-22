@@ -322,7 +322,9 @@ export const PROJECTS: Project[] = [
     scope: "YKK AP exterior and interior vestibule storefronts with transoms over the sliding doors, clear anodized, plus Mirropane glass for the office window.",
     systems: "YKK AP storefront, clear anodized",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/aldi-1.jpg", alt: "ALDI Prince Frederick, MD: storefront entrance" },
+    ],
   },
   {
     slug: "michaels",
