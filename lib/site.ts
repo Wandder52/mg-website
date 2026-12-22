@@ -44,9 +44,9 @@ export const NAV: NavGroup[] = [
 ];
 
 export const STATS = [
-  { value: "2022", label: "U.S. operations established" },
+  { value: "20+", label: "Years leading industrial businesses" },
   { value: "150+", label: "Completed projects" },
-  { value: "13", label: "States plus Washington, DC with project experience" },
+  { value: "13 + DC", label: "States with project experience" },
 ];
 
 export const CAPABILITIES = [
@@ -111,7 +111,7 @@ export const FOUNDER = {
   name: "Ilia Lukoianov",
   role: "Founder & President",
   photo: "/images/team/ilia-lukoianov.jpg",
-  text: "Brings international experience in glazing and construction to every Mega Glass project.",
+  text: "20+ years leading manufacturing businesses. Leads Mega Glass operations and development.",
 };
 
 export const TEAM = [
