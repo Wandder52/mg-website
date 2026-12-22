@@ -323,7 +323,9 @@ export const PROJECTS: Project[] = [
     systems: "YKK AP storefront, clear anodized",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/aldi-1.jpg", alt: "ALDI Prince Frederick, MD: storefront entrance" },
+      { src: "/images/work/aldi-1.jpg", alt: "ALDI Charlotte Hall, MD: storefronts" },
+      { src: "/images/work/aldi-2.jpg", alt: "ALDI Prince Frederick, MD: storefronts and entrance" },
+      { src: "/images/work/aldi-3.jpg", alt: "ALDI Prince Frederick, MD: store interior" },
     ],
   },
   {
