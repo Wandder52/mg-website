@@ -444,7 +444,10 @@ export const PROJECTS: Project[] = [
     highlights: "Falcon panic devices and door operators, Norton closers, Schlage ALX locksets.",
     systems: "Kawneer thermally broken doors, Classic Bronze",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/delwebb-2.jpg", alt: "Del Webb Heathcote Village: The Cottage clubhouse and pool, aerial view" },
+      { src: "/images/work/delwebb-1.jpg", alt: "Del Webb Heathcote Village: clubhouse and amenities, aerial view" },
+    ],
   },
   {
     slug: "goose-creek-apartments",
