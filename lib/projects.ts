@@ -239,7 +239,6 @@ export const PROJECTS: Project[] = [
     photos: [
       { src: "/images/work/shake-a1.jpg", alt: "Shake Shack, Gainesville, VA: storefront" },
       { src: "/images/work/shake-a2.jpg", alt: "Shake Shack, Bethesda, MD: entrance" },
-      { src: "/images/work/shake-a3.jpg", alt: "Shake Shack, Union Station, Washington, DC" },
     ],
   },
   {
