@@ -578,6 +578,10 @@ export const PROJECTS: Project[] = [
     location: "Brunswick, MD",
     states: ["MD"],
     gc: "Morgan-Keller",
+    scope: "New storefront facade for a historic downtown building at 102 W Potomac Street: YKK AP thermally broken storefronts and an exterior double door in black, NanaWall folding glass walls, and brake metal wraps at the structural steel columns and beams.",
+    highlights: "1\" insulated tempered glass with Guardian SN 68 Low-E. NanaWall NW Aluminum 640 folding system in Signal Black.",
+    systems: "YKK AP YES 45 TU, 35D doors; NanaWall NW Aluminum 640",
+    scopeToConfirm: true,
     photos: [],
   },
   {
