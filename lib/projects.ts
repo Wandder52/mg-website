@@ -309,11 +309,11 @@ export const PROJECTS: Project[] = [
     location: "Towson, MD",
     states: ["MD"],
     gc: "GLR",
-    scope: "Kawneer 1600 curtain wall storefronts, exterior in Hartford Green and interior in clear anodized finish, an operable GlassVent door, aluminum column wraps and flashings. The photo shows a typical DICK'S Sporting Goods storefront, not the Towson store (photo: Tony Webster, CC BY-SA 2.0); project photos will be added later.",
+    scope: "Kawneer 1600 curtain wall storefronts, exterior in Hartford Green and interior in clear anodized finish, an operable GlassVent door, aluminum column wraps and flashings. The image is an illustration of the storefront; project photos will be added later.",
     scopeToConfirm: true,
     systems: "Kawneer 1600 curtain wall",
     photos: [
-      { src: "/images/work/dicks-1.jpg", alt: "Typical DICK'S Sporting Goods storefront with glass curtain wall (representative photo, not the Towson project)" },
+      { src: "/images/work/dicks-1.jpg", alt: "DICK'S Sporting Goods storefront, Towson, MD (illustration)" },
     ],
   },
   {
