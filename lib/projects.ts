@@ -423,11 +423,14 @@ export const PROJECTS: Project[] = [
     location: "Aldie, VA",
     states: ["VA"],
     gc: "Hubert",
-    scope: "Kawneer interior and exterior storefronts in dark bronze anodized finish, 9 narrow stile doors, fitness mirrors, and sill and head flashings.",
+    scope: "Kawneer interior and exterior storefronts in dark bronze anodized finish, 9 narrow stile doors, fitness mirrors, and sill and head flashings. Construction is in progress. Images shown are 3D renderings of the clubhouse; project photos will be added after completion.",
     highlights: "Thermally broken exterior doors. 1\" insulated tempered glass with Solarban 60 Low-E; all glass is tempered.",
     systems: "Kawneer Trifab 450 and 451T",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/parkside-1.jpg", alt: "Parkside Village Clubhouse: 3D rendering of the front facade" },
+      { src: "/images/work/parkside-2.jpg", alt: "Parkside Village Clubhouse: 3D rendering of the pool side" },
+    ],
   },
   {
     slug: "del-webb-heathcote-clubhouse",
