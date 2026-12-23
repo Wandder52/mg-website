@@ -710,7 +710,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "bethlehem-missionary-baptist-church",
-    name: "Bethlehem Missionary Baptist Church",
+    name: "Star of Bethlehem Missionary Baptist Church",
     market: "Public & Community",
     status: "In progress",
     location: "Triangle, VA",
@@ -720,7 +720,7 @@ export const PROJECTS: Project[] = [
     systems: "YKK AP YES 45 TU",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/bethlehem-1.jpg", alt: "Bethlehem Missionary Baptist Church, Triangle, VA (illustration)" },
+      { src: "/images/work/bethlehem-1.jpg", alt: "Star of Bethlehem Missionary Baptist Church, Triangle, VA (illustration)" },
       { src: "/images/work/bethlehem-2.jpg", alt: "Custom round stained-glass window (illustration)" },
       { src: "/images/work/bethlehem-3.jpg", alt: "Mega Glass shop drawing for the custom round glazing" },
     ],
