@@ -702,10 +702,12 @@ export const PROJECTS: Project[] = [
     location: "Triangle, VA",
     states: ["VA"],
     gc: "Miller Brothers",
-    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window.",
+    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window. Construction is in progress. The image is an illustration of the building; project photos will be added after completion.",
     systems: "YKK AP YES 45 TU",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/bethlehem-1.jpg", alt: "Bethlehem Missionary Baptist Church, Triangle, VA (illustration)" },
+    ],
   },
   {
     slug: "beckwith",
