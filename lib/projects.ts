@@ -404,13 +404,14 @@ export const PROJECTS: Project[] = [
     location: "Fairfax, VA",
     states: ["VA"],
     gc: "Doyle",
-    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage. The photo shows a typical BMW showroom, not this dealership (photo: Alan Hughes, CC BY-SA 2.0); project photos will be added after completion.",
+    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage. Construction is in progress; the photos show the existing dealership before the work.",
     scopeToConfirm: true,
     highlights: "1\" insulated glass with Solarban 70 Low-E coating, gray spandrel glass, PE-stamped shop drawings.",
     highlightsToConfirm: true,
     systems: "Kawneer 1600 curtain wall, Kawneer Trifab 451T",
     photos: [
-      { src: "/images/work/bmw-1.jpg", alt: "Typical BMW showroom with glass storefront (representative photo, not BMW of Fairfax)" },
+      { src: "/images/work/bmwf-23.jpg", alt: "BMW of Fairfax storefront before the renovation" },
+      { src: "/images/work/bmwf-15.jpg", alt: "BMW of Fairfax entrance and glass overhead door before the renovation" },
     ],
   },
   {
