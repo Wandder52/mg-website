@@ -404,13 +404,15 @@ export const PROJECTS: Project[] = [
     location: "Fairfax, VA",
     states: ["VA"],
     gc: "Doyle",
-    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage. Construction is in progress. The image is an illustration of the new storefront; project photos will be added after completion.",
+    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage. Construction is in progress: the first image is an illustration of the new storefront, followed by curtain wall elevations from the project drawings. Project photos will be added after completion.",
     scopeToConfirm: true,
     highlights: "1\" insulated glass with Solarban 70 Low-E coating, gray spandrel glass, PE-stamped shop drawings.",
     highlightsToConfirm: true,
     systems: "Kawneer 1600 curtain wall, Kawneer Trifab 451T",
     photos: [
       { src: "/images/work/bmw-fairfax-1.jpg", alt: "BMW of Fairfax new storefront (illustration)" },
+      { src: "/images/work/bmw-fairfax-2.jpg", alt: "BMW of Fairfax exterior curtain wall elevation CW01 (drawing)" },
+      { src: "/images/work/bmw-fairfax-3.jpg", alt: "BMW of Fairfax entrance curtain wall elevation CW02 (drawing)" },
     ],
   },
   {
@@ -421,10 +423,12 @@ export const PROJECTS: Project[] = [
     location: "Annapolis, MD",
     states: ["MD"],
     gc: "Chesapeake",
-    scope: "An aluminum storefront entrance door with hardware. The photo shows a typical Kia showroom, not this dealership (photo: Chris Light, CC BY-SA 4.0); project photos will be added after completion.",
+    scope: "An aluminum storefront entrance door with hardware. Construction is in progress: the first image is an illustration of the storefront, followed by the front elevation and our door shop drawing. Project photos will be added after completion.",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/kia-1.jpg", alt: "Typical Kia showroom with glass storefront (representative photo, not Fitzgerald Kia)" },
+      { src: "/images/work/kia-annapolis-1.jpg", alt: "Fitzgerald Kia Annapolis storefront (illustration)" },
+      { src: "/images/work/kia-annapolis-2.jpg", alt: "Fitzgerald Kia front building elevation (drawing)" },
+      { src: "/images/work/kia-annapolis-3.jpg", alt: "Mega Glass aluminum storefront door shop drawing for Fitzgerald Kia" },
     ],
   },
   {
@@ -702,11 +706,13 @@ export const PROJECTS: Project[] = [
     location: "Triangle, VA",
     states: ["VA"],
     gc: "Miller Brothers",
-    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window. Construction is in progress. The image is an illustration of the building; project photos will be added after completion.",
+    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window. Construction is in progress: the images are illustrations of the building and the custom round stained-glass window, plus our shop drawing for the round glazing. Project photos will be added after completion.",
     systems: "YKK AP YES 45 TU",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/bethlehem-1.jpg", alt: "Bethlehem Missionary Baptist Church, Triangle, VA (illustration)" },
+      { src: "/images/work/bethlehem-2.jpg", alt: "Custom round stained-glass window (illustration)" },
+      { src: "/images/work/bethlehem-3.jpg", alt: "Mega Glass shop drawing for the custom round glazing" },
     ],
   },
   {
