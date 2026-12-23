@@ -324,11 +324,13 @@ export const PROJECTS: Project[] = [
     location: "Manassas, VA",
     states: ["VA"],
     gc: "Doyle",
-    scope: "All aluminum entrances, storefronts, glass and glazing for a new Publix supermarket and two retail buildings: Kawneer Trifab 451T thermally broken exterior and interior storefronts, curtain wall, door hardware, glass film and frosted glass, and brake metal trims and flashings.",
+    scope: "All aluminum entrances, storefronts, glass and glazing for a new Publix supermarket and two retail buildings: Kawneer Trifab 451T thermally broken exterior and interior storefronts, curtain wall, door hardware, glass film and frosted glass, and brake metal trims and flashings. The photo shows a typical Publix storefront, not this store (photo: Harrison Keely, CC BY 4.0); project photos will be added after completion.",
     highlights: "1\" insulated tempered glass, 1/4\" tempered glass and spandrel glass.",
     systems: "Kawneer Trifab 451T",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/publix-ashland-1.jpg", alt: "Typical Publix storefront (representative photo, not the Ashland Square store)" },
+    ],
   },
   {
     slug: "publix-winchester",
@@ -338,10 +340,12 @@ export const PROJECTS: Project[] = [
     location: "Winchester, VA",
     states: ["VA"],
     gc: "Chesapeake",
-    scope: "Storefronts and doors for Publix #2124 at Cedar Valley Square: Kawneer Trifab 451T storefront with a medium stile double door, Kawneer veneer system with spandrel glazing, exterior and interior windows, a sliding window, door lites and installation of the pharmacy drive-thru window.",
+    scope: "Storefronts and doors for Publix #2124 at Cedar Valley Square: Kawneer Trifab 451T storefront with a medium stile double door, Kawneer veneer system with spandrel glazing, exterior and interior windows, a sliding window, door lites and installation of the pharmacy drive-thru window. The photo shows a typical Publix storefront, not this store (photo: Harrison Keely, CC BY 4.0); project photos will be added after completion.",
     systems: "Kawneer Trifab 451T, clear anodized; Kawneer veneer system",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/publix-winchester-1.jpg", alt: "Typical Publix storefront with aluminum storefront glazing (representative photo, not the Winchester store)" },
+    ],
   },
   {
     slug: "walmart-middle-river",
