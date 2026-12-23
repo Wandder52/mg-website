@@ -550,10 +550,12 @@ export const PROJECTS: Project[] = [
     location: "Washington, DC",
     states: ["DC"],
     gc: "Remington",
-    scope: "New aluminum storefronts with doors for six retail spaces.",
+    scope: "Storefront windows and doors for the new townhouse and retail building at 3400 Connecticut Avenue in the Cleveland Park Historic District: aluminum storefronts with doors for the ground-floor retail spaces and the townhouse windows and entry doors.",
     systems: "Aluminum storefront",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/cp3400-1.jpg", alt: "3400 Connecticut Avenue: new townhouse building, Cleveland Park" },
+    ],
   },
   {
     slug: "the-blairs",
