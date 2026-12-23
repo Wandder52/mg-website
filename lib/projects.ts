@@ -355,10 +355,12 @@ export const PROJECTS: Project[] = [
     location: "Middle River, MD",
     states: ["MD"],
     gc: "Doyle",
-    scope: "Storefronts for Walmart Store #3941: Kawneer Trifab 451T exterior windows in clear anodized finish, vestibule window with a single door, two interior storefront doors, brake metal sill flashings and tempered glass vision panels for interior doors.",
+    scope: "Storefronts for Walmart Store #3941: Kawneer Trifab 451T exterior windows in clear anodized finish, vestibule window with a single door, two interior storefront doors, brake metal sill flashings and tempered glass vision panels for interior doors. The image is an illustration of the storefront; project photos will be added after completion.",
     systems: "Kawneer Trifab 451T VG, clear anodized",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/walmart-1.jpg", alt: "Walmart storefront, Middle River, MD (illustration)" },
+    ],
   },
   {
     slug: "aldi",
