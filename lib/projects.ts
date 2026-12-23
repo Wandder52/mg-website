@@ -402,12 +402,14 @@ export const PROJECTS: Project[] = [
     location: "Fairfax, VA",
     states: ["VA"],
     gc: "Doyle",
-    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage.",
+    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage. The photo shows a typical BMW showroom, not this dealership (photo: Alan Hughes, CC BY-SA 2.0); project photos will be added after completion.",
     scopeToConfirm: true,
     highlights: "1\" insulated glass with Solarban 70 Low-E coating, gray spandrel glass, PE-stamped shop drawings.",
     highlightsToConfirm: true,
     systems: "Kawneer 1600 curtain wall, Kawneer Trifab 451T",
-    photos: [],
+    photos: [
+      { src: "/images/work/bmw-1.jpg", alt: "Typical BMW showroom with glass storefront (representative photo, not BMW of Fairfax)" },
+    ],
   },
   {
     slug: "fitzgerald-kia",
@@ -417,9 +419,11 @@ export const PROJECTS: Project[] = [
     location: "Annapolis, MD",
     states: ["MD"],
     gc: "Chesapeake",
-    scope: "An aluminum storefront entrance door with hardware.",
+    scope: "An aluminum storefront entrance door with hardware. The photo shows a typical Kia showroom, not this dealership (photo: Chris Light, CC BY-SA 4.0); project photos will be added after completion.",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/kia-1.jpg", alt: "Typical Kia showroom with glass storefront (representative photo, not Fitzgerald Kia)" },
+    ],
   },
   {
     slug: "cadillac-chantilly",
