@@ -144,9 +144,13 @@ export const PROJECTS: Project[] = [
     states: ["NY"],
     gc: "Doyle",
     locations: "2 locations",
-    scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance.",
+    scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance. Construction is in progress. The photos show the Club Studio brand standard at another location built by the same general contractor (Doyle); photos of our New York locations will be added after completion.",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/clubstudio-1.jpg", alt: "Club Studio pool (brand standard, another location)" },
+      { src: "/images/work/clubstudio-2.jpg", alt: "Club Studio locker room with backlit mirrors (brand standard, another location)" },
+      { src: "/images/work/clubstudio-3.jpg", alt: "Club Studio fitness floor (brand standard, another location)" },
+    ],
   },
   {
     slug: "pinnacle-towers",
