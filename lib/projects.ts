@@ -671,10 +671,12 @@ export const PROJECTS: Project[] = [
     location: "Philomont, VA",
     states: ["VA"],
     gc: "Coakley & Williams",
-    scope: "Aluminum storefronts, curtain wall, doors and glazing for the new Loudoun County fire and rescue station.",
+    scope: "Aluminum storefronts, curtain wall, doors and glazing for the new Loudoun County fire and rescue station. Construction is in progress. The image is the architect's rendering of the station (Loudoun County); project photos will be added after completion.",
     systems: "YKK AP",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/philomont-1.jpg", alt: "Philomont Fire and Rescue Station #8, architect rendering" },
+    ],
   },
   {
     slug: "pinefield-ems-station",
@@ -684,11 +686,13 @@ export const PROJECTS: Project[] = [
     location: "Waldorf, MD",
     states: ["MD"],
     gc: "Doyle",
-    scope: "Kawneer curtain wall and storefront, four aluminum doors, glass for hollow metal doors including fire-protective glass, two transaction windows and privacy film.",
+    scope: "Kawneer curtain wall and storefront, four aluminum doors, glass for hollow metal doors including fire-protective glass, two transaction windows and privacy film. Construction is in progress. The image is the architect's rendering of the station (Arel Architects, via Doyle Construction); project photos will be added after completion.",
     highlights: "Clear anodized finish. Insulated Low-E, spandrel and shadow box glass. Welded aluminum box frames with custom powder coat.",
     systems: "Kawneer 1600 curtain wall, 451T storefront",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/pinefield-1.jpg", alt: "Pinefield Fire and EMS Station, architect rendering" },
+    ],
   },
   {
     slug: "bethlehem-missionary-baptist-church",
