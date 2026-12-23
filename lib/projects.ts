@@ -342,6 +342,19 @@ export const PROJECTS: Project[] = [
     photos: [],
   },
   {
+    slug: "walmart-middle-river",
+    name: "Walmart Middle River",
+    market: "Retail",
+    status: "In progress",
+    location: "Middle River, MD",
+    states: ["MD"],
+    gc: "Doyle",
+    scope: "Storefronts for Walmart Store #3941: Kawneer Trifab 451T exterior windows in clear anodized finish, vestibule window with a single door, two interior storefront doors, brake metal sill flashings and tempered glass vision panels for interior doors.",
+    systems: "Kawneer Trifab 451T VG, clear anodized",
+    scopeToConfirm: true,
+    photos: [],
+  },
+  {
     slug: "aldi",
     name: "Aldi",
     market: "Retail",
@@ -686,10 +699,12 @@ export const PROJECTS: Project[] = [
     location: "Crested Butte, CO",
     states: ["CO"],
     gc: "Digney York",
-    scope: "Hotel and condo renovation: more than 250 YKK balcony doors, over 180 thermally broken windows, storefronts and entrances, plus glazing for hotel rooms and the fitness room.",
+    scope: "Renovation of the former Elevation Hotel & Spa at the base of Mt. Crested Butte into The Beckwith hotel and residences: more than 250 YKK balcony doors, over 180 thermally broken windows, storefronts and entrances, plus glazing for hotel rooms and the fitness room. Construction is in progress; the photo shows the hotel before renovation.",
     scopeToConfirm: true,
     systems: "YKK AP doors and windows, dark bronze anodized",
-    photos: [],
+    photos: [
+      { src: "/images/work/beckwith-1.jpg", alt: "The Beckwith (former Elevation Hotel), Crested Butte, CO, before renovation" },
+    ],
   },
 ];
 
