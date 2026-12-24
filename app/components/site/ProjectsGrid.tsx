@@ -46,11 +46,13 @@ export function ProjectsGrid({
   withFilters = false,
   initialMarket,
   className,
+  swipeOnMobile = false,
 }: {
   projects: Project[];
   withFilters?: boolean;
   initialMarket?: string;
   className?: string;
+  swipeOnMobile?: boolean;
 }) {
   const [market, setMarket] = useState<Market | "All">(
     MARKETS.includes(initialMarket as Market) ? (initialMarket as Market) : "All",
@@ -82,7 +84,7 @@ export function ProjectsGrid({
           ))}
         </div>
       )}
-      <div className="grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <div className={cn(swipeOnMobile && "mg-swipe", "grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3")}>
         {list.map((p) => (
           <ProjectCard key={p.slug} p={p} />
         ))}
