@@ -19,7 +19,7 @@ export default function ProjectsPage() {
         <section className="py-16 md:py-20">
           <Wrap>
             <Eyebrow>Portfolio</Eyebrow>
-            <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">Selected <span className="text-mg-teal">commercial work</span></h1>
+            <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">All <span className="text-mg-teal">projects</span></h1>
             <p className="mt-5 max-w-2xl text-mg-muted">
               Explore projects by market. Repeat-client programs are grouped by brand. Select a project to view location,
               general contractor and scope.
