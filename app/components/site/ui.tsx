@@ -37,8 +37,15 @@ export function ButtonLink({
     "outline-light": "border border-white/70 text-white hover:border-mg-orange hover:bg-mg-orange",
   }[variant];
   return (
-    <Link href={href} className={cn("inline-flex items-center gap-2 rounded-lg px-6 py-3.5 text-[15px] font-semibold transition duration-200", styles, className)}>
-      {children}
+    <Link href={href} className={cn("inline-flex items-center gap-2 rounded-lg px-6 py-3.5 text-[15px] font-semibold transition-colors duration-300", styles, className)}>
+      {typeof children === "string" && children.endsWith("→") ? (
+        <>
+          {children.slice(0, -1).trimEnd()}
+          <span aria-hidden className="mg-arrow">→</span>
+        </>
+      ) : (
+        children
+      )}
     </Link>
   );
 }

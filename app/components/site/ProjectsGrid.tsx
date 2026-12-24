@@ -19,7 +19,7 @@ function ProjectCard({ p }: { p: Project }) {
             alt={photo.alt}
             fill
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-            className="object-cover transition duration-500 group-hover:scale-[1.03]"
+            className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
           />
         ) : (
           <PhotoPending label={p.name} />
@@ -28,7 +28,7 @@ function ProjectCard({ p }: { p: Project }) {
       <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-mg-teal">
         {p.market} · {p.status}
       </p>
-      <h3 className="mt-1 text-xl font-bold text-mg-ink group-hover:text-mg-orange">{p.name}</h3>
+      <h3 className="mt-1 text-xl font-bold text-mg-ink transition-colors duration-300 group-hover:text-mg-orange">{p.name}</h3>
       <p className="mt-1 text-sm text-mg-muted">{projectMeta(p)}</p>
       {p.scope && <p className="mt-2 line-clamp-2 text-sm leading-6 text-mg-ink/80">{p.scope}</p>}
       {p.locations && (
@@ -36,7 +36,7 @@ function ProjectCard({ p }: { p: Project }) {
           {p.locations}
         </span>
       )}
-      <span className="mt-3 text-sm font-semibold text-mg-teal group-hover:text-mg-orange">View project →</span>
+      <span className="mt-3 text-sm font-semibold text-mg-teal transition-colors group-hover:text-mg-orange">View project <span aria-hidden className="mg-arrow">→</span></span>
     </Link>
   );
 }
@@ -85,8 +85,10 @@ export function ProjectsGrid({
         </div>
       )}
       <div className={cn(swipeOnMobile && "mg-swipe", "grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3")}>
-        {list.map((p) => (
-          <ProjectCard key={p.slug} p={p} />
+        {list.map((p, i) => (
+          <div key={p.slug} data-reveal style={{ "--mg-delay": `${(i % 3) * 100}ms` } as React.CSSProperties}>
+            <ProjectCard p={p} />
+          </div>
         ))}
       </div>
     </div>

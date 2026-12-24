@@ -1,67 +1,21 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import type { Logo } from "@/lib/site";
 import { LogoTile } from "./ui";
 
 /**
- * Slow logo carousel: every STEP_MS the strip moves one tile to the left and the next logo comes in.
- * The list is rendered twice so the loop can jump back to the start without a visible gap.
+ * Continuous logo strip: moves left at a steady pace with no stops, pauses on hover.
+ * The list is rendered twice and the strip slides by exactly half, so the loop has no seam.
  */
-const STEP_MS = 1300;
-const MOVE_MS = 600;
+const SECONDS_PER_LOGO = 3;
 
 export function LogoCarousel({ logos }: { logos: Logo[] }) {
-  const [index, setIndex] = useState(0);
-  const [animate, setAnimate] = useState(true);
-  const [paused, setPaused] = useState(false);
-  const [perView, setPerView] = useState(6);
-
-  useEffect(() => {
-    const update = () => setPerView(window.innerWidth >= 1024 ? 6 : window.innerWidth >= 640 ? 3 : 2);
-    update();
-    window.addEventListener("resize", update);
-    return () => window.removeEventListener("resize", update);
-  }, []);
-
-  useEffect(() => {
-    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const t = setInterval(() => {
-      setAnimate(true);
-      setIndex((i) => i + 1);
-    }, STEP_MS);
-    return () => clearInterval(t);
-  }, [paused]);
-
-  // After the last original logo has moved out, jump back to the start without animation.
-  useEffect(() => {
-    if (index < logos.length) return;
-    const t = setTimeout(() => {
-      setAnimate(false);
-      setIndex(0);
-    }, MOVE_MS);
-    return () => clearTimeout(t);
-  }, [index, logos.length]);
-
-  const tile = 100 / perView;
   const items = [...logos, ...logos];
-
   return (
-    <div
-      className="overflow-hidden"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      aria-label="General contractors we work with"
-    >
-      <div
-        className="flex"
-        style={{
-          transform: `translateX(-${index * tile}%)`,
-          transition: animate ? `transform ${MOVE_MS}ms ease` : "none",
-        }}
-      >
+    <div className="mg-marquee overflow-hidden" aria-label="General contractors we work with">
+      <div className="mg-marquee-track flex w-max" style={{ animationDuration: `${logos.length * SECONDS_PER_LOGO}s` }}>
         {items.map((c, i) => (
-          <div key={`${c.name}-${i}`} className="shrink-0 px-1.5" style={{ width: `${tile}%` }} aria-hidden={i >= logos.length}>
+          <div key={`${c.name}-${i}`} className="mg-marquee-item shrink-0 px-1.5" aria-hidden={i >= logos.length}>
             <LogoTile name={c.name} logo={c.logo} ratio={c.ratio} />
           </div>
         ))}

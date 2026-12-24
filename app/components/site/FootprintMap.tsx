@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { US_STATES, HQ_POINT } from "@/lib/us-states";
 import { FOOTPRINT_STATES, STATE_NAMES } from "@/lib/projects";
 
@@ -14,13 +14,25 @@ export function FootprintMap() {
   const active = new Set(FOOTPRINT_STATES);
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [visible, setVisible] = useState(false);
+  const [reduced, setReduced] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+
+  // Start cycling only when the block is on screen, and stop again when it leaves.
+  useEffect(() => {
+    setReduced(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    if (!box.current) return;
+    const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { threshold: 0.35 });
+    io.observe(box.current);
+    return () => io.disconnect();
+  }, []);
   const current = ORDER[i];
 
   useEffect(() => {
-    if (paused) return;
+    if (paused || !visible || reduced) return;
     const t = setInterval(() => setI((n) => (n + 1) % ORDER.length), STEP_MS);
     return () => clearInterval(t);
-  }, [paused]);
+  }, [paused, visible, reduced]);
 
   const fillFor = (id: string) => {
     if (!active.has(id)) return "fill-[#e4eaeb]";
@@ -30,6 +42,7 @@ export function FootprintMap() {
 
   return (
     <div
+      ref={box}
       className="grid items-stretch gap-8 lg:grid-cols-[1.6fr_1fr]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
