@@ -45,16 +45,25 @@ export function FootprintMap() {
             <title>Headquarters: Vienna, VA</title>
           </circle>
         </svg>
-        <p className="mt-3 text-xs text-mg-muted">Teal: project footprint · Orange: state under the cursor · Dark dot: HQ Vienna, VA</p>
-      </div>
+              </div>
 
-      <ul className="flex flex-wrap gap-2">
-        {FOOTPRINT_STATES.map((s) => (
-          <li key={s} className="rounded-lg border border-mg-line bg-white px-4 py-2.5 text-sm font-semibold text-mg-ink">
-            {STATE_NAMES[s]}
-          </li>
-        ))}
-      </ul>
+      <div className="rounded-xl border border-mg-line bg-white p-6 md:p-8">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-mg-teal">Where we have worked</p>
+        <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3">
+          {[...FOOTPRINT_STATES]
+            .sort((a, b) => STATE_NAMES[a].localeCompare(STATE_NAMES[b]))
+            .map((s) => (
+              <li key={s} className="flex items-center gap-2.5 text-[15px] text-mg-ink">
+                <span className="h-2 w-2 shrink-0 rounded-full bg-mg-teal" aria-hidden />
+                {STATE_NAMES[s]}
+              </li>
+            ))}
+        </ul>
+        <p className="mt-6 flex items-center gap-2.5 border-t border-mg-line pt-5 text-sm text-mg-muted">
+          <span className="h-2 w-2 shrink-0 rounded-full bg-mg-night" aria-hidden />
+          Headquarters: Vienna, VA
+        </p>
+      </div>
     </div>
   );
 }
