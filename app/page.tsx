@@ -2,11 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Header } from "./components/layout/Header";
 import { Footer } from "./components/layout/Footer";
-import { ButtonLink, CtaBand, Eyebrow, H2, Wrap, LogoTile } from "./components/site/ui";
+import { ButtonLink, CtaBand, Eyebrow, H2, Wrap } from "./components/site/ui";
 import { ProjectsGrid } from "./components/site/ProjectsGrid";
-import { FootprintMap } from "./components/site/FootprintMap";
-import { MARKETS, PROJECTS } from "@/lib/projects";
-import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, MATERIALS, STATS } from "@/lib/site";
+import { FOOTPRINT_STATES, MARKETS, PROJECTS, STATE_NAMES } from "@/lib/projects";
+import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, MATERIALS, MORE_CONTRACTOR_LOGOS, STATS } from "@/lib/site";
+import { LogoCarousel } from "./components/site/LogoCarousel";
 
 const HOME_PROJECTS = ["dfw-hyatt", "academy-sports", "tesla", "university-of-florida", "gdit-innovation-center", "keller-williams-tysons"]
   .map((s) => PROJECTS.find((p) => p.slug === s)!)
@@ -58,10 +58,8 @@ export default function Home() {
           <Wrap>
             <Eyebrow>General contractors</Eyebrow>
             <H2>Relationships <span className="text-mg-teal">built on expertise</span></H2>
-            <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-              {KEY_CONTRACTORS.map((c) => (
-                <LogoTile key={c.name} name={c.name} logo={c.logo} ratio={c.ratio} />
-              ))}
+            <div className="-mx-1.5 mt-10">
+              <LogoCarousel logos={[...KEY_CONTRACTORS, ...MORE_CONTRACTOR_LOGOS]} />
             </div>
             <div className="mt-8">
               <ButtonLink href="/customers" variant="outline">Explore our customers →</ButtonLink>
@@ -70,7 +68,7 @@ export default function Home() {
         </section>
 
         {/* Who we are */}
-        <section id="who-we-are" className="scroll-mt-24 bg-mg-mist py-20">
+        <section id="who-we-are" className="bg-mg-mist py-20">
           <Wrap className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-center">
             <div>
               <Eyebrow>Who we are</Eyebrow>
@@ -86,7 +84,7 @@ export default function Home() {
                   facade work in several countries and knows both European and U.S. systems.
                 </p>
                 <p>
-                  Since 2022 we have completed 150+ glass and aluminum packages for general contractors in 13 states
+                  Since 2022 we have completed 150+ glass and aluminum packages for general contractors in 14 states
                   and Washington, DC: hotels, retail chains, auto dealerships, banks, fitness clubs and offices.
                 </p>
                 <p>
@@ -96,14 +94,14 @@ export default function Home() {
               </div>
               <div className="mt-8 grid max-w-xl grid-cols-3 gap-3">
                 {STATS.map((s) => (
-                  <div key={s.label} className="bg-white p-5">
+                  <div key={s.label} className="rounded-xl bg-white p-5">
                     <p className="text-3xl font-bold text-mg-ink md:text-4xl">{s.value}</p>
                     <p className="mt-2 text-xs leading-5 text-mg-muted">{s.label}</p>
                   </div>
                 ))}
               </div>
             </div>
-            <div className="mx-auto w-full max-w-sm border border-mg-line bg-white">
+            <div className="mx-auto w-full max-w-sm overflow-hidden rounded-xl border border-mg-line bg-white">
               <Image
                 src={FOUNDER.photo}
                 alt={FOUNDER.name}
@@ -127,7 +125,7 @@ export default function Home() {
             <H2>Commercial glazing <span className="text-mg-teal">services</span></H2>
             <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {CAPABILITIES.map((c, i) => (
-                <div key={c.title} className="group overflow-hidden border border-mg-line bg-white">
+                <div key={c.title} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
                       src={c.image}
@@ -149,13 +147,13 @@ export default function Home() {
         </section>
 
         {/* Materials */}
-        <section id="materials" className="scroll-mt-24 pb-20">
+        <section id="materials" className="pb-20">
           <Wrap>
             <Eyebrow>Materials</Eyebrow>
             <H2>Materials <span className="text-mg-teal">we work with</span></H2>
             <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {MATERIALS.map((m) => (
-                <div key={m.title} className="group overflow-hidden border border-mg-line bg-white">
+                <div key={m.title} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
                       src={m.image}
@@ -200,7 +198,7 @@ export default function Home() {
                 <Link
                   key={m}
                   href={`/projects?market=${encodeURIComponent(m)}`}
-                  className="flex min-h-[72px] items-center justify-center bg-mg-teal px-3 text-center text-sm font-semibold text-white transition hover:bg-mg-orange"
+                  className="flex min-h-[72px] items-center justify-center rounded-xl bg-mg-teal px-3 text-center text-sm font-semibold text-white transition hover:bg-mg-orange"
                 >
                   {m}
                 </Link>
@@ -215,12 +213,15 @@ export default function Home() {
             <Eyebrow>Our footprint</Eyebrow>
             <H2>Based in Virginia <span className="text-mg-teal">Building beyond</span></H2>
             <p className="mt-4 max-w-2xl text-mg-muted">
-              Project experience across 13 states and Washington, DC, including current work. Select a highlighted state
-              to explore selected references.
+              Project experience across 14 states and Washington, DC, including current work.
             </p>
-            <div className="mt-10">
-              <FootprintMap />
-            </div>
+            <ul className="mt-8 flex flex-wrap gap-2">
+              {FOOTPRINT_STATES.map((s) => (
+                <li key={s} className="rounded-lg border border-mg-line bg-white px-4 py-2.5 text-sm font-semibold text-mg-ink">
+                  {STATE_NAMES[s]}
+                </li>
+              ))}
+            </ul>
           </Wrap>
         </section>
 
