@@ -46,7 +46,7 @@ export const NAV: NavGroup[] = [
 export const STATS = [
   { value: "20+", label: "Years leading industrial businesses" },
   { value: "150+", label: "Completed projects" },
-  { value: "14", label: "States with project experience" },
+  { value: "15+", label: "States with project experience" },
 ];
 
 export const CAPABILITIES = [
