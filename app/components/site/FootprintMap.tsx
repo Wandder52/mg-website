@@ -16,7 +16,7 @@ export function FootprintMap() {
             <path
               key={s.id}
               d={s.d}
-              className={active.has(s.id) ? "fill-[#0b7f83]" : "fill-[#e4eaeb]"}
+              className={active.has(s.id) ? "fill-[#0b7f83] transition-colors duration-200 hover:fill-[#ff5c14]" : "fill-[#e4eaeb]"}
               stroke="#ffffff"
               strokeWidth={1}
             >
@@ -38,14 +38,14 @@ export function FootprintMap() {
               {s.id}
             </text>
           ))}
-          <circle cx={DC_POINT.x} cy={DC_POINT.y} r={7} stroke="#fff" strokeWidth={2} className="fill-[#0b7f83]">
+          <circle cx={DC_POINT.x} cy={DC_POINT.y} r={7} stroke="#fff" strokeWidth={2} className="fill-[#0b7f83] transition-colors duration-200 hover:fill-[#ff5c14]">
             <title>Washington, DC: project experience</title>
           </circle>
           <circle cx={HQ_POINT.x} cy={HQ_POINT.y} r={5} fill="#102a31" stroke="#fff" strokeWidth={1.5}>
             <title>Headquarters: Vienna, VA</title>
           </circle>
         </svg>
-        <p className="mt-3 text-xs text-mg-muted">Teal: project footprint · Dark dot: HQ Vienna, VA</p>
+        <p className="mt-3 text-xs text-mg-muted">Teal: project footprint · Orange: state under the cursor · Dark dot: HQ Vienna, VA</p>
       </div>
 
       <ul className="flex flex-wrap gap-2">
