@@ -246,3 +246,31 @@ body {
   .mg-swipe-sm { gap: 10px !important; }
   .mg-swipe-sm > * { flex-basis: 42%; }
 }
+
+/* Market tiles styled as glass panes */
+.mg-glass-tile {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(11, 127, 131, 0.18) 0%, rgba(11, 127, 131, 0.07) 55%, rgba(11, 127, 131, 0.14) 100%);
+  border: 1px solid rgba(11, 127, 131, 0.35);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 0 0 3px rgba(255, 255, 255, 0.35), 0 1px 2px rgba(16, 60, 67, 0.06);
+  backdrop-filter: blur(6px);
+  transition: background 250ms ease, border-color 250ms ease, color 250ms ease, transform 250ms ease;
+}
+.mg-glass-tile::before {
+  content: "";
+  position: absolute;
+  inset: -40% auto -40% -30%;
+  width: 45%;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.55) 50%, rgba(255, 255, 255, 0) 100%);
+  transform: rotate(18deg);
+  transition: left 600ms ease;
+  pointer-events: none;
+}
+.mg-glass-tile:hover {
+  background: var(--color-mg-orange);
+  border-color: var(--color-mg-orange);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.mg-glass-tile:hover::before { left: 110%; }
