@@ -51,17 +51,27 @@ export function Header() {
           &ldquo;photo pending&rdquo; need approval before launch.
         </div>
       )}
-      <div className={`transition-all duration-300 ${overlay ? "border-b border-transparent bg-transparent" : "border-b border-mg-line bg-white/95 shadow-[0_1px_12px_rgba(16,60,67,0.06)] backdrop-blur"}`}>
-        <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 transition-all duration-300 sm:px-6 lg:px-8 ${overlay ? "h-[108px]" : "h-[84px]"}`}>
+      <div className={`transition-[background-color,border-color,box-shadow] duration-500 ease-out ${overlay ? "border-b border-transparent bg-transparent" : "border-b border-mg-line bg-white/95 shadow-[0_1px_12px_rgba(16,60,67,0.06)] backdrop-blur"}`}>
+        <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 transition-[height] duration-500 ease-out sm:px-6 lg:px-8 ${overlay ? "h-[108px]" : "h-[84px]"}`}>
           <Link href="/" className="flex items-center" aria-label="Mega Glass home">
-            <Image
-              src={overlay ? SITE.logoHero : SITE.logo}
-              alt="Mega Glass"
-              width={640}
-              height={315}
-              priority
-              className={`w-auto transition-all duration-300 ${overlay ? "h-16" : "h-12"}`}
-            />
+            <span className={`relative block transition-all duration-500 ${overlay ? "h-16" : "h-12"}`} style={{ aspectRatio: "640 / 315" }}>
+              <Image
+                src={SITE.logoHero}
+                alt=""
+                width={640}
+                height={315}
+                priority
+                className={`absolute inset-0 h-full w-full transition-opacity duration-500 ${overlay ? "opacity-100" : "opacity-0"}`}
+              />
+              <Image
+                src={SITE.logo}
+                alt="Mega Glass"
+                width={640}
+                height={315}
+                priority
+                className={`absolute inset-0 h-full w-full transition-opacity duration-500 ${overlay ? "opacity-0" : "opacity-100"}`}
+              />
+            </span>
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -69,13 +79,13 @@ export function Header() {
               <div key={g.label} className="group relative">
                 <Link
                   href={g.href}
-                  className={`flex items-center gap-1.5 px-3.5 py-7 text-[15px] font-semibold tracking-tight transition-colors ${linkColor}`}
+                  className={`flex items-center gap-1.5 px-3.5 py-7 text-[15px] font-semibold tracking-tight transition-colors duration-500 ${linkColor}`}
                 >
                   {g.label}
-                  {g.items.length > 0 && <ChevronDown className="h-4 w-4 opacity-70 transition group-hover:rotate-180" />}
+                  {g.items.length > 0 && <ChevronDown className="h-4 w-4 opacity-70 transition-transform duration-200 group-hover:rotate-180" />}
                 </Link>
                 {g.items.length > 0 && (
-                <div className="invisible absolute left-0 top-full w-60 overflow-hidden rounded-xl border border-mg-line bg-white py-2 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <div className="invisible absolute left-0 top-full w-60 translate-y-1.5 overflow-hidden rounded-xl border border-mg-line bg-white py-2 opacity-0 shadow-lg transition-[opacity,transform,visibility] duration-200 ease-out group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
                   {g.items.map((it) => (
                     <Link
                       key={it.label}
@@ -93,16 +103,16 @@ export function Header() {
               href={SITE.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className={`px-3 text-[15px] transition-colors ${subColor}`}
+              className={`px-3 text-[15px] transition-colors duration-500 ${subColor}`}
             >
               LinkedIn
             </a>
-            <a href={SITE.phoneHref} className={`px-3 text-[15px] transition-colors ${subColor}`}>
+            <a href={SITE.phoneHref} className={`px-3 text-[15px] transition-colors duration-500 ${subColor}`}>
               {SITE.phone}
             </a>
             <Link
               href="/contact"
-              className="ml-3 bg-mg-orange px-6 py-3 text-[15px] font-semibold text-white transition hover:bg-mg-orange-dark"
+              className="ml-3 rounded-lg bg-mg-orange px-6 py-3 text-[15px] font-semibold text-white transition hover:bg-mg-orange-dark"
             >
               Contact
             </Link>
