@@ -26,6 +26,16 @@ export function Header() {
   const linkColor = overlay ? "text-white hover:text-mg-orange" : "text-mg-ink hover:text-mg-orange";
   const subColor = overlay ? "text-white/80 hover:text-mg-orange" : "text-mg-muted hover:text-mg-orange";
 
+  // Anchor links land each section right under the fixed header (84px bar + preview banner, if any).
+  useEffect(() => {
+    const banner = document.getElementById("mg-preview-banner");
+    const set = () =>
+      document.documentElement.style.setProperty("--mg-header", `${84 + (banner ? banner.offsetHeight : 0)}px`);
+    set();
+    window.addEventListener("resize", set);
+    return () => window.removeEventListener("resize", set);
+  }, []);
+
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
@@ -36,7 +46,7 @@ export function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 mg-noprint">
       {IS_PREVIEW && (
-        <div className="bg-amber-100 px-4 py-1 text-center text-[11px] text-amber-900">
+        <div id="mg-preview-banner" className="bg-amber-100 px-4 py-1 text-center text-[11px] text-amber-900">
           Preview for internal review. Not published. Items marked &ldquo;to confirm&rdquo; and
           &ldquo;photo pending&rdquo; need approval before launch.
         </div>
@@ -65,7 +75,7 @@ export function Header() {
                   {g.items.length > 0 && <ChevronDown className="h-4 w-4 opacity-70 transition group-hover:rotate-180" />}
                 </Link>
                 {g.items.length > 0 && (
-                <div className="invisible absolute left-0 top-full w-60 border border-mg-line bg-white py-2 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <div className="invisible absolute left-0 top-full w-60 overflow-hidden rounded-xl border border-mg-line bg-white py-2 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                   {g.items.map((it) => (
                     <Link
                       key={it.label}
