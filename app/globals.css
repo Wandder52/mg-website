@@ -226,3 +226,23 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 .mg-state-in { animation: mg-state-in 500ms ease both; }
+
+/* Mobile: card rows scroll sideways instead of stacking */
+@media (max-width: 639px) {
+  .mg-swipe {
+    display: flex !important;
+    gap: 16px !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding: 0 1rem 4px;
+    scroll-padding-left: 1rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mg-swipe::-webkit-scrollbar { display: none; }
+  .mg-swipe > * { flex: 0 0 80%; scroll-snap-align: start; }
+  .mg-swipe-sm { gap: 10px !important; }
+  .mg-swipe-sm > * { flex-basis: 42%; }
+}

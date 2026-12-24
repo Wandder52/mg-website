@@ -123,7 +123,7 @@ export default function Home() {
           <Wrap>
             <Eyebrow>Capabilities</Eyebrow>
             <H2>Commercial glazing <span className="text-mg-teal">services</span></H2>
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mg-swipe mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {CAPABILITIES.map((c, i) => (
                 <div key={c.title} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
                   <div className="relative aspect-[4/3] overflow-hidden">
@@ -151,7 +151,7 @@ export default function Home() {
           <Wrap>
             <Eyebrow>Materials</Eyebrow>
             <H2>Materials <span className="text-mg-teal">we work with</span></H2>
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mg-swipe mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {MATERIALS.map((m) => (
                 <div key={m.title} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
                   <div className="relative aspect-[4/3] overflow-hidden">
@@ -184,7 +184,7 @@ export default function Home() {
               </div>
               <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
             </div>
-            <ProjectsGrid projects={HOME_PROJECTS} className="mt-12" />
+            <ProjectsGrid projects={HOME_PROJECTS} className="mt-12" swipeOnMobile />
           </Wrap>
         </section>
 
@@ -193,7 +193,7 @@ export default function Home() {
           <Wrap>
             <Eyebrow>Markets</Eyebrow>
             <H2>Commercial <span className="text-mg-teal">environments</span></H2>
-            <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+            <div className="mg-swipe mg-swipe-sm mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
               {MARKETS.map((m) => (
                 <Link
                   key={m}
