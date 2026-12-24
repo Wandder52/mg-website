@@ -4,7 +4,8 @@ import { Header } from "./components/layout/Header";
 import { Footer } from "./components/layout/Footer";
 import { ButtonLink, CtaBand, Eyebrow, H2, Wrap } from "./components/site/ui";
 import { ProjectsGrid } from "./components/site/ProjectsGrid";
-import { FOOTPRINT_STATES, MARKETS, PROJECTS, STATE_NAMES } from "@/lib/projects";
+import { MARKETS, PROJECTS } from "@/lib/projects";
+import { FootprintMap } from "./components/site/FootprintMap";
 import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, MATERIALS, MORE_CONTRACTOR_LOGOS, STATS } from "@/lib/site";
 import { LogoCarousel } from "./components/site/LogoCarousel";
 
@@ -215,13 +216,9 @@ export default function Home() {
             <p className="mt-4 max-w-2xl text-mg-muted">
               Project experience across 14 states and Washington, DC, including current work.
             </p>
-            <ul className="mt-8 flex flex-wrap gap-2">
-              {FOOTPRINT_STATES.map((s) => (
-                <li key={s} className="rounded-lg border border-mg-line bg-white px-4 py-2.5 text-sm font-semibold text-mg-ink">
-                  {STATE_NAMES[s]}
-                </li>
-              ))}
-            </ul>
+            <div className="mt-10">
+              <FootprintMap />
+            </div>
           </Wrap>
         </section>
 
