@@ -22,7 +22,7 @@ const initial = {
 };
 
 const field =
-  "mt-1 block w-full border border-mg-line bg-white px-3 py-3 text-sm text-mg-ink placeholder-gray-400 focus:border-mg-teal focus:outline-none focus:ring-2 focus:ring-mg-teal/20";
+  "rounded-lg mt-1 block w-full border border-mg-line bg-white px-3 py-3 text-sm text-mg-ink placeholder-gray-400 focus:border-mg-teal focus:outline-none focus:ring-2 focus:ring-mg-teal/20";
 
 export function ContactForm() {
   const [data, setData] = useState(initial);
@@ -74,7 +74,7 @@ export function ContactForm() {
 
   if (sent) {
     return (
-      <div className="border border-mg-line bg-mg-mist p-8" role="status" aria-live="polite">
+      <div className="rounded-xl border border-mg-line bg-mg-mist p-8" role="status" aria-live="polite">
         <p className="text-lg font-semibold text-mg-ink">Thank you. Your message has been sent.</p>
         <p className="mt-2 text-sm text-mg-muted">We will get back to you as soon as possible.</p>
         <button type="button" onClick={() => setSent(false)} className="mt-6 text-sm font-semibold text-mg-teal">
@@ -87,7 +87,7 @@ export function ContactForm() {
   return (
     <form onSubmit={onSubmit} className="space-y-5">
       {error && (
-        <div className="bg-red-50 p-4 text-sm text-red-800" role="alert">
+        <div className="rounded-lg bg-red-50 p-4 text-sm text-red-800" role="alert">
           {error}
         </div>
       )}
@@ -138,7 +138,7 @@ export function ContactForm() {
         <textarea name="message" required rows={6} value={data.message} onChange={onChange} className={field} />
       </label>
 
-      <div className="flex items-start gap-3 border border-mg-line bg-mg-mist p-4">
+      <div className="flex items-start gap-3 rounded-xl border border-mg-line bg-mg-mist p-4">
         <input
           type="checkbox"
           id="smsConsent"
@@ -172,7 +172,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={sending}
-        className="bg-mg-teal px-8 py-3.5 text-sm font-semibold text-white hover:bg-mg-orange disabled:opacity-60"
+        className="rounded-lg bg-mg-teal px-8 py-3.5 text-sm font-semibold text-white hover:bg-mg-orange disabled:opacity-60"
       >
         {sending ? "Sending..." : "Send message"}
       </button>
