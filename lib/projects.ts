@@ -564,10 +564,12 @@ export const PROJECTS: Project[] = [
     location: "Gambrills, MD",
     states: ["MD"],
     gc: "KasCon",
-    scope: "Kawneer Trifab 451T and 451 storefronts and windows, 21 aluminum doors with hardware, insulated tempered glass with decorative grids, and tempered safety glass for interior windows.",
+    scope: "Kawneer Trifab 451T and 451 storefronts and windows, 21 aluminum doors with hardware, insulated tempered glass with decorative grids, and tempered safety glass for interior windows. The image is an illustration of the building; project photos will be added after completion.",
     scopeToConfirm: true,
     systems: "Kawneer Trifab 451T, Trifab 451",
-    photos: [],
+    photos: [
+      { src: "/images/work/kiddie-academy-sketch.jpg", alt: "Kiddie Academy, Gambrills, MD (architectural illustration)" },
+    ],
   },
   {
     slug: "lightbridge-academy",
