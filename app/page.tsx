@@ -174,13 +174,13 @@ export default function Home() {
           </Wrap>
         </section>
 
-        {/* Selected projects */}
+        {/* Featured projects */}
         <section id="projects" className="bg-mg-mist py-20">
           <Wrap>
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
               <div>
-                <Eyebrow>Selected work</Eyebrow>
-                <H2>Selected <span className="text-mg-teal">projects</span></H2>
+                <Eyebrow>Featured work</Eyebrow>
+                <H2>Featured <span className="text-mg-teal">projects</span></H2>
                 <p className="mt-3 text-mg-muted">Select a project to view scope of work, technical highlights and project facts.</p>
               </div>
               <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
@@ -190,7 +190,7 @@ export default function Home() {
         </section>
 
         {/* Markets */}
-        <section id="markets" className="pb-20">
+        <section id="markets" className="py-20">
           <Wrap>
             <Eyebrow>Markets</Eyebrow>
             <H2>Commercial <span className="text-mg-teal">environments</span></H2>
@@ -209,7 +209,7 @@ export default function Home() {
         </section>
 
         {/* Footprint */}
-        <section id="footprint" className="bg-mg-mist pb-20 pt-4">
+        <section id="footprint" className="bg-mg-mist py-20">
           <Wrap>
             <Eyebrow>Our footprint</Eyebrow>
             <H2>Based in Virginia <span className="text-mg-teal">Building beyond</span></H2>
