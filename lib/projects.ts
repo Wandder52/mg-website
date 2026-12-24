@@ -411,7 +411,7 @@ export const PROJECTS: Project[] = [
     highlightsToConfirm: true,
     systems: "Kawneer 1600 curtain wall, Kawneer Trifab 451T",
     photos: [
-      { src: "/images/work/bmw-fairfax-1.jpg", alt: "BMW of Fairfax new storefront (illustration)" },
+      { src: "/images/work/bmw-fairfax-sketch.jpg", alt: "BMW of Fairfax new storefront (architectural illustration)" },
       { src: "/images/work/bmw-fairfax-2.jpg", alt: "BMW of Fairfax exterior curtain wall elevation CW01 (drawing)" },
       { src: "/images/work/bmw-fairfax-3.jpg", alt: "BMW of Fairfax entrance curtain wall elevation CW02 (drawing)" },
     ],
