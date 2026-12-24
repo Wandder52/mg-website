@@ -57,7 +57,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">{p.name}</h1>
             {p.location && <p className="mt-3 text-lg text-mg-teal">{p.location}</p>}
 
-            <div className="relative mt-10 aspect-[16/8] overflow-hidden bg-mg-mist">
+            <div className="relative mt-10 aspect-[16/8] overflow-hidden rounded-xl bg-mg-mist">
               {main ? (
                 <Image src={main.src} alt={main.alt} fill priority sizes="(min-width: 1280px) 1216px, 100vw" className="object-cover" />
               ) : (
@@ -84,7 +84,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 </p>
               </div>
 
-              <aside className="bg-mg-mist p-6 md:p-8">
+              <aside className="rounded-xl bg-mg-mist p-6 md:p-8">
                 <h2 className="text-xl font-bold text-mg-ink">
                   Project <span className="text-mg-teal">facts</span>
                 </h2>
@@ -103,7 +103,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             {rest.length > 0 && (
               <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3">
                 {rest.map((ph) => (
-                  <div key={ph.src} className="relative aspect-[4/3] overflow-hidden bg-mg-mist">
+                  <div key={ph.src} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mg-mist">
                     <Image src={ph.src} alt={ph.alt} fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover" />
                   </div>
                 ))}
