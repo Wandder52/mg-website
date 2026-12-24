@@ -360,7 +360,7 @@ export const PROJECTS: Project[] = [
     systems: "Kawneer Trifab 451T VG, clear anodized",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/walmart-1.jpg", alt: "Walmart storefront, Middle River, MD (illustration)" },
+      { src: "/images/work/walmart-sketch.jpg", alt: "Walmart storefront, Middle River, MD (architectural illustration)" },
     ],
   },
   {
@@ -427,7 +427,7 @@ export const PROJECTS: Project[] = [
     scope: "An aluminum storefront entrance door with hardware. Construction is in progress: the first image is an illustration of the storefront, followed by the front elevation and our door shop drawing. Project photos will be added after completion.",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/kia-annapolis-1.jpg", alt: "Fitzgerald Kia Annapolis storefront (illustration)" },
+      { src: "/images/work/kia-annapolis-sketch.jpg", alt: "Fitzgerald Kia Annapolis storefront (architectural illustration)" },
       { src: "/images/work/kia-annapolis-2.jpg", alt: "Fitzgerald Kia front building elevation (drawing)" },
       { src: "/images/work/kia-annapolis-3.jpg", alt: "Mega Glass aluminum storefront door shop drawing for Fitzgerald Kia" },
     ],
@@ -514,11 +514,13 @@ export const PROJECTS: Project[] = [
     location: "Ashburn, VA",
     states: ["VA"],
     gc: "Morgan-Keller",
-    scope: "YKK AP thermally broken exterior storefronts and interior storefronts in dark bronze anodized finish, with doors and glass vision panels.",
+    scope: "YKK AP thermally broken exterior storefronts and interior storefronts in dark bronze anodized finish, with doors and glass vision panels. The image is an illustration of the building; project photos will be added after completion.",
     highlights: "1\" Low-E insulated glass with grids. The package meets the project energy values (U-factor 0.36, SHGC 0.36).",
     systems: "YKK AP YES 45 TU, YES 45 FS",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/goose-creek-sketch.jpg", alt: "Goose Creek Apartments, Ashburn, VA (architectural illustration)" },
+    ],
   },
   {
     slug: "university-of-florida",
