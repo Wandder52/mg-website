@@ -12,7 +12,7 @@ function ProjectCard({ p }: { p: Project }) {
   const photo = p.photos[0];
   return (
     <Link href={`/projects/${p.slug}`} className="group flex h-full flex-col">
-      <div className="relative aspect-[4/3] overflow-hidden bg-mg-mist">
+      <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mg-mist">
         {photo ? (
           <Image
             src={photo.src}
@@ -32,7 +32,7 @@ function ProjectCard({ p }: { p: Project }) {
       <p className="mt-1 text-sm text-mg-muted">{projectMeta(p)}</p>
       {p.scope && <p className="mt-2 line-clamp-2 text-sm leading-6 text-mg-ink/80">{p.scope}</p>}
       {p.locations && (
-        <span className="mt-2 self-start bg-mg-mist px-2 py-1 text-[10px] font-semibold uppercase tracking-wider text-mg-teal">
+        <span className="mt-2 self-start rounded-md bg-mg-mist px-2 py-1 text-[10px] font-semibold uppercase tracking-wider text-mg-teal">
           {p.locations}
         </span>
       )}
@@ -71,7 +71,7 @@ export function ProjectsGrid({
               aria-selected={market === m}
               onClick={() => setMarket(m)}
               className={cn(
-                "border px-4 py-2.5 text-sm font-semibold transition duration-200",
+                "rounded-lg border px-4 py-2.5 text-sm font-semibold transition duration-200",
                 market === m
                   ? "border-mg-orange bg-mg-orange text-white"
                   : "border-mg-line bg-white text-mg-ink hover:border-mg-orange hover:text-mg-orange",

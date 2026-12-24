@@ -37,7 +37,7 @@ export function ButtonLink({
     "outline-light": "border border-white/70 text-white hover:border-mg-orange hover:bg-mg-orange",
   }[variant];
   return (
-    <Link href={href} className={cn("inline-flex items-center gap-2 px-6 py-3.5 text-[15px] font-semibold transition duration-200", styles, className)}>
+    <Link href={href} className={cn("inline-flex items-center gap-2 rounded-lg px-6 py-3.5 text-[15px] font-semibold transition duration-200", styles, className)}>
       {children}
     </Link>
   );
@@ -68,7 +68,7 @@ export function NameTile({ name, className }: { name: string; className?: string
   return (
     <div
       className={cn(
-        "flex min-h-[84px] items-center justify-center border border-mg-line bg-white px-4 py-5 text-center text-sm font-semibold text-mg-ink",
+        "flex min-h-[84px] items-center justify-center rounded-xl border border-mg-line bg-white px-4 py-5 text-center text-sm font-semibold text-mg-ink",
         className,
       )}
     >
@@ -110,7 +110,7 @@ export function LogoTile({
   return (
     <div
       className={cn(
-        "flex h-[120px] items-center justify-center border border-mg-line bg-white px-4 transition duration-200 hover:border-mg-teal/40 hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)]",
+        "flex h-[120px] items-center justify-center rounded-xl border border-mg-line bg-white px-4 transition duration-200 hover:border-mg-teal/40 hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)]",
         className,
       )}
       title={name}
