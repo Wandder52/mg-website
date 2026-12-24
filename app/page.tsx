@@ -5,6 +5,7 @@ import { Footer } from "./components/layout/Footer";
 import { ButtonLink, CtaBand, Eyebrow, H2, Wrap } from "./components/site/ui";
 import { ProjectsGrid } from "./components/site/ProjectsGrid";
 import { MARKETS, PROJECTS } from "@/lib/projects";
+import { MarketsCarousel } from "./components/site/MarketsCarousel";
 import { FootprintMap } from "./components/site/FootprintMap";
 import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, MATERIALS, MORE_CONTRACTOR_LOGOS, STATS } from "@/lib/site";
 import { LogoCarousel } from "./components/site/LogoCarousel";
@@ -193,17 +194,7 @@ export default function Home() {
           <Wrap>
             <Eyebrow>Markets</Eyebrow>
             <H2>Commercial <span className="text-mg-teal">environments</span></H2>
-            <div className="mg-swipe mg-swipe-sm mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-              {MARKETS.map((m) => (
-                <Link
-                  key={m}
-                  href={`/projects?market=${encodeURIComponent(m)}`}
-                  className="flex min-h-[72px] items-center justify-center rounded-xl bg-mg-teal px-3 text-center text-sm font-semibold text-white transition hover:bg-mg-orange"
-                >
-                  {m}
-                </Link>
-              ))}
-            </div>
+            <MarketsCarousel markets={MARKETS} className="mt-10" />
           </Wrap>
         </section>
 
