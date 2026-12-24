@@ -53,12 +53,12 @@ export const CAPABILITIES = [
   {
     title: "Pre-construction estimating",
     text: "Scope review, takeoffs and clear pricing so general contractors can budget and bid with confidence.",
-    image: "/images/services/design-assist.jpg",
+    image: "/images/services/estimating.jpg",
   },
   {
     title: "Design assist",
     text: "Shop drawings and submittals in-house. Structural calculations and PE stamps through licensed engineering partners.",
-    image: "/images/services/estimating.jpg",
+    image: "/images/services/design-assist.jpg",
   },
   {
     title: "Procurement & fabrication",
