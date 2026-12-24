@@ -8,6 +8,15 @@ import { MARKETS, PROJECTS } from "@/lib/projects";
 import { FootprintMap } from "./components/site/FootprintMap";
 import { CAPABILITIES, FOUNDER, KEY_CONTRACTORS, MATERIALS, MORE_CONTRACTOR_LOGOS, STATS } from "@/lib/site";
 import { LogoCarousel } from "./components/site/LogoCarousel";
+import { CountUp } from "./components/site/CountUp";
+import { HeroSlider, type HeroSlide } from "./components/site/HeroSlider";
+
+const HERO_SLIDES: HeroSlide[] = [
+  { src: "/images/work/dfw-hyatt-1.jpg", alt: "Grand Hyatt DFW", name: "Grand Hyatt DFW", place: "Dallas, TX", href: "/projects/dfw-hyatt" },
+  { src: "/images/work/uf-1.jpg", alt: "University of Florida residence hall", name: "University of Florida", place: "Gainesville, FL", href: "/projects/university-of-florida" },
+  { src: "/images/work/academy-1.jpg", alt: "Academy Sports + Outdoors storefront", name: "Academy Sports + Outdoors", place: "Multi-site program", href: "/projects/academy-sports" },
+  { src: "/images/work/gdit-a4.jpg", alt: "GDIT Innovation Center", name: "GDIT Innovation Center", place: "Springfield, VA", href: "/projects/gdit-innovation-center" },
+];
 
 const HOME_PROJECTS = ["dfw-hyatt", "academy-sports", "tesla", "university-of-florida", "gdit-innovation-center", "keller-williams-tysons"]
   .map((s) => PROJECTS.find((p) => p.slug === s)!)
@@ -20,17 +29,10 @@ export default function Home() {
       <main>
         {/* Hero */}
         <section className="relative min-h-[680px] overflow-hidden bg-mg-deep text-white md:min-h-[820px]">
-          <Image
-            src="/images/work/dfw-hyatt-1.jpg"
-            alt="Grand Hyatt DFW, Dallas, TX"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0b2d33]/95 via-[#103c43]/75 to-[#008f95]/20" />
-          <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-[#0b2d33]/80 to-transparent" />
-          <Wrap className="relative flex min-h-[680px] flex-col justify-center pb-20 pt-40 md:min-h-[820px]">
+          <HeroSlider slides={HERO_SLIDES} />
+          <div className="absolute inset-0 z-[2] bg-gradient-to-r from-[#0b2d33]/95 via-[#103c43]/75 to-[#008f95]/20" />
+          <div className="absolute inset-x-0 top-0 z-[2] h-48 bg-gradient-to-b from-[#0b2d33]/80 to-transparent" />
+          <Wrap className="relative z-[3] flex min-h-[680px] flex-col justify-center pb-20 pt-40 md:min-h-[820px]">
             <span className="block h-1 w-14 bg-mg-orange" />
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.3em] text-white/85">
               Design <span className="mx-2 text-mg-orange">/</span> Supply <span className="mx-2 text-mg-orange">/</span> Install
@@ -48,9 +50,6 @@ export default function Home() {
               <ButtonLink href="/projects" variant="accent">View our projects</ButtonLink>
               <ButtonLink href="/contact" variant="outline-light">Contact us</ButtonLink>
             </div>
-            <p className="absolute bottom-6 left-4 text-xs text-white/70 sm:left-6 lg:left-8">
-              Grand Hyatt DFW · Dallas, TX
-            </p>
           </Wrap>
         </section>
 
@@ -95,7 +94,7 @@ export default function Home() {
               <div className="mt-8 grid max-w-xl grid-cols-3 gap-3">
                 {STATS.map((s) => (
                   <div key={s.label} className="rounded-xl bg-white p-5">
-                    <p className="text-3xl font-bold text-mg-ink md:text-4xl">{s.value}</p>
+                    <p className="text-3xl font-bold text-mg-ink md:text-4xl"><CountUp value={s.value} /></p>
                     <p className="mt-2 text-xs leading-5 text-mg-muted">{s.label}</p>
                   </div>
                 ))}
@@ -125,14 +124,14 @@ export default function Home() {
             <H2>Commercial glazing <span className="text-mg-teal">services</span></H2>
             <div className="mg-swipe mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {CAPABILITIES.map((c, i) => (
-                <div key={c.title} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
+                <div key={c.title} data-reveal style={{ "--mg-delay": `${i * 150}ms` } as React.CSSProperties} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
                       src={c.image}
                       alt=""
                       fill
                       sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover transition duration-500 group-hover:scale-105"
+                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                     />
                   </div>
                   <div className="border-t-2 border-mg-teal p-5">
@@ -152,15 +151,15 @@ export default function Home() {
             <Eyebrow>Materials</Eyebrow>
             <H2>Materials <span className="text-mg-teal">we work with</span></H2>
             <div className="mg-swipe mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {MATERIALS.map((m) => (
-                <div key={m.title} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
+              {MATERIALS.map((m, i) => (
+                <div key={m.title} data-reveal style={{ "--mg-delay": `${i * 100}ms` } as React.CSSProperties} className="group overflow-hidden rounded-xl border border-mg-line bg-white">
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
                       src={m.image}
                       alt=""
                       fill
                       sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover transition duration-500 group-hover:scale-105"
+                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                     />
                   </div>
                   <div className="p-5">
