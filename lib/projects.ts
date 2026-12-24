@@ -746,13 +746,13 @@ export const PROJECTS: Project[] = [
 
 // States with project experience (includes references not listed above, e.g. NJ, GA).
 export const FOOTPRINT_STATES = [
-  "VA", "MD", "DC", "PA", "OH", "TN", "MO", "NY", "NJ", "TX", "GA", "FL", "CO", "WV",
+  "VA", "MD", "DC", "PA", "OH", "TN", "MO", "NY", "NJ", "TX", "GA", "FL", "CO", "WV", "CA",
 ];
 
 export const STATE_NAMES: Record<string, string> = {
   VA: "Virginia", MD: "Maryland", DC: "Washington, DC", PA: "Pennsylvania", OH: "Ohio",
   TN: "Tennessee", MO: "Missouri", NY: "New York", NJ: "New Jersey", TX: "Texas",
-  GA: "Georgia", FL: "Florida", CO: "Colorado", WV: "West Virginia",
+  GA: "Georgia", FL: "Florida", CO: "Colorado", WV: "West Virginia", CA: "California",
 };
 
 export function projectMeta(p: Project) {

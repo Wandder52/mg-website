@@ -30,7 +30,7 @@ export const NAV: NavGroup[] = [
       { label: "Featured Projects", href: "/#projects" },
       { label: "All Projects", href: "/projects" },
       { label: "Markets", href: "/#markets" },
-      { label: "Project Map", href: "/#footprint" },
+      { label: "Our Footprint", href: "/#footprint" },
     ],
   },
   {
@@ -46,7 +46,7 @@ export const NAV: NavGroup[] = [
 export const STATS = [
   { value: "20+", label: "Years leading industrial businesses" },
   { value: "150+", label: "Completed projects" },
-  { value: "13 + DC", label: "States with project experience" },
+  { value: "14 + DC", label: "States with project experience" },
 ];
 
 export const CAPABILITIES = [
@@ -109,7 +109,7 @@ export const SYSTEMS = ["YKK AP", "Kawneer", "CRL", "Dorma", "SAFTI FIRST"];
 // needsConfirm: shown with a "to confirm" marker on the preview build.
 export const FOUNDER = {
   name: "Ilia Lukoianov",
-  role: "Founder & President",
+  role: "Co-Founder & President",
   photo: "/images/team/ilia-lukoianov.jpg",
   text: "20+ years leading manufacturing businesses. Leads Mega Glass operations and development.",
 };
@@ -147,7 +147,7 @@ export const PROCESS = [
 export type Logo = { name: string; logo: string; ratio: number };
 
 export const KEY_CONTRACTORS: Logo[] = [
-  { name: "Remington Construction", logo: "/images/clients/remington.png", ratio: 3.28 },
+  { name: "Chesapeake Contracting Group", logo: "/images/clients/chesapeake.png", ratio: 4.14 },
   { name: "Doyle", logo: "/images/clients/doyle.jpg", ratio: 1.0 },
   { name: "Morgan-Keller", logo: "/images/clients/morgan-keller.png", ratio: 7.89 },
   { name: "Hubert Construction", logo: "/images/clients/hubert.png", ratio: 2.83 },
@@ -164,7 +164,6 @@ export const MORE_CONTRACTOR_LOGOS: Logo[] = [
   { name: "Weekes Construction", logo: "/images/clients/weekes.png", ratio: 2.71 },
   { name: "The Weitz Company", logo: "/images/clients/weitz.png", ratio: 2.14 },
   { name: "Herman/Stewart Construction", logo: "/images/clients/herman-stewart.png", ratio: 3.91 },
-  { name: "Chesapeake Contracting Group", logo: "/images/clients/chesapeake.png", ratio: 4.14 },
   { name: "Coakley & Williams", logo: "/images/clients/coakley-williams.png", ratio: 1.83 },
   { name: "KasCon", logo: "/images/clients/kascon.png", ratio: 4.62 },
   { name: "Independence Construction", logo: "/images/clients/independence.png", ratio: 1.76 },
