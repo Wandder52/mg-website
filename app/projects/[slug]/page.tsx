@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { GalleryLightbox, GalleryOpen } from "../../components/site/Gallery";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Header } from "../../components/layout/Header";
@@ -59,7 +60,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
             <div className="relative mt-10 aspect-[16/8] overflow-hidden rounded-xl bg-mg-mist">
               {main ? (
-                <Image src={main.src} alt={main.alt} fill priority sizes="(min-width: 1280px) 1216px, 100vw" className="object-cover" />
+                <GalleryOpen index={0} label={main.alt}>
+                  <Image src={main.src} alt={main.alt} fill priority sizes="(min-width: 1280px) 1216px, 100vw" className="object-cover transition-transform duration-700 ease-out group-hover/g:scale-[1.02]" />
+                </GalleryOpen>
               ) : (
                 <PhotoPending label={`Project photo pending · ${p.name}`} />
               )}
@@ -102,14 +105,17 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
             {rest.length > 0 && (
               <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3">
-                {rest.map((ph) => (
-                  <div key={ph.src} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mg-mist">
-                    <Image src={ph.src} alt={ph.alt} fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover" />
+                {rest.map((ph, i) => (
+                  <div key={ph.src} data-reveal style={{ "--mg-delay": `${(i % 3) * 100}ms` } as React.CSSProperties} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mg-mist">
+                    <GalleryOpen index={i + 1} label={ph.alt}>
+                      <Image src={ph.src} alt={ph.alt} fill sizes="(min-width: 768px) 33vw, 50vw" className="object-cover transition-transform duration-700 ease-out group-hover/g:scale-[1.04]" />
+                    </GalleryOpen>
                   </div>
                 ))}
               </div>
             )}
           </Wrap>
+          {p.photos.length > 0 && <GalleryLightbox photos={p.photos} />}
         </section>
 
         {more.length > 0 && (
