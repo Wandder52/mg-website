@@ -85,8 +85,7 @@ export default function Home() {
                   facade work in several countries and knows both European and U.S. systems.
                 </p>
                 <p>
-                  Since 2022 we have completed 150+ glass and aluminum packages for general contractors in 14 states
-                  and Washington, DC: hotels, retail chains, auto dealerships, banks, fitness clubs and offices.
+                  Since 2022 we have completed 150+ glass and aluminum packages for general contractors in 15+ states: hotels, retail chains, auto dealerships, banks, fitness clubs and offices.
                 </p>
                 <p>
                   We run every job the way a plant runs a production line: scope checked before the contract is signed,
@@ -214,7 +213,7 @@ export default function Home() {
             <Eyebrow>Our footprint</Eyebrow>
             <H2>Based in Virginia <span className="text-mg-teal">Building beyond</span></H2>
             <p className="mt-4 max-w-2xl text-mg-muted">
-              Project experience across 14 states and Washington, DC, including current work.
+              Project experience across 15+ states, including current work.
             </p>
             <div className="mt-10">
               <FootprintMap />
