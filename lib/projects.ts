@@ -147,7 +147,7 @@ export const PROJECTS: Project[] = [
     scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance. The image is an illustration of a Club Studio storefront; project photos will be added.",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/clubstudio-0.jpg", alt: "Club Studio storefront (illustration)" },
+      { src: "/images/work/clubstudio-sketch.jpg", alt: "Club Studio storefront (architectural illustration)" },
     ],
   },
   {
