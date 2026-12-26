@@ -554,7 +554,7 @@ export const PROJECTS: Project[] = [
       scope: "SAFTI FIRST fire-rated doors for the C-wing renovation.",
     completion: "2023",
     systems: "SAFTI FIRST fire-rated doors",
-    photos: [{ src: "/images/work/st-josephs-1.jpg", alt: "St. Joseph's House fire-rated doors" }],
+    photos: [{ src: "/images/work/st-josephs-main.jpg", alt: "St. Joseph's House, Emmitsburg, MD" }],
   },
   {
     slug: "kiddie-academy-gambrills",
