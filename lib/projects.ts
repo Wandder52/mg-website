@@ -598,7 +598,9 @@ export const PROJECTS: Project[] = [
     highlights: "Bone White painted finish and 1\" tempered Low-E glass. 39 window units, many with operable vents, including clerestory windows.",
     systems: "YKK AP YES 45 TU, YOW 225 TU, 35D door",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/faz-1.jpg", alt: "FAZ Creative Education Learning Center, McLean, VA" },
+    ],
   },
   {
     slug: "3408-connecticut",
