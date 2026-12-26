@@ -579,14 +579,11 @@ export const PROJECTS: Project[] = [
     location: "Laurel, MD",
     states: ["MD"],
     gc: "Hubert",
-    scope: "Kawneer storefronts and 7 aluminum doors, 40 operable windows, door vision panels and column covers, all in black anodized finish.",
+    scope: "Kawneer storefronts and 7 aluminum doors, 40 operable windows, door vision panels and column covers, all in black anodized finish. The image is an illustration of the building; project photos will be added after completion.",
     systems: "Kawneer Trifab 451T, black anodized",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/lightbridge-1.jpg", alt: "Lightbridge Academy: storefront entrance" },
-      { src: "/images/work/lightbridge-2.jpg", alt: "Lightbridge Academy: interior windows and doors" },
-      { src: "/images/work/lightbridge-3.jpg", alt: "Lightbridge Academy exterior" },
-      { src: "/images/work/lightbridge-4.jpg", alt: "Lightbridge Academy: facade detail" },
+      { src: "/images/work/lightbridge-sketch.jpg", alt: "Lightbridge Academy, Laurel, MD (architectural illustration)" },
     ],
   },
   {
