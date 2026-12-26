@@ -601,18 +601,18 @@ export const PROJECTS: Project[] = [
     photos: [],
   },
   {
-    slug: "3400-connecticut",
-    name: "3400 Connecticut",
+    slug: "3408-connecticut",
+    name: "3408 Connecticut",
     market: "Offices & Commercial",
     status: "Completed",
     location: "Washington, DC",
     states: ["DC"],
     gc: "Remington",
-    scope: "Storefront windows and doors for the new townhouse and retail building at 3400 Connecticut Avenue in the Cleveland Park Historic District: aluminum storefronts with doors for the ground-floor retail spaces and the townhouse windows and entry doors.",
+    scope: "Aluminum storefronts and doors across the entire ground floor of a three-story building at 3408 Connecticut Avenue, plus part of the windows on the upper floors.",
     systems: "Aluminum storefront",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/cp3400-1.jpg", alt: "3400 Connecticut Avenue: new townhouse building, Cleveland Park" },
+      { src: "/images/work/cp3400-1.jpg", alt: "Connecticut Avenue, Washington, DC" },
     ],
   },
   {
