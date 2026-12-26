@@ -706,12 +706,12 @@ export const PROJECTS: Project[] = [
     location: "Waldorf, MD",
     states: ["MD"],
     gc: "Doyle",
-    scope: "Kawneer curtain wall and storefront, four aluminum doors, glass for hollow metal doors including fire-protective glass, two transaction windows and privacy film. Construction is in progress. The image is the architect's rendering of the station (Arel Architects, via Doyle Construction); project photos will be added after completion.",
+    scope: "Kawneer curtain wall and storefront, four aluminum doors, glass for hollow metal doors including fire-protective glass, two transaction windows and privacy film. The image is an illustration of the station; project photos will be added after completion.",
     highlights: "Clear anodized finish. Insulated Low-E, spandrel and shadow box glass. Welded aluminum box frames with custom powder coat.",
     systems: "Kawneer 1600 curtain wall, 451T storefront",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/pinefield-1.jpg", alt: "Pinefield Fire and EMS Station, architect rendering" },
+      { src: "/images/work/pinefield-sketch.jpg", alt: "Pinefield Fire and EMS Station, Waldorf, MD (architectural illustration)" },
     ],
   },
   {
