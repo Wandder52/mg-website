@@ -502,6 +502,7 @@ export const PROJECTS: Project[] = [
     systems: "Kawneer thermally broken doors, Classic Bronze",
     scopeToConfirm: true,
     photos: [
+      { src: "/images/work/delwebb-cottage.jpg", alt: "Del Webb Heathcote Village: The Cottage clubhouse, front entrance" },
       { src: "/images/work/delwebb-2.jpg", alt: "Del Webb Heathcote Village: The Cottage clubhouse and pool, aerial view" },
       { src: "/images/work/delwebb-1.jpg", alt: "Del Webb Heathcote Village: clubhouse and amenities, aerial view" },
     ],
