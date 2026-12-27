@@ -220,8 +220,8 @@ export const PROJECTS: Project[] = [
       "YKK AP aluminum storefronts and glass doors, plus large mirrors throughout the gym.",
     systems: "YKK AP storefronts",
     photos: [
+      { src: "/images/work/onelife-studio.jpg", alt: "One Life Fitness: glass storefront and studio mirror wall" },
       { src: "/images/work/onelife-a1.jpg", alt: "One Life Fitness reception" },
-      { src: "/images/work/onelife-a2.jpg", alt: "One Life Fitness studio with mirror wall" },
     ],
   },
   {
