@@ -144,7 +144,7 @@ export const PROJECTS: Project[] = [
     states: ["NY"],
     gc: "Doyle",
     locations: "2 locations",
-    scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance.",
+    scope: "Glazing package for two Club Studio fitness clubs on Long Island, NY. At Garden City Park: replacement exterior entry and vestibule double doors; 1/4\" clear mirrors set in J-channels; 12 frameless 3/8\" tempered glass shower enclosures; 1/2\" tempered glass sauna fronts with doors in the men's and women's locker rooms; 1/2\" tempered glass doors and walls for the recovery, red light and Kalologie rooms; fixed glass walls at the locker room entries and personal training area; and 1/4\" fluted glass screens.",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/clubstudio-facade.jpg", alt: "Club Studio storefront and entrance" },
@@ -294,8 +294,8 @@ export const PROJECTS: Project[] = [
     systems: "YKK AP storefront",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/citizens-entrance.jpg", alt: "Citizens Bank: aluminum storefront entrance with double doors" },
       { src: "/images/work/citizens-interior.jpg", alt: "Citizens Bank branch interior with glass vestibule" },
+      { src: "/images/work/citizens-entrance.jpg", alt: "Citizens Bank: aluminum storefront entrance with double doors" },
     ],
   },
   {
