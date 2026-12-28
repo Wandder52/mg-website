@@ -7,7 +7,50 @@ import { Header } from "../../components/layout/Header";
 import { Footer } from "../../components/layout/Footer";
 import { CtaBand, Eyebrow, PhotoPending, ToConfirm, Wrap } from "../../components/site/ui";
 import { ProjectsGrid } from "../../components/site/ProjectsGrid";
-import { PROJECTS, plainText } from "@/lib/projects";
+import { PROJECTS, plainText, type Project } from "@/lib/projects";
+
+/** New project write-up: overview, scope bullets, GC-facing highlights. */
+function ProjectStory({ p }: { p: Project }) {
+  return (
+    <>
+      <h2 className="text-2xl font-bold text-mg-ink">
+        Project <span className="text-mg-teal">overview</span>
+      </h2>
+      <p className="mt-3 text-base leading-7 text-mg-ink/85 md:text-lg md:leading-8">{p.overview}</p>
+      {p.scopeList && p.scopeList.length > 0 && (
+        <>
+          <h3 className="mt-8 text-lg font-bold text-mg-ink">Scope of work</h3>
+          <ul className="mt-3 space-y-2">
+            {p.scopeList.map((item) => (
+              <li key={item} className="flex gap-3 leading-7 text-mg-ink/85">
+                <span aria-hidden className="mt-[11px] h-1.5 w-1.5 shrink-0 rounded-full bg-mg-teal" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {p.highlightList && p.highlightList.length > 0 && (
+        <>
+          <h3 className="mt-8 text-lg font-bold text-mg-ink">Project highlights</h3>
+          <div className="mt-3 space-y-3">
+            {p.highlightList.map((h) => {
+              const dot = h.indexOf(". ");
+              const lead = dot > 0 ? h.slice(0, dot + 1) : "";
+              const rest = dot > 0 ? h.slice(dot + 2) : h;
+              return (
+                <p key={h} className="border-l-2 border-mg-teal pl-4 leading-7 text-mg-ink/85">
+                  {lead && <strong className="font-semibold text-mg-ink">{lead} </strong>}
+                  {rest}
+                </p>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </>
+  );
+}
 
 /** Renders scope text: blank lines start a new paragraph, **text** is highlighted. The first paragraph is the lead. */
 function Rich({ text }: { text: string }) {
@@ -42,13 +85,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) return {};
   return {
     title: `${p.name} | Mega Glass LLC`,
-    description: (p.scope && plainText(p.scope)) ?? `${p.name}: ${p.market} project by Mega Glass LLC${p.location ? `, ${p.location}` : ""}.`,
+    description: p.overview ?? (p.scope && plainText(p.scope)) ?? `${p.name}: ${p.market} project by Mega Glass LLC${p.location ? `, ${p.location}` : ""}.`,
   };
 }
 
 /** A fact value, or a "to confirm" marker on the preview build (hidden on the live site). */
-function Fact({ label, value }: { label: string; value?: string }) {
-  if (!value && !IS_PREVIEW) return null;
+function Fact({ label, value, strict }: { label: string; value?: string; strict?: boolean }) {
+  if (!value && (!IS_PREVIEW || strict)) return null;
   return (
     <div className="border-b border-mg-line py-3">
       <dt className="text-xs uppercase tracking-wider text-mg-muted">{label}</dt>
@@ -90,30 +133,35 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               )}
             </div>
 
-            <div className="mt-12 grid gap-12 lg:grid-cols-[1.6fr_1fr]">
+            {rest.length > 0 && (
+              <div className="mg-swipe mg-swipe-sm mt-3 md:!hidden">
+                {rest.map((ph, i) => (
+                  <div key={ph.src} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mg-mist">
+                    <GalleryOpen index={i + 1} label={ph.alt}>
+                      <Image src={ph.src} alt={ph.alt} fill sizes="45vw" className="object-cover" />
+                    </GalleryOpen>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            <div className="mt-10 grid gap-10 md:mt-12 md:gap-12 lg:grid-cols-[1.6fr_1fr]">
               <div>
+                {p.overview ? (
+                  <ProjectStory p={p} />
+                ) : (
+                <>
                 <h2 className="text-2xl font-bold text-mg-ink">
                   Scope <span className="text-mg-teal">of work</span>
                 </h2>
-                {p.keyFigures && p.keyFigures.length > 0 && (
-                  <dl className="mt-6 grid grid-cols-3 gap-3">
-                    {p.keyFigures.map((f) => (
-                      <div key={f.label} className="rounded-xl border border-mg-line bg-white px-4 py-4">
-                        <dt className="sr-only">{f.label}</dt>
-                        <dd>
-                          <span className="block text-3xl font-bold text-mg-teal">{f.value}</span>
-                          <span className="mt-1 block text-sm text-mg-muted">{f.label}</span>
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                )}
                 {p.scope ? <Rich text={p.scope} /> : <p className="mt-4 text-lg leading-8 text-mg-ink/85">Scope description to be added.</p>}
                 {p.highlights && <p className="mt-4 leading-7 text-mg-ink/85">{p.highlights}</p>}
                 {(!p.scope || p.scopeToConfirm || p.highlightsToConfirm) && (
                   <p className="mt-3">
                     <ToConfirm />
                   </p>
+                )}
+                </>
                 )}
               </div>
 
@@ -123,18 +171,19 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 </h2>
                 <dl className="mt-4">
                   <Fact label="Location" value={p.locations ? `${p.locations} · ${p.location}` : p.location || undefined} />
-                  <Fact label="General contractor" value={p.gc} />
+                  <Fact strict={!!p.overview} label="General contractor" value={p.gc} />
                   <Fact label="Market" value={p.market} />
                   <Fact label="Status" value={p.status} />
-                  <Fact label="Completion" value={p.completion} />
-                  <Fact label="Systems" value={p.systems} />
-                  <Fact label="Glazing area" value={p.glazingArea} />
+                  <Fact strict={!!p.overview} label="Completion" value={p.completion} />
+                  <Fact strict={!!p.overview} label="Systems" value={p.systems} />
+                  <Fact strict={!!p.overview} label="Glazing area" value={p.glazingArea} />
+                  {p.extraFacts?.map((f) => <Fact key={f.label} label={f.label} value={f.value} />)}
                 </dl>
               </aside>
             </div>
 
             {rest.length > 0 && (
-              <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3">
+              <div className="mt-12 hidden gap-4 md:grid md:grid-cols-3">
                 {rest.map((ph, i) => (
                   <div key={ph.src} data-reveal style={{ "--mg-delay": `${(i % 3) * 100}ms` } as React.CSSProperties} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mg-mist">
                     <GalleryOpen index={i + 1} label={ph.alt}>
