@@ -76,10 +76,21 @@ export const PROJECTS: Project[] = [
     states: ["TX"],
     gc: "Remington",
     featured: true,
-    scope: "Digitally printed glass shower enclosures for 303 guest rooms, frameless glass doors on the 9th floor, an aluminum pair of doors, a fire-rated door and mirrors.",
-    highlights: "3/8\" low-iron tempered glass with a white gradient print and polished stainless shower hardware. 1/2\" tempered glass doors with panic hardware and electric strikes for access control.",
     systems: "Low-iron glass shower enclosures; frameless glass doors",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass furnished and installed the guest room and public area glazing for the DFW Hyatt in Dallas, TX, under Remington. The core of the package was one shower enclosure design, produced and installed in every guest room.",
+    scope: "Mega Glass furnished and installed the guest room and public area glazing for the DFW Hyatt in Dallas, TX, under Remington. The core of the package was one shower enclosure design, produced and installed in every guest room.",
+    scopeList: [
+      "Digitally printed 3/8\" low-iron tempered shower enclosures with polished stainless hardware",
+      "Frameless 1/2\" tempered glass doors with panic hardware and electric strikes on the 9th floor",
+      "Aluminum pair of doors and a fire-rated door",
+      "Mirrors",
+    ],
+    highlightList: [
+      "Room-by-room repeatability. One enclosure detail was carried through all guest rooms, so every floor got the same finish and fit.",
+      "Access-control ready. Frameless doors were coordinated with panic hardware and electric strikes for the security integrator.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "303 guest room shower enclosures" }],
     photos: [
       { src: "/images/work/dfw-hyatt-1.jpg", alt: "Grand Hyatt DFW, Dallas, TX" },
       { src: "/images/work/dfw-hyatt-4.jpg", alt: "Frameless glass doors to a conference room" },
@@ -98,9 +109,21 @@ export const PROJECTS: Project[] = [
     gc: "Doyle",
     locations: "8 locations",
     featured: true,
-    scope: "Kawneer exterior storefronts and vestibules in black anodized finish, with spandrel glass, column wraps, door lites and restroom mirrors.",
     systems: "Kawneer 451T, black anodized",
-    scopeToConfirm: true,
+    overview:
+      "A multi-store storefront program for Academy Sports + Outdoors under Doyle. Each store received the same Kawneer exterior storefront and vestibule package in the brand's black anodized finish.",
+    scope: "A multi-store storefront program for Academy Sports + Outdoors under Doyle. Each store received the same Kawneer exterior storefront and vestibule package in the brand's black anodized finish.",
+    scopeList: [
+      "Kawneer 451T exterior storefronts and vestibules, black anodized",
+      "Spandrel glass and aluminum column wraps",
+      "Door lites",
+      "Restroom mirrors",
+    ],
+    highlightList: [
+      "One standard across every store. Repeat details and finishes let the GC roll the package from site to site without re-engineering each location.",
+      "Exterior and interior glass from one trade. Storefronts, column wraps, door lites and mirrors were carried by a single glazing contractor.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "8 stores" }],
     photos: [
       { src: "/images/work/academy-1.jpg", alt: "Academy Sports + Outdoors storefront" },
       { src: "/images/work/academy-4.jpg", alt: "Academy Sports + Outdoors storefront glazing" },
@@ -118,10 +141,20 @@ export const PROJECTS: Project[] = [
     states: ["VA"],
     gc: "Doyle",
     featured: true,
-    scope: "Kawneer exterior storefronts with a double entry door, 11 aluminum single doors with hardware, and window sill flashings.",
-    scopeToConfirm: true,
-    highlights: "1\" insulated glass with Solarban 60 Low-E coating, clear anodized finish.",
     systems: "Kawneer storefront, clear anodized",
+    overview:
+      "Mega Glass furnished and installed the exterior storefront and door package for the Tesla facility in Haymarket, VA, under Doyle.",
+    scope: "Mega Glass furnished and installed the exterior storefront and door package for the Tesla facility in Haymarket, VA, under Doyle.",
+    scopeList: [
+      "Kawneer storefronts, clear anodized",
+      "1\" insulated glass with Solarban 60 Low-E",
+      "Double entry door and aluminum single doors with hardware",
+      "Window sill flashings",
+    ],
+    highlightList: [
+      "Complete opening package. Frames, glass, doors, hardware and flashings came from one contractor, giving the GC a single point of responsibility for the storefront openings.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "1 double + 11 single doors" }],
     photos: [
       { src: "/images/work/tesla-1.jpg", alt: "Tesla, Haymarket, VA" },
       { src: "/images/work/tesla-2.jpg", alt: "Tesla, Haymarket, VA: exterior storefront" },
@@ -136,9 +169,18 @@ export const PROJECTS: Project[] = [
     location: "Nashville, TN",
     states: ["TN"],
     gc: "Digney York",
-    scope: "ACM panels for the entrance canopy, mirrors on the stair wall and glass stair railings.",
     systems: "ACM panels; glass stair railings",
-    scopeToConfirm: true,
+    overview:
+      "Architectural metal and interior glass for Loews Hotel in Nashville, TN, under Digney York.",
+    scope: "Architectural metal and interior glass for Loews Hotel in Nashville, TN, under Digney York.",
+    scopeList: [
+      "ACM panel cladding for the entrance canopy",
+      "Frameless glass stair railings",
+      "Mirror wall at the main stair",
+    ],
+    highlightList: [
+      "Metal panels and glass in one scope. Canopy cladding and interior glass were handled by one trade, reducing hand-offs at the hotel entrance.",
+    ],
     photos: [
       { src: "/images/work/loews-1.jpg", alt: "Loews Nashville: hotel entrance canopy" },
       { src: "/images/work/loews-2.jpg", alt: "Loews Nashville: porte-cochere and glass lobby" },
@@ -194,10 +236,14 @@ export const PROJECTS: Project[] = [
     location: "McLean, VA",
     states: ["VA"],
     gc: "TWC",
-      scope:
-      "Supply and installation of aluminum curtain wall elevations for the tower facade.",
     completion: "2023",
     systems: "Aluminum curtain wall",
+    overview:
+      "Aluminum curtain wall elevations for the tower facade at Pinnacle Towers in McLean, VA, completed in 2023 under TWC.",
+    scope: "Aluminum curtain wall elevations for the tower facade at Pinnacle Towers in McLean, VA, completed in 2023 under TWC.",
+    scopeList: [
+      "Aluminum curtain wall elevations for the tower facade",
+    ],
     photos: [
       { src: "/images/work/pinnacle-a2.jpg", alt: "Pinnacle Towers, McLean, VA: ground floor storefront" },
       { src: "/images/work/pinnacle-interior.jpg", alt: "Pinnacle Towers tenant amenity space with glass walls" },
@@ -213,11 +259,20 @@ export const PROJECTS: Project[] = [
     location: "Springfield, VA",
     states: ["VA"],
     gc: "TWC",
-    scope:
-      "Frameless CRL doors and interior glass walls, plus glass panels, mirrors and metal panels.",
     systems: "Kawneer 1600 curtain wall; CRL Entice and frameless doors",
-    highlights: "Entry in Kawneer 1600 curtain wall with a CRL Entice pair of doors, black anodized, 1\" insulated glass and a metal panel portal inside the entry.",
-    highlightsToConfirm: true,
+    overview:
+      "Mega Glass delivered the entry and interior glass package for the GDIT Innovation Center in Springfield, VA, under TWC. The scope paired a curtain wall entrance with a showcase interior of frameless glass.",
+    scope: "Mega Glass delivered the entry and interior glass package for the GDIT Innovation Center in Springfield, VA, under TWC. The scope paired a curtain wall entrance with a showcase interior of frameless glass.",
+    scopeList: [
+      "Kawneer 1600 curtain wall entry with a CRL Entice pair of doors, black anodized",
+      "1\" insulated glass and a metal panel portal inside the entry",
+      "Frameless CRL glass doors and interior glass walls",
+      "Glass panels, mirrors and metal panels",
+    ],
+    highlightList: [
+      "Exterior and interior under one contract. Curtain wall, entrance system and interior frameless glass were coordinated by one team, keeping finishes consistent from the front door inward.",
+      "High-visibility entrance. A CRL Entice all-glass entry system for a corporate innovation center.",
+    ],
     photos: [
       { src: "/images/work/gdit-a1.jpg", alt: "GDIT Innovation Center: glass lobby" },
       { src: "/images/work/gdit-a2.jpg", alt: "GDIT Innovation Center reception" },
@@ -233,11 +288,19 @@ export const PROJECTS: Project[] = [
     location: "Tysons, VA",
     states: ["VA"],
     gc: "Step 1",
-    scope:
-      "Dorma sliding doors and office fronts, plus white glass panels for the interior design.",
     systems: "DormaKaba MUTO sliding doors; patch-pivot glass doors",
-    highlights: "1/2\" clear tempered glass fronts for 19 offices and 3 conference rooms, DormaKaba MUTO sliding doors, and a 13'-10\" x 8'-7\" back-painted white glass wall.",
-    highlightsToConfirm: true,
+    overview:
+      "Interior glass office fit-out for Keller Williams in Tysons, VA, under Step 1.",
+    scope: "Interior glass office fit-out for Keller Williams in Tysons, VA, under Step 1.",
+    scopeList: [
+      "1/2\" clear tempered glass office fronts with patch-pivot doors",
+      "DormaKaba MUTO sliding doors",
+      "Back-painted white glass feature wall, 13'-10\" x 8'-7\"",
+    ],
+    highlightList: [
+      "One detail across the floor. Every office and conference room front was built to the same detail, so the space reads as a single design.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "19 offices · 3 conference rooms" }],
     photos: [
       { src: "/images/work/kw-a1.jpg", alt: "Keller Williams Tysons: glass office fronts" },
       { src: "/images/work/kw-a2.jpg", alt: "Keller Williams Tysons: waiting area" },
@@ -252,9 +315,17 @@ export const PROJECTS: Project[] = [
     location: "Washington, DC",
     states: ["DC"],
     gc: "Herman Stewart",
-    scope:
-      "YKK AP aluminum storefronts and glass doors, plus large mirrors throughout the gym.",
     systems: "YKK AP storefronts",
+    overview:
+      "Storefront and interior glazing for One Life Fitness in Washington, DC, under Herman Stewart.",
+    scope: "Storefront and interior glazing for One Life Fitness in Washington, DC, under Herman Stewart.",
+    scopeList: [
+      "YKK AP aluminum storefronts and glass doors",
+      "Large-format mirrors throughout the gym",
+    ],
+    highlightList: [
+      "Front of house and fitness floor in one package, from a single glazing contractor.",
+    ],
     photos: [
       { src: "/images/work/onelife-studio.jpg", alt: "One Life Fitness: glass storefront and studio mirror wall" },
       { src: "/images/work/onelife-a1.jpg", alt: "One Life Fitness reception" },
@@ -269,11 +340,20 @@ export const PROJECTS: Project[] = [
     states: ["VA", "MD", "DC"],
     gc: "Independence",
     locations: "5 locations",
-    scope:
-      "Kawneer Trifab storefronts in black anodized finish, exterior doors, vision glass and LED backlit mirrors.",
     systems: "Kawneer Trifab 451T VersaGlaze, black anodized",
-    highlights: "Kawneer Trifab 451T VersaGlaze thermally broken storefronts with Insulpour doors, black anodized. One-way film at the manager's office and Bobrick LED backlit restroom mirrors.",
-    highlightsToConfirm: true,
+    overview:
+      "A repeat storefront program for Shake Shack under Independence. Each restaurant received the same thermally broken Kawneer storefront in black anodized finish.",
+    scope: "A repeat storefront program for Shake Shack under Independence. Each restaurant received the same thermally broken Kawneer storefront in black anodized finish.",
+    scopeList: [
+      "Kawneer Trifab 451T VersaGlaze storefronts with Insulpour exterior doors",
+      "Vision glass with one-way film at the manager's office",
+      "Bobrick LED backlit restroom mirrors",
+    ],
+    highlightList: [
+      "Brand standard at every site. The same system, finish and details were repeated from restaurant to restaurant.",
+      "Interior specialties included. Backlit mirrors and one-way film came with the storefront package, so the GC did not need a separate trade.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "5 restaurants" }],
     photos: [
       { src: "/images/work/shake-a1.jpg", alt: "Shake Shack, Gainesville, VA: storefront" },
       { src: "/images/work/shake-a2.jpg", alt: "Shake Shack, Bethesda, MD: entrance" },
@@ -287,11 +367,19 @@ export const PROJECTS: Project[] = [
     location: "Falls Church, VA",
     states: ["VA"],
     gc: "Maizel",
-    scope:
-      "YKK AP storefront windows and doors, and a custom backlit Honey Onyx bar wall.",
     systems: "YKK AP storefront; backlit Honey Onyx bar wall",
-    highlights: "YKK AP YES 45 TU frames in dark bronze anodized finish, backlit Honey Onyx panels, a frameless arched window and arched mirrors. We also installed two NanaWall bi-folding partitions.",
-    highlightsToConfirm: true,
+    overview:
+      "Storefront and feature glass for Guapos restaurant in Falls Church, VA, under Maizel. A dark bronze storefront is paired with custom interior pieces that define the dining room.",
+    scope: "Storefront and feature glass for Guapos restaurant in Falls Church, VA, under Maizel. A dark bronze storefront is paired with custom interior pieces that define the dining room.",
+    scopeList: [
+      "YKK AP YES 45 TU storefront windows and doors, dark bronze anodized",
+      "Two NanaWall bi-folding glass partitions",
+      "Custom backlit Honey Onyx bar wall",
+      "Frameless arched window and arched mirrors",
+    ],
+    highlightList: [
+      "Custom work beyond storefront. Backlit stone and arched glass were installed by the same team as the storefront, so the GC managed one specialty trade.",
+    ],
     photos: [
       { src: "/images/work/guapos-a1.jpg", alt: "Guapos: entrance and storefront" },
       { src: "/images/work/guapos-a2.jpg", alt: "Guapos: bar with backlit onyx panels" },
@@ -306,9 +394,18 @@ export const PROJECTS: Project[] = [
     location: "Baltimore, MD",
     states: ["MD"],
     gc: "Morgan-Keller",
-    scope: "YKK AP YES 45 TU thermally broken exterior storefronts in clear anodized finish, aluminum entrance doors with hardware, 1\" insulated Low-E glazing for the exterior and tempered glazing for the vestibule.",
     systems: "YKK AP YES 45 TU, clear anodized",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing the storefront package for a Bank of America branch in the Canton neighborhood of Baltimore, MD, under Morgan-Keller.",
+    scope: "Mega Glass is furnishing and installing the storefront package for a Bank of America branch in the Canton neighborhood of Baltimore, MD, under Morgan-Keller.",
+    scopeList: [
+      "YKK AP YES 45 TU thermally broken storefronts, clear anodized",
+      "Aluminum entrance doors with hardware",
+      "1\" insulated Low-E exterior glazing and tempered vestibule glazing",
+    ],
+    highlightList: [
+      "Thermal performance built in. Thermally broken frames with insulated Low-E glass at the exterior and tempered glass at the vestibule.",
+    ],
     photos: [
       { src: "/images/work/bofa-canton-sketch.jpg", alt: "Bank of America Canton, Baltimore, MD (architectural illustration)" },
     ],
@@ -322,9 +419,19 @@ export const PROJECTS: Project[] = [
     states: ["VA"],
     gc: "TWC",
     locations: "2 branches",
-    scope: "YKK AP vestibule storefront with 1/4\" clear tempered glass and a medium stile entrance door with hardware for the Citizens Bank branch at Plaza America, Reston. A second branch fit-out included a double entrance door.",
     systems: "YKK AP storefront",
-    scopeToConfirm: true,
+    overview:
+      "Vestibule storefront work for Citizens Bank branch fit-outs in Reston, VA, under TWC.",
+    scope: "Vestibule storefront work for Citizens Bank branch fit-outs in Reston, VA, under TWC.",
+    scopeList: [
+      "YKK AP vestibule storefront with 1/4\" clear tempered glass",
+      "Medium stile entrance door with hardware",
+      "Double entrance door at a second branch",
+    ],
+    highlightList: [
+      "Repeat work for the same GC: two branch fit-outs delivered with TWC.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "2 branches" }],
     photos: [
       { src: "/images/work/citizens-interior.jpg", alt: "Citizens Bank branch interior with glass vestibule" },
       { src: "/images/work/citizens-entrance.jpg", alt: "Citizens Bank: aluminum storefront entrance with double doors" },
@@ -339,9 +446,20 @@ export const PROJECTS: Project[] = [
     states: ["VA", "MD"],
     gc: "Morgan-Keller and others",
     locations: "4 locations",
-    scope: "Kawneer exterior and interior vestibule storefronts with wide stile double doors, installation of Pella windows, and removal of the old storefronts.",
     systems: "Kawneer Trifab 451T",
-    scopeToConfirm: true,
+    overview:
+      "A storefront replacement program for JPMorgan Chase branches, delivered for Morgan-Keller and other general contractors.",
+    scope: "A storefront replacement program for JPMorgan Chase branches, delivered for Morgan-Keller and other general contractors.",
+    scopeList: [
+      "Removal of the existing storefronts",
+      "Kawneer Trifab 451T exterior and interior vestibule storefronts",
+      "Wide stile double doors",
+      "Installation of Pella windows",
+    ],
+    highlightList: [
+      "Demolition through new install. Mega Glass removed the old storefronts and installed the new systems, so the GC had one trade for the full opening.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "4 branches" }],
     photos: [
       { src: "/images/work/chase-1.jpg", alt: "Chase bank branch: storefront and entrance" },
       { src: "/images/work/chase-2.jpg", alt: "Chase bank branch exterior" },
@@ -361,9 +479,20 @@ export const PROJECTS: Project[] = [
     states: ["VA"],
     gc: "Morgan-Keller",
     locations: "2 locations",
-    scope: "McLean: YKK AP aluminum double entrance door in NWFCU brand color, 1/2\" tempered all-glass fronts for the lobby and offices with glass doors, and a laminated glass guardrail. Great Falls: YKK AP door matched to the existing storefront and all-glass fronts with glass doors for three offices.",
     systems: "YKK AP; 1/2\" tempered all-glass fronts; 9/16\" laminated glass guardrail",
-    scopeToConfirm: true,
+    overview:
+      "Branch glazing for Northwest Federal Credit Union at two locations in McLean and Great Falls, VA, under Morgan-Keller.",
+    scope: "Branch glazing for Northwest Federal Credit Union at two locations in McLean and Great Falls, VA, under Morgan-Keller.",
+    scopeList: [
+      "YKK AP aluminum entrance doors, including a double door in NWFCU brand color",
+      "1/2\" tempered all-glass fronts with glass doors for the lobby and offices",
+      "9/16\" laminated glass guardrail",
+      "New entrance door matched to the existing storefront at Great Falls",
+    ],
+    highlightList: [
+      "Custom color and existing-condition matching. New work matched the brand color in McLean and the existing storefront in Great Falls.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "2 branches" }],
     photos: [
       { src: "/images/work/nwfcu-2.jpg", alt: "Northwest FCU McLean: all-glass office fronts and glass guardrail" },
       { src: "/images/work/nwfcu-1.jpg", alt: "Northwest FCU McLean: storefront entrance door" },
@@ -378,9 +507,18 @@ export const PROJECTS: Project[] = [
     location: "Towson, MD",
     states: ["MD"],
     gc: "GLR",
-    scope: "Kawneer 1600 curtain wall storefronts, exterior in Hartford Green and interior in clear anodized finish, an operable GlassVent door, aluminum column wraps and flashings.",
-    scopeToConfirm: true,
     systems: "Kawneer 1600 curtain wall",
+    overview:
+      "Curtain wall storefronts for Dick's Sporting Goods in Towson, MD, under GLR.",
+    scope: "Curtain wall storefronts for Dick's Sporting Goods in Towson, MD, under GLR.",
+    scopeList: [
+      "Kawneer 1600 curtain wall storefronts, Hartford Green exterior and clear anodized interior",
+      "Operable GlassVent door",
+      "Aluminum column wraps and flashings",
+    ],
+    highlightList: [
+      "Two finishes on one system. A painted exterior color and an anodized interior were delivered on the same curtain wall.",
+    ],
     photos: [
       { src: "/images/work/dicks-1.jpg", alt: "DICK'S Sporting Goods storefront, Towson, MD (illustration)" },
     ],
@@ -393,10 +531,21 @@ export const PROJECTS: Project[] = [
     location: "Manassas, VA",
     states: ["VA"],
     gc: "Doyle",
-    scope: "All aluminum entrances, storefronts, glass and glazing for a new Publix supermarket and two retail buildings: Kawneer Trifab 451T thermally broken exterior and interior storefronts, curtain wall, door hardware, glass film and frosted glass, and brake metal trims and flashings.",
-    highlights: "1\" insulated tempered glass, 1/4\" tempered glass and spandrel glass.",
     systems: "Kawneer Trifab 451T",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing all aluminum entrances, storefronts and glazing for a new Publix supermarket and two retail buildings at Ashland Square in Manassas, VA, under Doyle.",
+    scope: "Mega Glass is furnishing and installing all aluminum entrances, storefronts and glazing for a new Publix supermarket and two retail buildings at Ashland Square in Manassas, VA, under Doyle.",
+    scopeList: [
+      "Kawneer Trifab 451T thermally broken exterior and interior storefronts",
+      "Curtain wall",
+      "1\" insulated tempered, 1/4\" tempered and spandrel glass",
+      "Door hardware, glass film and frosted glass",
+      "Brake metal trims and flashings",
+    ],
+    highlightList: [
+      "One package across three buildings. Supermarket and retail glazing are carried by a single contractor, which simplifies coordination on a multi-building site.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "3 buildings" }],
     photos: [
       { src: "/images/work/publix-ashland-sketch.jpg", alt: "Publix at Ashland Square, Manassas, VA (architectural illustration)" },
     ],
@@ -409,9 +558,19 @@ export const PROJECTS: Project[] = [
     location: "Winchester, VA",
     states: ["VA"],
     gc: "Chesapeake",
-    scope: "Storefronts and doors for Publix #2124 at Cedar Valley Square: Kawneer Trifab 451T storefront with a medium stile double door, Kawneer veneer system with spandrel glazing, exterior and interior windows, a sliding window, door lites and installation of the pharmacy drive-thru window.",
     systems: "Kawneer Trifab 451T, clear anodized; Kawneer veneer system",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing storefronts and doors for Publix #2124 at Cedar Valley Square in Winchester, VA, under Chesapeake.",
+    scope: "Mega Glass is furnishing and installing storefronts and doors for Publix #2124 at Cedar Valley Square in Winchester, VA, under Chesapeake.",
+    scopeList: [
+      "Kawneer Trifab 451T storefront, clear anodized, with a medium stile double door",
+      "Kawneer veneer system with spandrel glazing",
+      "Exterior and interior windows, a sliding window and door lites",
+      "Installation of the pharmacy drive-thru window",
+    ],
+    highlightList: [
+      "Repeat Publix experience. Our second active Publix store, using the same Kawneer system family as Ashland Square.",
+    ],
     photos: [
       { src: "/images/work/publix-winchester-sketch.jpg", alt: "Publix, Winchester, VA (architectural illustration)" },
     ],
@@ -424,9 +583,19 @@ export const PROJECTS: Project[] = [
     location: "Middle River, MD",
     states: ["MD"],
     gc: "Doyle",
-    scope: "Storefronts for Walmart Store #3941: Kawneer Trifab 451T exterior windows in clear anodized finish, vestibule window with a single door, two interior storefront doors, brake metal sill flashings and tempered glass vision panels for interior doors.",
     systems: "Kawneer Trifab 451T VG, clear anodized",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing storefronts for Walmart Store #3941 in Middle River, MD, under Doyle.",
+    scope: "Mega Glass is furnishing and installing storefronts for Walmart Store #3941 in Middle River, MD, under Doyle.",
+    scopeList: [
+      "Kawneer Trifab 451T VG exterior windows, clear anodized",
+      "Vestibule window with a single door",
+      "Two interior storefront doors",
+      "Tempered vision panels for interior doors and brake metal sill flashings",
+    ],
+    highlightList: [
+      "Repeat GC relationship. One of several retail projects Mega Glass is delivering with Doyle.",
+    ],
     photos: [
       { src: "/images/work/walmart-sketch.jpg", alt: "Walmart storefront, Middle River, MD (architectural illustration)" },
     ],
@@ -440,9 +609,19 @@ export const PROJECTS: Project[] = [
     states: ["MD"],
     gc: "TEEL",
     locations: "2 locations",
-    scope: "YKK AP exterior and interior vestibule storefronts with transoms over the sliding doors, clear anodized, plus Mirropane glass for the office window.",
     systems: "YKK AP storefront, clear anodized",
-    scopeToConfirm: true,
+    overview:
+      "Storefront packages for two Aldi stores in Charlotte Hall and Prince Frederick, MD, under TEEL.",
+    scope: "Storefront packages for two Aldi stores in Charlotte Hall and Prince Frederick, MD, under TEEL.",
+    scopeList: [
+      "YKK AP exterior and interior vestibule storefronts, clear anodized",
+      "Transoms over the sliding entrance doors",
+      "Mirropane one-way glass for the office window",
+    ],
+    highlightList: [
+      "Same package, two stores. One scope repeated at both locations for consistent results.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "2 stores" }],
     photos: [
       { src: "/images/work/aldi-1.jpg", alt: "ALDI Charlotte Hall, MD: storefronts" },
       { src: "/images/work/aldi-2.jpg", alt: "ALDI Prince Frederick, MD: storefronts and entrance" },
@@ -457,9 +636,15 @@ export const PROJECTS: Project[] = [
     location: "Beckley, WV",
     states: ["WV"],
     gc: "Doyle",
-    scope: "YKK AP exterior transom window and interior vestibule storefront, clear anodized, with 1\" Low-E glass.",
-    scopeToConfirm: true,
     systems: "YKK AP, clear anodized",
+    overview:
+      "Storefront work for Michaels in Beckley, WV, under Doyle.",
+    scope: "Storefront work for Michaels in Beckley, WV, under Doyle.",
+    scopeList: [
+      "YKK AP exterior transom window, clear anodized",
+      "Interior vestibule storefront",
+      "1\" Low-E insulated glass",
+    ],
     photos: [
       { src: "/images/work/michaels-1.jpg", alt: "Michaels Beckley, WV: storefront entrance and transom" },
       { src: "/images/work/michaels-2.jpg", alt: "Michaels Beckley, WV: interior entrance vestibule" },
@@ -473,11 +658,21 @@ export const PROJECTS: Project[] = [
     location: "Fairfax, VA",
     states: ["VA"],
     gc: "Doyle",
-    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage.",
-    scopeToConfirm: true,
-    highlights: "1\" insulated glass with Solarban 70 Low-E coating, gray spandrel glass, PE-stamped shop drawings.",
-    highlightsToConfirm: true,
     systems: "Kawneer 1600 curtain wall, Kawneer Trifab 451T",
+    overview:
+      "Mega Glass is furnishing and installing the curtain wall, storefront and interior glass package for BMW of Fairfax, VA, under Doyle.",
+    scope: "Mega Glass is furnishing and installing the curtain wall, storefront and interior glass package for BMW of Fairfax, VA, under Doyle.",
+    scopeList: [
+      "Kawneer 1600 curtain wall and Trifab 451T windows",
+      "1\" insulated glass with Solarban 70 Low-E and gray spandrel glass",
+      "Narrow stile and bi-fold aluminum entrance doors",
+      "Frameless glass office fronts and doors with frosted film",
+      "Curtain wall brackets for dealership signage",
+    ],
+    highlightList: [
+      "Engineered submittals. PE-stamped shop drawings for the curtain wall support permitting and approvals.",
+      "Showroom to offices in one scope. Exterior envelope and interior frameless glass are carried by one contractor.",
+    ],
     photos: [
       { src: "/images/work/bmw-fairfax-sketch.jpg", alt: "BMW of Fairfax new storefront (architectural illustration)" },
     ],
@@ -490,8 +685,12 @@ export const PROJECTS: Project[] = [
     location: "Annapolis, MD",
     states: ["MD"],
     gc: "Chesapeake",
-    scope: "An aluminum storefront entrance door with hardware.",
-    scopeToConfirm: true,
+    overview:
+      "A targeted entrance upgrade for Fitzgerald Kia in Annapolis, MD, under Chesapeake.",
+    scope: "A targeted entrance upgrade for Fitzgerald Kia in Annapolis, MD, under Chesapeake.",
+    scopeList: [
+      "Aluminum storefront entrance door with hardware",
+    ],
     photos: [
       { src: "/images/work/kia-annapolis-sketch.jpg", alt: "Fitzgerald Kia Annapolis storefront (architectural illustration)" },
     ],
@@ -504,9 +703,20 @@ export const PROJECTS: Project[] = [
     location: "Chantilly, VA",
     states: ["VA"],
     gc: "Chesapeake",
-    scope: "Kawneer Trifab 450 storefront with three entrance doors, interior glass walls in the sales manager area, five sliding glass doors, custom mirrors and safety marker lines.",
     systems: "Kawneer Trifab 450; 1/2\" tempered glass sliding doors",
-    scopeToConfirm: true,
+    overview:
+      "Showroom storefront and interior glass for Cadillac Chantilly, VA, under Chesapeake.",
+    scope: "Showroom storefront and interior glass for Cadillac Chantilly, VA, under Chesapeake.",
+    scopeList: [
+      "Kawneer Trifab 450 storefront with entrance doors",
+      "Interior glass walls in the sales manager area",
+      "1/2\" tempered glass sliding doors",
+      "Custom mirrors and glass safety markings",
+    ],
+    highlightList: [
+      "Open, transparent offices. Sliding doors and glass walls keep the sales area visible from the showroom floor.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "3 entrance doors · 5 sliding doors" }],
     photos: [
       { src: "/images/work/cadillac-1.jpg", alt: "Cadillac Chantilly: dealership exterior" },
       { src: "/images/work/cadillac-2.jpg", alt: "Cadillac Chantilly: showroom curtain wall" },
@@ -524,10 +734,20 @@ export const PROJECTS: Project[] = [
     location: "Falls Church, VA",
     states: ["VA"],
     gc: "LF Jennings",
-    scope: "YKK AP exterior and interior storefronts in black anodized finish, 5 exterior and 10 interior doors, and fitness mirrors.",
-    highlights: "YES 60 TU exterior system with 1\" insulated Low-E tempered glass. YES 40 FS interior system with 1/4\" tempered glass. Break metal sill flashings.",
     systems: "YKK AP YES 60 TU, YES 40 FS",
-    scopeToConfirm: true,
+    overview:
+      "Exterior and interior storefronts for the Tysons Glen clubhouse in Falls Church, VA, under LF Jennings.",
+    scope: "Exterior and interior storefronts for the Tysons Glen clubhouse in Falls Church, VA, under LF Jennings.",
+    scopeList: [
+      "YKK AP YES 60 TU exterior storefronts with 1\" insulated Low-E tempered glass",
+      "YKK AP YES 40 FS interior storefronts with 1/4\" tempered glass",
+      "Black anodized finish throughout",
+      "Fitness mirrors and brake metal sill flashings",
+    ],
+    highlightList: [
+      "Matched exterior and interior. One finish across two YKK AP systems keeps the clubhouse consistent inside and out.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "5 exterior · 10 interior doors" }],
     photos: [
       { src: "/images/work/tysons-glen-1.jpg", alt: "Tysons Glen Clubhouse: main entrance" },
       { src: "/images/work/tysons-glen-2.jpg", alt: "Tysons Glen Clubhouse exterior" },
@@ -544,10 +764,20 @@ export const PROJECTS: Project[] = [
     location: "Aldie, VA",
     states: ["VA"],
     gc: "Hubert",
-    scope: "Kawneer interior and exterior storefronts in dark bronze anodized finish, 9 narrow stile doors, fitness mirrors, and sill and head flashings.",
-    highlights: "Thermally broken exterior doors. 1\" insulated tempered glass with Solarban 60 Low-E; all glass is tempered.",
     systems: "Kawneer Trifab 450 and 451T",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing storefronts for the Parkside Village clubhouse in Aldie, VA, under Hubert.",
+    scope: "Mega Glass is furnishing and installing storefronts for the Parkside Village clubhouse in Aldie, VA, under Hubert.",
+    scopeList: [
+      "Kawneer Trifab 450 and 451T interior and exterior storefronts, dark bronze anodized",
+      "Thermally broken narrow stile exterior doors",
+      "1\" insulated glass with Solarban 60 Low-E",
+      "Fitness mirrors, sill and head flashings",
+    ],
+    highlightList: [
+      "Safety glazing throughout. Every lite is tempered, a fit for a busy residential amenity space.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "9 doors" }],
     photos: [
       { src: "/images/work/parkside-sketch.jpg", alt: "Parkside Village Clubhouse, Aldie, VA (architectural illustration)" },
       { src: "/images/work/parkside-2.jpg", alt: "Parkside Village Clubhouse: 3D rendering of the pool side" },
@@ -561,10 +791,18 @@ export const PROJECTS: Project[] = [
     location: "Haymarket, VA",
     states: ["VA"],
     gc: "Hubert",
-    scope: "Kawneer thermally broken aluminum doors with sidelites and transoms in Classic Bronze, glass vision panels for other doors, and mirrors in the fitness and movement studio.",
-    highlights: "Falcon panic devices and door operators, Norton closers, Schlage ALX locksets.",
     systems: "Kawneer thermally broken doors, Classic Bronze",
-    scopeToConfirm: true,
+    overview:
+      "Entrances and fitness glass for the Del Webb Heathcote clubhouse in Haymarket, VA, under Hubert.",
+    scope: "Entrances and fitness glass for the Del Webb Heathcote clubhouse in Haymarket, VA, under Hubert.",
+    scopeList: [
+      "Kawneer thermally broken aluminum doors with sidelites and transoms, Classic Bronze",
+      "Glass vision panels for interior doors",
+      "Mirrors in the fitness and movement studio",
+    ],
+    highlightList: [
+      "Hardware supplied with the doors. Falcon panic devices and operators, Norton closers and Schlage ALX locksets came as part of our package.",
+    ],
     photos: [
       { src: "/images/work/delwebb-cottage.jpg", alt: "Del Webb Heathcote Village: The Cottage clubhouse, front entrance" },
       { src: "/images/work/delwebb-2.jpg", alt: "Del Webb Heathcote Village: The Cottage clubhouse and pool, aerial view" },
@@ -579,10 +817,19 @@ export const PROJECTS: Project[] = [
     location: "Ashburn, VA",
     states: ["VA"],
     gc: "Morgan-Keller",
-    scope: "YKK AP thermally broken exterior storefronts and interior storefronts in dark bronze anodized finish, with doors and glass vision panels.",
-    highlights: "1\" Low-E insulated glass with grids. The package meets the project energy values (U-factor 0.36, SHGC 0.36).",
     systems: "YKK AP YES 45 TU, YES 45 FS",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing the storefront package for Goose Creek Apartments in Ashburn, VA, under Morgan-Keller.",
+    scope: "Mega Glass is furnishing and installing the storefront package for Goose Creek Apartments in Ashburn, VA, under Morgan-Keller.",
+    scopeList: [
+      "YKK AP YES 45 TU thermally broken exterior storefronts",
+      "YKK AP YES 45 FS interior storefronts",
+      "Dark bronze anodized doors and glass vision panels",
+      "1\" Low-E insulated glass with grids",
+    ],
+    highlightList: [
+      "Energy targets in the specification. The package is selected to meet the project values of U-factor 0.36 and SHGC 0.36.",
+    ],
     photos: [
       { src: "/images/work/goose-creek-sketch.jpg", alt: "Goose Creek Apartments, Ashburn, VA (architectural illustration)" },
     ],
@@ -595,11 +842,19 @@ export const PROJECTS: Project[] = [
     location: "Gainesville, FL",
     states: ["FL"],
     gc: "Weitz",
-    scope:
-      "Interior glass systems and protective glass guardrails for a new undergraduate residential complex.",
-    highlights: "Frameless guardrails in 9/16\" clear tempered laminated glass with SGP structural interlayer, floor-mounted clamps and a brushed stainless cap rail, 3'-6\" high.",
     systems: "Frameless glass balustrades",
-    highlightsToConfirm: true,
+    overview:
+      "Interior glass systems and frameless glass guardrails for a new undergraduate residential complex at the University of Florida in Gainesville, FL, under Weitz.",
+    scope: "Interior glass systems and frameless glass guardrails for a new undergraduate residential complex at the University of Florida in Gainesville, FL, under Weitz.",
+    scopeList: [
+      "Frameless guardrails in 9/16\" clear tempered laminated glass with SGP structural interlayer",
+      "Floor-mounted clamps and a brushed stainless cap rail, 3'-6\" high",
+      "Interior glass systems",
+    ],
+    highlightList: [
+      "Life-safety glazing. The SGP laminated build-up keeps the guardrail in place even if a lite breaks.",
+      "Out-of-state delivery. A Florida project for a national general contractor.",
+    ],
     photos: [
       { src: "/images/work/uf-1.jpg", alt: "University of Florida Honors Village exterior" },
       { src: "/images/work/uf-2.jpg", alt: "University of Florida Honors Village: lounge with glass walls" },
@@ -616,9 +871,14 @@ export const PROJECTS: Project[] = [
     location: "Emmitsburg, MD",
     states: ["MD"],
     gc: "Morgan-Keller",
-      scope: "SAFTI FIRST fire-rated doors for the C-wing renovation.",
     completion: "2023",
     systems: "SAFTI FIRST fire-rated doors",
+    overview:
+      "Fire-rated glass doors for the C-wing renovation at St. Joseph's House in Emmitsburg, MD, completed in 2023 under Morgan-Keller.",
+    scope: "Fire-rated glass doors for the C-wing renovation at St. Joseph's House in Emmitsburg, MD, completed in 2023 under Morgan-Keller.",
+    scopeList: [
+      "SAFTI FIRST fire-rated door assemblies",
+    ],
     photos: [{ src: "/images/work/st-josephs-main.jpg", alt: "St. Joseph's House, Emmitsburg, MD" }],
   },
   {
@@ -629,9 +889,20 @@ export const PROJECTS: Project[] = [
     location: "Gambrills, MD",
     states: ["MD"],
     gc: "KasCon",
-    scope: "Kawneer Trifab 451T and 451 storefronts and windows, 21 aluminum doors with hardware, insulated tempered glass with decorative grids, and tempered safety glass for interior windows.",
-    scopeToConfirm: true,
     systems: "Kawneer Trifab 451T, Trifab 451",
+    overview:
+      "Mega Glass is furnishing and installing storefronts, windows and doors for a new Kiddie Academy in Gambrills, MD, under KasCon.",
+    scope: "Mega Glass is furnishing and installing storefronts, windows and doors for a new Kiddie Academy in Gambrills, MD, under KasCon.",
+    scopeList: [
+      "Kawneer Trifab 451T and 451 storefronts and windows",
+      "Aluminum doors with hardware",
+      "Insulated tempered glass with decorative grids",
+      "Tempered safety glass for interior windows",
+    ],
+    highlightList: [
+      "Child-safe glazing. Tempered glass at exterior and interior openings, as a childcare building requires.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "21 doors" }],
     photos: [
       { src: "/images/work/kiddie-academy-sketch.jpg", alt: "Kiddie Academy, Gambrills, MD (architectural illustration)" },
     ],
@@ -644,9 +915,20 @@ export const PROJECTS: Project[] = [
     location: "Laurel, MD",
     states: ["MD"],
     gc: "Hubert",
-    scope: "Kawneer storefronts and 7 aluminum doors, 40 operable windows, door vision panels and column covers, all in black anodized finish.",
     systems: "Kawneer Trifab 451T, black anodized",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing storefronts and windows for Lightbridge Academy in Laurel, MD, under Hubert.",
+    scope: "Mega Glass is furnishing and installing storefronts and windows for Lightbridge Academy in Laurel, MD, under Hubert.",
+    scopeList: [
+      "Kawneer storefronts, black anodized",
+      "Aluminum doors",
+      "Operable windows",
+      "Door vision panels and column covers",
+    ],
+    highlightList: [
+      "Fresh air for classrooms. A large count of operable windows, all in one finish with the storefront.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "7 doors · 40 operable windows" }],
     photos: [
       { src: "/images/work/lightbridge-sketch.jpg", alt: "Lightbridge Academy, Laurel, MD (architectural illustration)" },
     ],
@@ -659,10 +941,20 @@ export const PROJECTS: Project[] = [
     location: "McLean, VA",
     states: ["VA"],
     gc: "Remington",
-    scope: "YKK AP thermally broken storefront windows, an awning window and a double entry door.",
-    highlights: "Bone White painted finish and 1\" tempered Low-E glass. 39 window units, many with operable vents, including clerestory windows.",
     systems: "YKK AP YES 45 TU, YOW 225 TU, 35D door",
-    scopeToConfirm: true,
+    overview:
+      "Storefront windows and entrance for FAZ DayCare in McLean, VA, under Remington.",
+    scope: "Storefront windows and entrance for FAZ DayCare in McLean, VA, under Remington.",
+    scopeList: [
+      "YKK AP YES 45 TU thermally broken storefront windows, including clerestories",
+      "YKK AP YOW 225 TU awning window and operable vents",
+      "35D double entry door",
+      "1\" tempered Low-E glass in a Bone White painted finish",
+    ],
+    highlightList: [
+      "Daylight and ventilation. Clerestory windows and operable vents bring light and air into the classrooms.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "39 window units" }],
     photos: [
       { src: "/images/work/faz-1.jpg", alt: "FAZ Creative Education Learning Center, McLean, VA" },
     ],
@@ -675,9 +967,14 @@ export const PROJECTS: Project[] = [
     location: "Washington, DC",
     states: ["DC"],
     gc: "Remington",
-    scope: "Aluminum storefronts and doors across the entire ground floor of a three-story building at 3408 Connecticut Avenue, plus part of the windows on the upper floors.",
     systems: "Aluminum storefront",
-    scopeToConfirm: true,
+    overview:
+      "Ground-floor storefront replacement at 3408 Connecticut Avenue in Washington, DC, under Remington.",
+    scope: "Ground-floor storefront replacement at 3408 Connecticut Avenue in Washington, DC, under Remington.",
+    scopeList: [
+      "Aluminum storefronts and doors across the entire ground floor",
+      "Selected windows on the upper floors",
+    ],
     photos: [
       { src: "/images/work/cp3400-1.jpg", alt: "Connecticut Avenue, Washington, DC" },
     ],
@@ -690,9 +987,18 @@ export const PROJECTS: Project[] = [
     location: "Silver Spring, MD",
     states: ["MD"],
     gc: "LF Jennings",
-    scope: "Kawneer exterior storefronts and medium stile doors in 70% PVDF Kynar finish, plus brake metal trims at columns and corners.",
     systems: "Kawneer Trifab 451T, PVDF Kynar finish",
-    scopeToConfirm: true,
+    overview:
+      "Exterior storefronts for The Blairs in Silver Spring, MD, under LF Jennings.",
+    scope: "Exterior storefronts for The Blairs in Silver Spring, MD, under LF Jennings.",
+    scopeList: [
+      "Kawneer Trifab 451T storefronts with medium stile doors",
+      "70% PVDF Kynar painted finish",
+      "Brake metal trims at columns and corners",
+    ],
+    highlightList: [
+      "Long-life finish. A 70% PVDF coating for color retention on an exposed facade.",
+    ],
     photos: [
       { src: "/images/work/blairs-1.jpg", alt: "The Blairs retail building (illustration)" },
     ],
@@ -705,10 +1011,20 @@ export const PROJECTS: Project[] = [
     location: "Brunswick, MD",
     states: ["MD"],
     gc: "Morgan-Keller",
-    scope: "New storefront facade for a historic downtown building at 102 W Potomac Street: YKK AP thermally broken storefronts and an exterior double door in black, NanaWall folding glass walls, and brake metal wraps at the structural steel columns and beams.",
-    highlights: "1\" insulated tempered glass with Guardian SN 68 Low-E. NanaWall NW Aluminum 640 folding system in Signal Black.",
     systems: "YKK AP YES 45 TU, 35D doors; NanaWall NW Aluminum 640",
-    scopeToConfirm: true,
+    overview:
+      "A new storefront facade for a historic downtown building at 102 W Potomac Street in Brunswick, MD, under Morgan-Keller.",
+    scope: "A new storefront facade for a historic downtown building at 102 W Potomac Street in Brunswick, MD, under Morgan-Keller.",
+    scopeList: [
+      "YKK AP YES 45 TU thermally broken storefronts and an exterior double door, black",
+      "NanaWall NW Aluminum 640 folding glass walls in Signal Black",
+      "1\" insulated tempered glass with Guardian SN 68 Low-E",
+      "Brake metal wraps at the structural steel columns and beams",
+    ],
+    highlightList: [
+      "A street front that opens. Folding glass walls let the ground floor open fully to the sidewalk.",
+      "New performance in a historic shell. Thermally broken framing and Low-E glass fitted to the existing structure.",
+    ],
     photos: [
       { src: "/images/work/kaplon-real-1.jpg", alt: "Kaplon Building, 102 W Potomac Street: new arched storefronts" },
       { src: "/images/work/kaplon-real-2.jpg", alt: "Kaplon Building: black arched storefronts and entrances, close-up" },
@@ -722,9 +1038,15 @@ export const PROJECTS: Project[] = [
     location: "Lexington Park, MD",
     states: ["MD"],
     gc: "Doyle",
-    scope: "YKK AP thermally broken storefronts and medium stile doors in black anodized finish.",
     systems: "YKK AP YES 45 TU, 35T doors",
-    scopeToConfirm: true,
+    overview:
+      "Storefronts for Willows Road Business Park in Lexington Park, MD, under Doyle.",
+    scope: "Storefronts for Willows Road Business Park in Lexington Park, MD, under Doyle.",
+    scopeList: [
+      "YKK AP YES 45 TU thermally broken storefronts",
+      "35T medium stile doors",
+      "Black anodized finish",
+    ],
     photos: [
       { src: "/images/work/willows-1.jpg", alt: "Willows Road Business Park, Building B (illustration)" },
     ],
@@ -737,10 +1059,15 @@ export const PROJECTS: Project[] = [
     location: "Chantilly, VA",
     states: ["VA"],
     gc: "Uniwest",
-      scope:
-      "YKK exterior aluminum windows, glass doors and architectural hardware.",
     completion: "2023",
     systems: "YKK exterior aluminum windows and doors",
+    overview:
+      "Exterior aluminum windows and doors for Silver Diner in Chantilly, VA, completed in 2023 under Uniwest.",
+    scope: "Exterior aluminum windows and doors for Silver Diner in Chantilly, VA, completed in 2023 under Uniwest.",
+    scopeList: [
+      "YKK exterior aluminum windows",
+      "Exterior glass doors with architectural hardware",
+    ],
     photos: [{ src: "/images/work/silver-diner-1.jpg", alt: "Silver Diner, Chantilly, VA" }],
   },
   {
@@ -751,9 +1078,17 @@ export const PROJECTS: Project[] = [
     location: "Philomont, VA",
     states: ["VA"],
     gc: "Coakley & Williams",
-    scope: "Aluminum storefronts, curtain wall, doors and glazing for the new Loudoun County fire and rescue station.",
     systems: "YKK AP",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing the aluminum storefronts, curtain wall, doors and glazing for the new Philomont Fire & Rescue Station in Loudoun County, VA, under Coakley & Williams.",
+    scope: "Mega Glass is furnishing and installing the aluminum storefronts, curtain wall, doors and glazing for the new Philomont Fire & Rescue Station in Loudoun County, VA, under Coakley & Williams.",
+    scopeList: [
+      "YKK AP storefronts and curtain wall",
+      "Aluminum doors and glazing",
+    ],
+    highlightList: [
+      "Public-sector delivery. Work on a new county emergency services facility.",
+    ],
     photos: [
       { src: "/images/work/philomont-sketch.jpg", alt: "Philomont Fire and Rescue Station #8 (architectural illustration)" },
     ],
@@ -766,10 +1101,22 @@ export const PROJECTS: Project[] = [
     location: "Waldorf, MD",
     states: ["MD"],
     gc: "Doyle",
-    scope: "Kawneer curtain wall and storefront, four aluminum doors, glass for hollow metal doors including fire-protective glass, two transaction windows and privacy film.",
-    highlights: "Clear anodized finish. Insulated Low-E, spandrel and shadow box glass. Welded aluminum box frames with custom powder coat.",
     systems: "Kawneer 1600 curtain wall, 451T storefront",
-    scopeToConfirm: true,
+    overview:
+      "Mega Glass is furnishing and installing curtain wall, storefront and specialty glass for the Pinefield EMS Station in Waldorf, MD, under Doyle.",
+    scope: "Mega Glass is furnishing and installing curtain wall, storefront and specialty glass for the Pinefield EMS Station in Waldorf, MD, under Doyle.",
+    scopeList: [
+      "Kawneer 1600 curtain wall and 451T storefront, clear anodized",
+      "Insulated Low-E, spandrel and shadow box glass",
+      "Aluminum doors and glass for hollow metal doors, including fire-protective glass",
+      "Transaction windows and privacy film",
+      "Welded aluminum box frames with custom powder coat",
+    ],
+    highlightList: [
+      "Envelope and life-safety glass together. Curtain wall and fire-protective glass in hollow metal doors are carried by one contractor.",
+      "Custom fabrication. Welded aluminum box frames in a custom powder coat.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "4 aluminum doors · 2 transaction windows" }],
     photos: [
       { src: "/images/work/pinefield-sketch.jpg", alt: "Pinefield Fire and EMS Station, Waldorf, MD (architectural illustration)" },
     ],
@@ -782,9 +1129,19 @@ export const PROJECTS: Project[] = [
     location: "Triangle, VA",
     states: ["VA"],
     gc: "Miller Brothers",
-    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window.",
     systems: "YKK AP YES 45 TU",
-    scopeToConfirm: true,
+    overview:
+      "Storefronts and entrances for Star of Bethlehem Missionary Baptist Church in Triangle, VA, under Miller Brothers.",
+    scope: "Storefronts and entrances for Star of Bethlehem Missionary Baptist Church in Triangle, VA, under Miller Brothers.",
+    scopeList: [
+      "YKK AP YES 45 TU thermally broken storefronts, including a shaped elevation",
+      "Double doors with automatic door operators",
+      "Pass-through window",
+    ],
+    highlightList: [
+      "Accessible entrances. Every double door was fitted with an automatic operator.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "4 double doors" }],
     photos: [
       { src: "/images/work/bethlehem-1.jpg", alt: "Star of Bethlehem Missionary Baptist Church, Triangle, VA (illustration)" },
       { src: "/images/work/bethlehem-2.jpg", alt: "Custom round stained-glass window (illustration)" },
@@ -798,9 +1155,20 @@ export const PROJECTS: Project[] = [
     location: "Crested Butte, CO",
     states: ["CO"],
     gc: "Digney York",
-    scope: "Renovation of the former Elevation Hotel & Spa at the base of Mt. Crested Butte into The Beckwith hotel and residences: more than 250 YKK balcony doors, over 180 thermally broken windows, storefronts and entrances, plus glazing for hotel rooms and the fitness room.",
-    scopeToConfirm: true,
     systems: "YKK AP doors and windows, dark bronze anodized",
+    overview:
+      "Mega Glass is furnishing and installing doors, windows and storefronts for the renovation of the former Elevation Hotel & Spa at the base of Mt. Crested Butte, CO, into The Beckwith hotel and residences, under Digney York.",
+    scope: "Mega Glass is furnishing and installing doors, windows and storefronts for the renovation of the former Elevation Hotel & Spa at the base of Mt. Crested Butte, CO, into The Beckwith hotel and residences, under Digney York.",
+    scopeList: [
+      "YKK AP balcony doors, dark bronze anodized",
+      "Thermally broken windows",
+      "Storefronts and entrances",
+      "Glazing for hotel rooms and the fitness room",
+    ],
+    highlightList: [
+      "Volume at a resort site. A large, repetitive door and window scope delivered far from our Virginia base.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "250+ balcony doors · 180+ windows" }],
     photos: [
       { src: "/images/work/beckwith-sketch.jpg", alt: "The Beckwith, Crested Butte, CO (architectural illustration)" },
       { src: "/images/work/beckwith-1.jpg", alt: "The Beckwith (former Elevation Hotel), Crested Butte, CO, before renovation" },
