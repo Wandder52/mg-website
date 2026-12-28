@@ -190,7 +190,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </div>
 
             {rest.length > 0 && (
-              <div className="mt-12 hidden gap-4 md:grid md:grid-cols-3">
+              <div className={`mt-12 hidden gap-4 md:grid ${rest.length % 3 === 1 || rest.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
                 {rest.map((ph, i) => (
                   <div key={ph.src} data-reveal style={{ "--mg-delay": `${(i % 3) * 100}ms` } as React.CSSProperties} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mg-mist">
                     <GalleryOpen index={i + 1} label={ph.alt}>
