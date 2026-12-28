@@ -172,18 +172,17 @@ export default function Home() {
           </Wrap>
         </section>
 
-        {/* Featured projects */}
-        <section id="projects" className="bg-mg-mist py-20">
+        {/* Footprint */}
+        <section id="footprint" className="bg-mg-mist py-20">
           <Wrap>
-            <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-              <div>
-                <Eyebrow>Featured work</Eyebrow>
-                <H2>Featured <span className="text-mg-teal">projects</span></H2>
-                <p className="mt-3 text-mg-muted">Select a project to view scope of work, technical highlights and project facts.</p>
-              </div>
-              <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
+            <Eyebrow>Our footprint</Eyebrow>
+            <H2>Based in Virginia <span className="text-mg-teal">Building beyond</span></H2>
+            <p className="mt-4 max-w-2xl text-mg-muted">
+              Project experience across 15+ states, including current work.
+            </p>
+            <div className="mt-10">
+              <FootprintMap />
             </div>
-            <ProjectsGrid projects={HOME_PROJECTS} className="mt-12" swipeOnMobile />
           </Wrap>
         </section>
 
@@ -206,17 +205,18 @@ export default function Home() {
           </Wrap>
         </section>
 
-        {/* Footprint */}
-        <section id="footprint" className="bg-mg-mist py-20">
+        {/* Featured projects */}
+        <section id="projects" className="bg-mg-mist py-20">
           <Wrap>
-            <Eyebrow>Our footprint</Eyebrow>
-            <H2>Based in Virginia <span className="text-mg-teal">Building beyond</span></H2>
-            <p className="mt-4 max-w-2xl text-mg-muted">
-              Project experience across 15+ states, including current work.
-            </p>
-            <div className="mt-10">
-              <FootprintMap />
+            <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+              <div>
+                <Eyebrow>Featured work</Eyebrow>
+                <H2>Featured <span className="text-mg-teal">projects</span></H2>
+                <p className="mt-3 text-mg-muted">Select a project to view the scope of work and project facts.</p>
+              </div>
+              <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
             </div>
+            <ProjectsGrid projects={HOME_PROJECTS} className="mt-12" swipeOnMobile />
           </Wrap>
         </section>
 
