@@ -293,7 +293,9 @@ export const PROJECTS: Project[] = [
     scope: "YKK AP vestibule storefronts in anodized finish with 1/4\" clear tempered glass, single and double entrance doors with hardware, for two Citizens Bank branch fit-outs, including 11670 Plaza America Drive in Reston.",
     systems: "YKK AP storefront, anodized",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/citizens-reston-sketch.jpg", alt: "Citizens Bank, Reston, VA (architectural illustration)" },
+    ],
   },
   {
     slug: "jpmorgan-chase",
