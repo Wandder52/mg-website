@@ -48,8 +48,14 @@ export interface Project {
   scope?: string;
   /** Technical highlights: systems, special glass, coordination details */
   highlights?: string;
-  /** Short numbers shown above the scope, e.g. { value: "12", label: "shower enclosures" } */
-  keyFigures?: { value: string; label: string }[];
+  /** New B2B format: 2-3 sentence overview */
+  overview?: string;
+  /** New B2B format: 3-6 short scope bullets */
+  scopeList?: string[];
+  /** New B2B format: 1-2 GC-facing highlights, "Lead. Detail." */
+  highlightList?: string[];
+  /** Extra rows for the Project facts block */
+  extraFacts?: { label: string; value: string }[];
   completion?: string;
   systems?: string;
   glazingArea?: string;
@@ -149,15 +155,26 @@ export const PROJECTS: Project[] = [
     status: "Completed",
     location: "Garden City Park & Smithtown, NY",
     states: ["NY"],
-    gc: "Doyle",
-    locations: "2 locations",
-    scope: "Two premium Club Studio fitness clubs on Long Island, **glazed end to end by one team**.\n\nWe replaced the **storefront entries and vestibule doors**, then delivered every glass element members touch inside: **12 frameless shower enclosures**, **glass-front saunas** in both locker rooms, **all-glass recovery and red light suites**, glass walls at the locker room entries and **large mirror walls** across the training floors.\n\nFrom the front door to the locker room: **one glazing partner for the whole club**.",
-    keyFigures: [
-      { value: "2", label: "clubs" },
-      { value: "12", label: "shower enclosures" },
-      { value: "2", label: "glass saunas" },
+    gc: "Doyle Construction",
+    locations: "2 clubs",
+    overview:
+      "Mega Glass delivered the glazing packages for two Club Studio premium fitness clubs on Long Island, working for Doyle Construction at both sites. Our scope followed the member journey from the storefront entrance to the locker rooms, wellness suites and training floor.",
+    scopeList: [
+      "Storefront entrances and vestibule door packages",
+      "Kawneer Trifab 451 interior storefront",
+      "Frameless all-glass doors, walls and fluted glass screens",
+      "Glass sauna fronts with doors in the men's and women's locker rooms",
+      "Frameless shower enclosures, mirror walls and privacy glazing",
     ],
-    scopeToConfirm: true,
+    highlightList: [
+      "One partner, two clubs. A single team, consistent details and one point of contact for the GC at both locations.",
+      "Wellness zones and storefront in one package. Heat- and moisture-exposed glazing came with the entrance work, leaving the GC fewer trades to coordinate.",
+    ],
+    extraFacts: [
+      { label: "Systems", value: "Kawneer Trifab 451 · frameless tempered and laminated glass" },
+      { label: "Key figures", value: "4 sauna fronts · 12 shower enclosures (Garden City Park)" },
+    ],
+    scope: "Glazing packages for two Club Studio premium fitness clubs on Long Island, from the storefront entrance to the locker rooms, wellness suites and training floor.",
     photos: [
       { src: "/images/work/clubstudio-facade.jpg", alt: "Club Studio storefront and entrance" },
       { src: "/images/work/clubstudio-smithtown-showers-1.jpg", alt: "Club Studio Smithtown: frosted glass shower enclosures" },
