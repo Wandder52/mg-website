@@ -177,9 +177,14 @@ export const PROJECTS: Project[] = [
     scope: "Glazing packages for two Club Studio premium fitness clubs on Long Island, from the storefront entrance to the locker rooms, wellness suites and training floor.",
     photos: [
       { src: "/images/work/clubstudio-smithtown-facade.jpg", alt: "Club Studio Smithtown, NY: storefront entrance" },
-      { src: "/images/work/clubstudio-smithtown-showers-1.jpg", alt: "Club Studio: frosted glass shower enclosures" },
-      { src: "/images/work/clubstudio-smithtown-showers-2.jpg", alt: "Club Studio: glass shower doors with privacy band" },
-      { src: "/images/work/clubstudio-lobby.jpg", alt: "Club Studio lobby with aluminum entrance doors" },
+      { src: "/images/work/clubstudio-gcp-showers.jpg", alt: "Club Studio Garden City Park: frameless shower enclosures" },
+      { src: "/images/work/clubstudio-smithtown-sauna.jpg", alt: "Club Studio Smithtown: glass sauna front and door" },
+      { src: "/images/work/clubstudio-gcp-kalologie.jpg", alt: "Club Studio Garden City Park: all-glass Kalologie treatment room" },
+      { src: "/images/work/clubstudio-smithtown-interior-storefront.jpg", alt: "Club Studio Smithtown: interior storefront at the entry corridor" },
+      { src: "/images/work/clubstudio-gcp-vestibule.jpg", alt: "Club Studio Garden City Park: entry and vestibule doors" },
+      { src: "/images/work/clubstudio-smithtown-sauna-etiquette.jpg", alt: "Club Studio Smithtown: sauna glass elevation with printed graphics" },
+      { src: "/images/work/clubstudio-gcp-fluted-glass.jpg", alt: "Club Studio Garden City Park: glass wall with decorative glass screen at the lounge" },
+      { src: "/images/work/clubstudio-smithtown-training-room.jpg", alt: "Club Studio Smithtown: glass doors and glazing at the training room" },
     ],
   },
   {
