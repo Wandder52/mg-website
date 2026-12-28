@@ -277,7 +277,9 @@ export const PROJECTS: Project[] = [
     scope: "YKK AP YES 45 TU thermally broken exterior storefronts in clear anodized finish, aluminum entrance doors with hardware, 1\" insulated Low-E glazing for the exterior and tempered glazing for the vestibule.",
     systems: "YKK AP YES 45 TU, clear anodized",
     scopeToConfirm: true,
-    photos: [],
+    photos: [
+      { src: "/images/work/bofa-canton-sketch.jpg", alt: "Bank of America Canton, Baltimore, MD (architectural illustration)" },
+    ],
   },
   {
     slug: "citizens-bank",
