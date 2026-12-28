@@ -7,7 +7,29 @@ import { Header } from "../../components/layout/Header";
 import { Footer } from "../../components/layout/Footer";
 import { CtaBand, Eyebrow, PhotoPending, ToConfirm, Wrap } from "../../components/site/ui";
 import { ProjectsGrid } from "../../components/site/ProjectsGrid";
-import { PROJECTS } from "@/lib/projects";
+import { PROJECTS, plainText } from "@/lib/projects";
+
+/** Renders scope text: blank lines start a new paragraph, **text** is highlighted. The first paragraph is the lead. */
+function Rich({ text }: { text: string }) {
+  const paras = text.split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
+  return (
+    <>
+      {paras.map((para, i) => (
+        <p key={i} className={i === 0 ? "mt-4 text-xl leading-8 text-mg-ink" : "mt-4 text-lg leading-8 text-mg-ink/85"}>
+          {para.split(/(\*\*[^*]+\*\*)/g).map((part, k) =>
+            part.startsWith("**") ? (
+              <strong key={k} className="font-semibold text-mg-ink">
+                {part.slice(2, -2)}
+              </strong>
+            ) : (
+              part
+            ),
+          )}
+        </p>
+      ))}
+    </>
+  );
+}
 import { IS_PREVIEW } from "@/lib/preview";
 
 export function generateStaticParams() {
@@ -20,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) return {};
   return {
     title: `${p.name} | Mega Glass LLC`,
-    description: p.scope ?? `${p.name}: ${p.market} project by Mega Glass LLC${p.location ? `, ${p.location}` : ""}.`,
+    description: (p.scope && plainText(p.scope)) ?? `${p.name}: ${p.market} project by Mega Glass LLC${p.location ? `, ${p.location}` : ""}.`,
   };
 }
 
@@ -73,9 +95,20 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 <h2 className="text-2xl font-bold text-mg-ink">
                   Scope <span className="text-mg-teal">of work</span>
                 </h2>
-                <p className="mt-4 text-lg leading-8 text-mg-ink/85">
-                  {p.scope ?? "Scope description to be added."}
-                </p>
+                {p.keyFigures && p.keyFigures.length > 0 && (
+                  <dl className="mt-6 grid grid-cols-3 gap-3">
+                    {p.keyFigures.map((f) => (
+                      <div key={f.label} className="rounded-xl border border-mg-line bg-white px-4 py-4">
+                        <dt className="sr-only">{f.label}</dt>
+                        <dd>
+                          <span className="block text-3xl font-bold text-mg-teal">{f.value}</span>
+                          <span className="mt-1 block text-sm text-mg-muted">{f.label}</span>
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+                {p.scope ? <Rich text={p.scope} /> : <p className="mt-4 text-lg leading-8 text-mg-ink/85">Scope description to be added.</p>}
                 {p.highlights && <p className="mt-4 leading-7 text-mg-ink/85">{p.highlights}</p>}
                 {(!p.scope || p.scopeToConfirm || p.highlightsToConfirm) && (
                   <p className="mt-3">
