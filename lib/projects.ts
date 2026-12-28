@@ -29,6 +29,11 @@ export const MARKETS: Market[] = [
 
 export type ProjectStatus = "Completed" | "In progress" | "Mixed status";
 
+/** Scope text without the **bold** marks and paragraph breaks, for cards and meta tags. */
+export function plainText(t: string): string {
+  return t.replace(/\*\*/g, "").replace(/\s*\n+\s*/g, " ").trim();
+}
+
 export interface Project {
   slug: string;
   name: string;
@@ -43,6 +48,8 @@ export interface Project {
   scope?: string;
   /** Technical highlights: systems, special glass, coordination details */
   highlights?: string;
+  /** Short numbers shown above the scope, e.g. { value: "12", label: "shower enclosures" } */
+  keyFigures?: { value: string; label: string }[];
   completion?: string;
   systems?: string;
   glazingArea?: string;
@@ -144,7 +151,12 @@ export const PROJECTS: Project[] = [
     states: ["NY"],
     gc: "Doyle",
     locations: "2 locations",
-    scope: "Two premium Club Studio fitness clubs on Long Island, glazed end to end by one team. We replaced the storefront entries and vestibule doors, then delivered every glass element members touch inside: 12 frameless shower enclosures, glass-front saunas in both locker rooms, all-glass recovery and red light suites, glass walls at the locker room entries and large mirror walls across the training floors. From the front door to the locker room, one glazing partner for the whole club.",
+    scope: "Two premium Club Studio fitness clubs on Long Island, **glazed end to end by one team**.\n\nWe replaced the **storefront entries and vestibule doors**, then delivered every glass element members touch inside: **12 frameless shower enclosures**, **glass-front saunas** in both locker rooms, **all-glass recovery and red light suites**, glass walls at the locker room entries and **large mirror walls** across the training floors.\n\nFrom the front door to the locker room: **one glazing partner for the whole club**.",
+    keyFigures: [
+      { value: "2", label: "clubs" },
+      { value: "12", label: "shower enclosures" },
+      { value: "2", label: "glass saunas" },
+    ],
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/clubstudio-facade.jpg", alt: "Club Studio storefront and entrance" },
