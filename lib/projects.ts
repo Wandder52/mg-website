@@ -294,7 +294,8 @@ export const PROJECTS: Project[] = [
     systems: "YKK AP storefront",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/citizens-reston-sketch.jpg", alt: "Citizens Bank, Reston, VA (architectural illustration)" },
+      { src: "/images/work/citizens-entrance.jpg", alt: "Citizens Bank: aluminum storefront entrance with double doors" },
+      { src: "/images/work/citizens-interior.jpg", alt: "Citizens Bank branch interior with glass vestibule" },
     ],
   },
   {
