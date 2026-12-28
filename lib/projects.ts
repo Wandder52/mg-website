@@ -158,7 +158,7 @@ export const PROJECTS: Project[] = [
     gc: "Doyle Construction",
     locations: "2 clubs",
     overview:
-      "Mega Glass delivered the glazing packages for two Club Studio premium fitness clubs on Long Island, working for Doyle Construction at both sites. Our scope followed the member journey from the storefront entrance to the locker rooms, wellness suites and training floor.",
+      "Mega Glass furnished and installed the glazing packages for two Club Studio fitness clubs on Long Island under Doyle Construction. Work at both sites covered the exterior entrances, locker rooms, sauna and recovery areas, and training floors.",
     scopeList: [
       "Storefront entrances and vestibule door packages",
       "Kawneer Trifab 451 interior storefront",
@@ -171,7 +171,7 @@ export const PROJECTS: Project[] = [
       "Wellness zones and storefront in one package. Heat- and moisture-exposed glazing came with the entrance work, leaving the GC fewer trades to coordinate.",
     ],
     extraFacts: [
-      { label: "Systems", value: "Kawneer Trifab 451 · frameless tempered and laminated glass" },
+      { label: "Systems", value: "Kawneer Trifab 451 (Smithtown) · frameless tempered, laminated and fluted glass" },
       { label: "Key figures", value: "4 sauna fronts · 12 shower enclosures (Garden City Park)" },
     ],
     scope: "Glazing packages for two Club Studio premium fitness clubs on Long Island, from the storefront entrance to the locker rooms, wellness suites and training floor.",
