@@ -147,9 +147,11 @@ export const PROJECTS: Project[] = [
     scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance.",
     scopeToConfirm: true,
     photos: [
+      { src: "/images/work/clubstudio-facade.jpg", alt: "Club Studio storefront and entrance" },
       { src: "/images/work/clubstudio-smithtown-showers-1.jpg", alt: "Club Studio Smithtown: frosted glass shower enclosures" },
       { src: "/images/work/clubstudio-gcp-mirrors.jpg", alt: "Club Studio Garden City Park: locker room with illuminated mirrors" },
       { src: "/images/work/clubstudio-smithtown-showers-2.jpg", alt: "Club Studio Smithtown: glass shower doors with privacy band" },
+      { src: "/images/work/clubstudio-lobby.jpg", alt: "Club Studio lobby with aluminum entrance doors" },
     ],
   },
   {
