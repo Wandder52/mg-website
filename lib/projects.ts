@@ -144,10 +144,12 @@ export const PROJECTS: Project[] = [
     states: ["NY"],
     gc: "Doyle",
     locations: "2 locations",
-    scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance. The image is an illustration of a Club Studio storefront; project photos will be added.",
+    scope: "Doors, glass partitions, shower enclosures and glass, with a YKK AP entrance.",
     scopeToConfirm: true,
     photos: [
-      { src: "/images/work/clubstudio-sketch.jpg", alt: "Club Studio storefront (architectural illustration)" },
+      { src: "/images/work/clubstudio-smithtown-showers-1.jpg", alt: "Club Studio Smithtown: frosted glass shower enclosures" },
+      { src: "/images/work/clubstudio-gcp-mirrors.jpg", alt: "Club Studio Garden City Park: locker room with illuminated mirrors" },
+      { src: "/images/work/clubstudio-smithtown-showers-2.jpg", alt: "Club Studio Smithtown: glass shower doors with privacy band" },
     ],
   },
   {
