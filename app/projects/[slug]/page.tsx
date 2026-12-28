@@ -163,6 +163,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 )}
                 </>
                 )}
+                <Link
+                  href="/contact"
+                  className="group mt-8 inline-flex items-center gap-2 rounded-full border border-mg-teal px-5 py-2.5 text-sm font-semibold text-mg-teal transition-colors duration-300 hover:bg-mg-teal hover:text-white"
+                >
+                  Invite us to bid on a similar project
+                  <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                </Link>
               </div>
 
               <aside className="rounded-xl bg-mg-mist p-6 md:p-8">
