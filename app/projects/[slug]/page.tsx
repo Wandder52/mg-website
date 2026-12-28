@@ -75,16 +75,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 </h2>
                 <p className="mt-4 text-lg leading-8 text-mg-ink/85">
                   {p.scope ?? "Scope description to be added."}
-                  {(!p.scope || p.scopeToConfirm) && <ToConfirm />}
                 </p>
-
-                <h3 className="mt-10 text-xl font-bold text-mg-ink">
-                  Technical <span className="text-mg-teal">highlights</span>
-                </h3>
-                <p className="mt-3 leading-7 text-mg-ink/85">
-                  {p.highlights ?? (p.systems ? `Systems: ${p.systems}.` : "Technical details to be added.")}
-                  {(!p.highlights || p.scopeToConfirm || p.highlightsToConfirm) && <ToConfirm />}
-                </p>
+                {p.highlights && <p className="mt-4 leading-7 text-mg-ink/85">{p.highlights}</p>}
+                {(!p.scope || p.scopeToConfirm || p.highlightsToConfirm) && (
+                  <p className="mt-3">
+                    <ToConfirm />
+                  </p>
+                )}
               </div>
 
               <aside className="rounded-xl bg-mg-mist p-6 md:p-8">
