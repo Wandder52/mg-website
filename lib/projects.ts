@@ -176,10 +176,9 @@ export const PROJECTS: Project[] = [
     ],
     scope: "Glazing packages for two Club Studio premium fitness clubs on Long Island, from the storefront entrance to the locker rooms, wellness suites and training floor.",
     photos: [
-      { src: "/images/work/clubstudio-facade.jpg", alt: "Club Studio storefront and entrance" },
-      { src: "/images/work/clubstudio-smithtown-showers-1.jpg", alt: "Club Studio Smithtown: frosted glass shower enclosures" },
-      { src: "/images/work/clubstudio-gcp-mirrors.jpg", alt: "Club Studio Garden City Park: locker room with illuminated mirrors" },
-      { src: "/images/work/clubstudio-smithtown-showers-2.jpg", alt: "Club Studio Smithtown: glass shower doors with privacy band" },
+      { src: "/images/work/clubstudio-smithtown-facade.jpg", alt: "Club Studio Smithtown, NY: storefront entrance" },
+      { src: "/images/work/clubstudio-smithtown-showers-1.jpg", alt: "Club Studio: frosted glass shower enclosures" },
+      { src: "/images/work/clubstudio-smithtown-showers-2.jpg", alt: "Club Studio: glass shower doors with privacy band" },
       { src: "/images/work/clubstudio-lobby.jpg", alt: "Club Studio lobby with aluminum entrance doors" },
     ],
   },
