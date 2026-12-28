@@ -144,7 +144,7 @@ export const PROJECTS: Project[] = [
     states: ["NY"],
     gc: "Doyle",
     locations: "2 locations",
-    scope: "Glazing package for two Club Studio fitness clubs on Long Island, NY. At Garden City Park: replacement exterior entry and vestibule double doors; 1/4\" clear mirrors set in J-channels; 12 frameless 3/8\" tempered glass shower enclosures; 1/2\" tempered glass sauna fronts with doors in the men's and women's locker rooms; 1/2\" tempered glass doors and walls for the recovery, red light and Kalologie rooms; fixed glass walls at the locker room entries and personal training area; and 1/4\" fluted glass screens.",
+    scope: "Two premium Club Studio fitness clubs on Long Island, glazed end to end by one team. We replaced the storefront entries and vestibule doors, then delivered every glass element members touch inside: 12 frameless shower enclosures, glass-front saunas in both locker rooms, all-glass recovery and red light suites, glass walls at the locker room entries and large mirror walls across the training floors. From the front door to the locker room, one glazing partner for the whole club.",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/clubstudio-facade.jpg", alt: "Club Studio storefront and entrance" },
