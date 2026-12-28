@@ -432,15 +432,13 @@ export const PROJECTS: Project[] = [
     location: "Fairfax, VA",
     states: ["VA"],
     gc: "Doyle",
-    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage. Construction is in progress: the first image is an illustration of the new storefront, followed by curtain wall elevations from the project drawings. Project photos will be added after completion.",
+    scope: "Kawneer 1600 curtain wall and Trifab 451T windows, narrow stile and bi-fold aluminum entrance doors, frameless glass office fronts and doors with frosted film, and curtain wall brackets for signage. The image is an illustration of the new storefront; project photos will be added after completion.",
     scopeToConfirm: true,
     highlights: "1\" insulated glass with Solarban 70 Low-E coating, gray spandrel glass, PE-stamped shop drawings.",
     highlightsToConfirm: true,
     systems: "Kawneer 1600 curtain wall, Kawneer Trifab 451T",
     photos: [
       { src: "/images/work/bmw-fairfax-sketch.jpg", alt: "BMW of Fairfax new storefront (architectural illustration)" },
-      { src: "/images/work/bmw-fairfax-2.jpg", alt: "BMW of Fairfax exterior curtain wall elevation CW01 (drawing)" },
-      { src: "/images/work/bmw-fairfax-3.jpg", alt: "BMW of Fairfax entrance curtain wall elevation CW02 (drawing)" },
     ],
   },
   {
@@ -451,12 +449,10 @@ export const PROJECTS: Project[] = [
     location: "Annapolis, MD",
     states: ["MD"],
     gc: "Chesapeake",
-    scope: "An aluminum storefront entrance door with hardware. Construction is in progress: the first image is an illustration of the storefront, followed by the front elevation and our door shop drawing. Project photos will be added after completion.",
+    scope: "An aluminum storefront entrance door with hardware. The image is an illustration of the storefront; project photos will be added after completion.",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/kia-annapolis-sketch.jpg", alt: "Fitzgerald Kia Annapolis storefront (architectural illustration)" },
-      { src: "/images/work/kia-annapolis-2.jpg", alt: "Fitzgerald Kia front building elevation (drawing)" },
-      { src: "/images/work/kia-annapolis-3.jpg", alt: "Mega Glass aluminum storefront door shop drawing for Fitzgerald Kia" },
     ],
   },
   {
@@ -653,12 +649,11 @@ export const PROJECTS: Project[] = [
     location: "Silver Spring, MD",
     states: ["MD"],
     gc: "LF Jennings",
-    scope: "Kawneer exterior storefronts and medium stile doors in 70% PVDF Kynar finish, plus brake metal trims at columns and corners. The first image is an illustration of the building, followed by our storefront shop drawing. Project photos will be added.",
+    scope: "Kawneer exterior storefronts and medium stile doors in 70% PVDF Kynar finish, plus brake metal trims at columns and corners. The image is an illustration of the building; project photos will be added.",
     systems: "Kawneer Trifab 451T, PVDF Kynar finish",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/blairs-1.jpg", alt: "The Blairs retail building (illustration)" },
-      { src: "/images/work/blairs-2.jpg", alt: "Mega Glass storefront shop drawing for The Blairs" },
     ],
   },
   {
@@ -669,15 +664,13 @@ export const PROJECTS: Project[] = [
     location: "Brunswick, MD",
     states: ["MD"],
     gc: "Morgan-Keller",
-    scope: "New storefront facade for a historic downtown building at 102 W Potomac Street: YKK AP thermally broken storefronts and an exterior double door in black, NanaWall folding glass walls, and brake metal wraps at the structural steel columns and beams. The images are site photos from December 2026, followed by our storefront and curved profile shop drawings.",
+    scope: "New storefront facade for a historic downtown building at 102 W Potomac Street: YKK AP thermally broken storefronts and an exterior double door in black, NanaWall folding glass walls, and brake metal wraps at the structural steel columns and beams. The images are site photos from December 2026.",
     highlights: "1\" insulated tempered glass with Guardian SN 68 Low-E. NanaWall NW Aluminum 640 folding system in Signal Black.",
     systems: "YKK AP YES 45 TU, 35D doors; NanaWall NW Aluminum 640",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/kaplon-real-1.jpg", alt: "Kaplon Building, 102 W Potomac Street: new arched storefronts" },
       { src: "/images/work/kaplon-real-2.jpg", alt: "Kaplon Building: black arched storefronts and entrances, close-up" },
-      { src: "/images/work/kaplon-2.jpg", alt: "Mega Glass SF1 storefront shop drawing for the Kaplon Building" },
-      { src: "/images/work/kaplon-3.jpg", alt: "Curved storefront profiles shop drawing for the arched openings" },
     ],
   },
   {
@@ -688,12 +681,11 @@ export const PROJECTS: Project[] = [
     location: "Lexington Park, MD",
     states: ["MD"],
     gc: "Doyle",
-    scope: "YKK AP thermally broken storefronts and medium stile doors in black anodized finish. The first image is an illustration of Building B, followed by the door and storefront elevations. Project photos will be added.",
+    scope: "YKK AP thermally broken storefronts and medium stile doors in black anodized finish. The image is an illustration of Building B; project photos will be added.",
     systems: "YKK AP YES 45 TU, 35T doors",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/willows-1.jpg", alt: "Willows Road Business Park, Building B (illustration)" },
-      { src: "/images/work/willows-2.jpg", alt: "Willows Road door and storefront elevations (drawing)" },
     ],
   },
   {
@@ -749,13 +741,12 @@ export const PROJECTS: Project[] = [
     location: "Triangle, VA",
     states: ["VA"],
     gc: "Miller Brothers",
-    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window. The images are illustrations of the building and the custom round stained-glass window, plus our shop drawing for the round glazing. Project photos will be added.",
+    scope: "YKK AP thermally broken storefronts, including a shaped elevation, four double doors with door operators, and a pass-through window. The images are illustrations of the building and the custom round stained-glass window; project photos will be added.",
     systems: "YKK AP YES 45 TU",
     scopeToConfirm: true,
     photos: [
       { src: "/images/work/bethlehem-1.jpg", alt: "Star of Bethlehem Missionary Baptist Church, Triangle, VA (illustration)" },
       { src: "/images/work/bethlehem-2.jpg", alt: "Custom round stained-glass window (illustration)" },
-      { src: "/images/work/bethlehem-3.jpg", alt: "Mega Glass shop drawing for the custom round glazing" },
     ],
   },
   {
