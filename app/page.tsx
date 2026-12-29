@@ -41,10 +41,13 @@ export default function Home() {
               Commercial glazing
             </h1>
             <p className="mg-hang mt-2 max-w-4xl text-4xl font-medium leading-[1.08] tracking-tight text-[#19a9ae] md:text-[60px]">
-              Built on expertise
+              &amp; aluminum systems
             </p>
             <p className="mt-7 max-w-xl text-lg text-white/80">
-              Commercial glazing partner for general contractors across Virginia, Maryland, Washington, DC and beyond.
+              Partnering with general contractors on storefronts, curtain walls and interior glazing, from preconstruction to installation.
+            </p>
+            <p className="mt-3 max-w-xl text-base text-white/65">
+              Based in Virginia. Project experience across multiple states.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href="/projects" variant="accent">View our projects</ButtonLink>
@@ -75,7 +78,7 @@ export default function Home() {
               <H2>
                 Manufacturing discipline
                 <br />
-                <span className="text-mg-teal">Built for U.S. general contractors</span>
+                <span className="text-mg-teal">Expertise from preconstruction to installation</span>
               </H2>
               <div className="mt-6 max-w-xl space-y-4 leading-7 text-mg-muted">
                 <p>
