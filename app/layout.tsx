@@ -9,10 +9,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://megaglassdc.com"),
   title: "Mega Glass LLC | Commercial Glazing Contractor, Vienna, VA",
   description:
-    "Commercial glazing partner for general contractors across Virginia, Maryland, Washington, DC and beyond. Design, supply and installation of glass and aluminum systems.",
+    "Commercial glazing subcontractor in Vienna, VA. Storefronts, curtain walls and interior glazing for general contractors in Virginia, Maryland, DC and 15+ states.",
   openGraph: {
-    title: "Mega Glass LLC | Commercial glazing",
-    description: "Commercial glazing. Built on expertise.",
+    title: "Mega Glass LLC | Commercial glazing & aluminum systems",
+    description: "Storefronts, curtain walls and interior glazing, from estimating through installation.",
     images: ["/images/work/hero-pinnacle.jpg"],
   },
 };
