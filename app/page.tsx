@@ -44,7 +44,7 @@ export default function Home() {
               &amp; aluminum systems
             </p>
             <p className="mt-7 max-w-xl text-lg text-white/80">
-              Storefronts, curtain walls and interior glazing, from preconstruction to installation.
+              Storefronts, curtain walls and interior glazing, from estimating through installation.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href="/projects" variant="accent">View our projects</ButtonLink>
@@ -75,7 +75,7 @@ export default function Home() {
               <H2>
                 Manufacturing discipline
                 <br />
-                <span className="text-mg-teal">Expertise from preconstruction to installation</span>
+                <span className="text-mg-teal">On every job, from bid to closeout</span>
               </H2>
               <div className="mt-6 max-w-xl space-y-4 leading-7 text-mg-muted">
                 <p>
