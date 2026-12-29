@@ -44,10 +44,7 @@ export default function Home() {
               &amp; aluminum systems
             </p>
             <p className="mt-7 max-w-xl text-lg text-white/80">
-              Partnering with general contractors on storefronts, curtain walls and interior glazing, from preconstruction to installation.
-            </p>
-            <p className="mt-3 max-w-xl text-base text-white/65">
-              Based in Virginia. Project experience across multiple states.
+              Storefronts, curtain walls and interior glazing, from preconstruction to installation.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href="/projects" variant="accent">View our projects</ButtonLink>
