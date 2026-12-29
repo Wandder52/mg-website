@@ -360,6 +360,35 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    slug: "hen-quarter",
+    name: "Hen Quarter",
+    market: "Restaurants",
+    status: "Completed",
+    location: "River Point, Washington, DC",
+    states: ["DC"],
+    gc: "Herman-Stewart",
+    systems: "Kawneer 1600 curtain wall, dark bronze anodized; Kawneer OptiQ AA 5450 windows",
+    overview:
+      "Mega Glass furnished and installed the exterior and interior glazing for Hen Quarter, a full-service restaurant at the River Point development in Washington, DC, under Herman-Stewart.",
+    scope: "Mega Glass furnished and installed the exterior and interior glazing for Hen Quarter, a full-service restaurant at the River Point development in Washington, DC, under Herman-Stewart.",
+    scopeList: [
+      "Kawneer 1600 curtain wall vestibules in dark bronze anodized finish with integrated double and single doors",
+      "Kawneer OptiQ AA 5450 windows with integrated vents",
+      "1/2\" clear tempered glass doors with sidelites at the private dining room",
+      "Low-iron glass at the back-bar divider wall",
+      "Automatic door operators at the main entries",
+    ],
+    highlightList: [
+      "Envelope and interior in one package. Curtain wall vestibules, operable windows and interior frameless glass came from a single glazing contractor.",
+      "Built for guest traffic. Two entrance vestibules with automatic operators serve a busy corner restaurant.",
+    ],
+    extraFacts: [{ label: "Key figures", value: "2 entrance vestibules" }],
+    photos: [
+      { src: "/images/work/henquarter-exterior.jpg", alt: "Hen Quarter at River Point, Washington, DC: curtain wall storefront" },
+      { src: "/images/work/henquarter-entrance.jpg", alt: "Hen Quarter: dark bronze curtain wall entrance with double doors" },
+    ],
+  },
+  {
     slug: "guapos",
     name: "Guapos",
     market: "Restaurants",
