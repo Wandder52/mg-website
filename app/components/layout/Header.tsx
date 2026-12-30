@@ -120,7 +120,7 @@ export function Header() {
 
           <button
             type="button"
-            className={`p-2 lg:hidden ${overlay ? "text-white" : "text-mg-ink"}`}
+            className={`-mr-2 flex h-11 w-11 items-center justify-center lg:hidden ${overlay ? "text-white" : "text-mg-ink"}`}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen(!open)}
@@ -131,7 +131,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="h-[calc(100vh-84px)] overflow-y-auto border-b border-mg-line bg-white px-4 pb-10 lg:hidden">
+        <div className="h-[calc(100vh-84px)] overflow-y-auto overscroll-contain border-b border-mg-line bg-white px-4 pb-[max(2.5rem,env(safe-area-inset-bottom))] lg:hidden [@supports(height:100dvh)]:h-[calc(100dvh-84px)]">
           {NAV.map((g) => (
             <div key={g.label} className="border-b border-mg-line">
               {g.items.length === 0 ? (
@@ -160,7 +160,7 @@ export function Header() {
                       key={it.label}
                       href={it.href}
                       onClick={() => setOpen(false)}
-                      className="block py-2 pl-3 text-sm text-mg-muted hover:text-mg-orange"
+                      className="block py-3 pl-3 text-[15px] text-mg-muted hover:text-mg-orange"
                     >
                       {it.label}
                     </Link>
@@ -171,15 +171,15 @@ export function Header() {
               )}
             </div>
           ))}
-          <div className="flex flex-col gap-3 pt-6">
-            <a href={SITE.phoneHref} className="text-mg-ink">{SITE.phone}</a>
-            <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer" className="text-mg-ink">
+          <div className="flex flex-col gap-1 pt-4">
+            <a href={SITE.phoneHref} className="block py-3 text-mg-ink">{SITE.phone}</a>
+            <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer" className="block py-3 text-mg-ink">
               LinkedIn
             </a>
             <Link
               href="/contact"
               onClick={() => setOpen(false)}
-              className="mt-2 bg-mg-orange px-5 py-3 text-center font-semibold text-white"
+              className="mt-3 rounded-lg bg-mg-orange px-5 py-3.5 text-center font-semibold text-white"
             >
               Contact
             </Link>

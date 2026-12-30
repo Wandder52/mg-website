@@ -10,7 +10,7 @@ export function Footer() {
         <p className="mt-5 text-lg font-semibold text-white">{SITE.name}</p>
         <p className="mt-2 text-sm">
           {SITE.tagline} · {SITE.city} ·{" "}
-          <a href={SITE.phoneHref} className="hover:text-white">
+          <a href={SITE.phoneHref} className="inline-block py-2 hover:text-white md:py-0">
             {SITE.phone}
           </a>
         </p>
@@ -18,11 +18,11 @@ export function Footer() {
         <div className="mt-10 grid grid-cols-2 gap-8 md:grid-cols-5">
           {NAV.map((g) => (
             <div key={g.label}>
-              <Link href={g.href} className="text-sm font-semibold text-white hover:text-mg-orange">{g.label}</Link>
-              <ul className="mt-3 space-y-2 text-[13px]">
+              <Link href={g.href} className="inline-block py-2 text-sm font-semibold text-white hover:text-mg-orange md:py-0">{g.label}</Link>
+              <ul className="mt-1 text-[13px] md:mt-3 md:space-y-2">
                 {g.items.map((it) => (
                   <li key={it.label}>
-                    <Link href={it.href} className="hover:text-white">
+                    <Link href={it.href} className="inline-block py-2 hover:text-white md:py-0">
                       {it.label}
                     </Link>
                   </li>
@@ -32,9 +32,9 @@ export function Footer() {
           ))}
           <div>
             <p className="text-sm font-semibold text-white">Contact</p>
-            <ul className="mt-3 space-y-2 text-[13px]">
+            <ul className="mt-1 text-[13px] md:mt-3 md:space-y-2">
               <li>
-                <Link href="/contact" className="hover:text-white">
+                <Link href="/contact" className="inline-block py-2 hover:text-white md:py-0">
                   Contact / Work with us
                 </Link>
               </li>
@@ -46,9 +46,9 @@ export function Footer() {
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
           <div className="flex flex-wrap gap-5">
-            <Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link>
-            <Link href="/sms-terms" className="hover:text-white">SMS Terms</Link>
-            <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+            <Link href="/privacy-policy" className="inline-block py-2 hover:text-white md:py-0">Privacy Policy</Link>
+            <Link href="/sms-terms" className="inline-block py-2 hover:text-white md:py-0">SMS Terms</Link>
+            <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer" className="inline-block py-2 hover:text-white md:py-0">
               Mega Glass on LinkedIn
             </a>
           </div>
