@@ -13,7 +13,7 @@ export function Eyebrow({ children, className }: { children: ReactNode; classNam
 
 export function H2({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <h2 className={cn("mg-hang mt-3 text-3xl font-bold tracking-tight text-mg-ink md:text-[46px] md:leading-[1.1] [&>span]:font-light", className)}>
+    <h2 className={cn("mg-hang mt-3 text-3xl font-bold tracking-tight text-mg-ink md:text-[46px] md:leading-[1.1] [&>span]:font-light [&>span]:!text-mg-ink", className)}>
       {children}
     </h2>
   );
