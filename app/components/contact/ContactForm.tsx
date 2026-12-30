@@ -22,7 +22,7 @@ const initial = {
 };
 
 const field =
-  "rounded-lg mt-1 block w-full border border-mg-line bg-white px-3 py-3 text-sm text-mg-ink placeholder-gray-400 focus:border-mg-teal focus:outline-none focus:ring-2 focus:ring-mg-teal/20";
+  "rounded-lg mt-1 block w-full border border-mg-line bg-white px-3 py-3 text-base text-mg-ink placeholder-gray-400 md:text-sm focus:border-mg-teal focus:outline-none focus:ring-2 focus:ring-mg-teal/20";
 
 export function ContactForm() {
   const [data, setData] = useState(initial);
