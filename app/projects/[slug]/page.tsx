@@ -131,6 +131,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               ) : (
                 <PhotoPending label={`Project photo pending · ${p.name}`} />
               )}
+              {main && /illustration|rendering/i.test(main.alt) && (
+                <span className="pointer-events-none absolute bottom-3 left-3 rounded-md bg-white/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-mg-ink">
+                  Illustration
+                </span>
+              )}
             </div>
 
             {rest.length > 0 && (
