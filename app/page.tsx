@@ -141,15 +141,14 @@ export default function Home() {
           <Wrap>
             <Eyebrow>Markets</Eyebrow>
             <H2>Commercial <span className="text-mg-teal">environments</span></H2>
-            <div className="mt-10 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3 lg:grid-cols-5">
+            <div className="mt-10 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
               {MARKETS.map((m) => (
                 <Link
                   key={m}
                   href={`/projects?market=${encodeURIComponent(m)}`}
-                  className="group flex min-h-[64px] items-center justify-between gap-3 rounded-lg bg-[#0b7f83] px-5 text-left text-[15px] font-semibold leading-tight text-white transition-colors duration-300 hover:bg-mg-orange sm:min-h-[88px] sm:text-base"
+                  className="flex min-h-[56px] items-center justify-center rounded-xl bg-[#0b7f83] px-3 text-center text-[13px] font-semibold leading-tight text-white transition-colors duration-300 hover:bg-mg-orange sm:min-h-[72px] sm:text-sm"
                 >
-                  <span>{m}</span>
-                  <span aria-hidden className="mg-arrow shrink-0 opacity-80">→</span>
+                  {m}
                 </Link>
               ))}
             </div>
