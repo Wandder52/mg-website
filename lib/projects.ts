@@ -1033,6 +1033,26 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    slug: "life-time-potomac",
+    name: "Life Time Fitness",
+    market: "Fitness",
+    status: "Completed",
+    completion: "2025",
+    location: "Potomac, MD",
+    states: ["MD"],
+    gc: "Doyle",
+    overview:
+      "Mega Glass furnished and installed glass and mirror work at the Life Time athletic club in Potomac, MD, under Doyle.",
+    scope: "Mega Glass furnished and installed glass and mirror work at the Life Time athletic club in Potomac, MD, under Doyle.",
+    scopeList: [
+      "Glass and mirror work",
+    ],
+    photos: [
+      { src: "/images/work/lifetime-potomac-1.jpg", alt: "Life Time Fitness, Potomac, MD: mirror wall (illustration)" },
+      { src: "/images/work/lifetime-potomac-2.jpg", alt: "Life Time Fitness, Potomac, MD: studio mirrors (illustration)" },
+    ],
+  },
+  {
     slug: "kaplon-building-facade",
     name: "Kaplon Building Facade",
     market: "Offices & Commercial",
