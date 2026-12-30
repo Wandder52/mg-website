@@ -27,25 +27,25 @@ export default function Home() {
       <Header />
       <main>
         {/* Hero */}
-        <section className="relative min-h-[800px] overflow-hidden bg-mg-deep text-white md:min-h-[980px]">
+        <section className="relative min-h-[680px] overflow-hidden bg-mg-deep text-white md:min-h-[980px]">
           <HeroSlider slides={HERO_SLIDES} />
           <div className="absolute inset-0 z-[2] bg-gradient-to-r from-[#0b2d33]/95 via-[#103c43]/75 to-[#008f95]/20" />
           <div className="absolute inset-x-0 top-0 z-[2] h-48 bg-gradient-to-b from-[#0b2d33]/80 to-transparent" />
-          <Wrap className="relative z-[3] flex min-h-[800px] flex-col justify-center pb-24 pt-48 md:min-h-[980px]">
+          <Wrap className="relative z-[3] flex min-h-[680px] flex-col justify-center pb-20 pt-36 md:min-h-[980px] md:pb-24 md:pt-48">
             <span className="block h-1 w-14 bg-mg-orange" />
-            <p className="mt-8 text-sm font-semibold uppercase tracking-[0.3em] text-white/85">
+            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.3em] text-white/85 md:mt-8 md:text-sm">
               Design <span className="mx-2 text-mg-orange">/</span> Supply <span className="mx-2 text-mg-orange">/</span> Install
             </p>
-            <h1 className="mg-hang mt-10 max-w-5xl text-5xl font-bold leading-[1.02] tracking-tight md:text-[84px]">
+            <h1 className="mg-hang mt-6 max-w-5xl text-[34px] font-bold md:mt-10 md:text-5xl leading-[1.02] tracking-tight md:text-[84px]">
               Commercial glazing
             </h1>
-            <p className="mg-hang mt-1 max-w-5xl text-5xl font-light leading-[1.02] tracking-tight text-white md:text-[84px]">
+            <p className="mg-hang mt-1 max-w-5xl text-[34px] font-light md:text-5xl leading-[1.02] tracking-tight text-white md:text-[84px]">
               &amp; aluminum systems
             </p>
-            <p className="mt-10 max-w-2xl text-xl text-white/85">
+            <p className="mt-6 max-w-2xl text-lg text-white/85 md:mt-10 md:text-xl">
               Storefronts, curtain walls and interior glazing, from estimating through installation.
             </p>
-            <div className="mt-12 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3 md:mt-12">
               <ButtonLink href="/projects" variant="accent">View our projects</ButtonLink>
               <ButtonLink href="/contact" variant="outline-light">Contact us</ButtonLink>
             </div>

@@ -175,9 +175,13 @@
 }
 
 html {
-  font-size: 110%;
   scroll-behavior: smooth;
   scroll-padding-top: var(--mg-header, 84px);
+}
+
+/* Desktop only: everything ~10% larger. Phones keep the normal size. */
+@media (min-width: 768px) {
+  html { font-size: 110%; }
 }
 
 .mg-eyebrow {
