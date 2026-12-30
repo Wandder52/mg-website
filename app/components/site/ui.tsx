@@ -37,7 +37,7 @@ export function ButtonLink({
     "outline-light": "border border-white/70 text-white hover:border-mg-orange hover:bg-mg-orange",
   }[variant];
   return (
-    <Link href={href} className={cn("inline-flex items-center gap-2 rounded-lg px-7 py-4 text-base font-semibold transition-colors duration-300", styles, className)}>
+    <Link href={href} className={cn("inline-flex items-center gap-2 rounded-lg px-6 py-3.5 text-[15px] font-semibold md:px-7 md:py-4 md:text-base transition-colors duration-300", styles, className)}>
       {typeof children === "string" && children.endsWith("→") ? (
         <>
           {children.slice(0, -1).trimEnd()}
