@@ -74,12 +74,11 @@ export const PROJECTS: Project[] = [
     status: "Completed",
     location: "Dallas, TX",
     states: ["TX"],
-    gc: "Remington",
     featured: true,
     systems: "Low-iron glass shower enclosures; frameless glass doors",
     overview:
-      "Mega Glass furnished and installed the guest room and public area glazing for the DFW Hyatt in Dallas, TX, under Remington. The core of the package was one shower enclosure design, produced and installed in every guest room.",
-    scope: "Mega Glass furnished and installed the guest room and public area glazing for the DFW Hyatt in Dallas, TX, under Remington. The core of the package was one shower enclosure design, produced and installed in every guest room.",
+      "Mega Glass furnished and installed the guest room and public area glazing for the DFW Hyatt in Dallas, TX. The core of the package was one shower enclosure design, produced and installed in every guest room.",
+    scope: "Mega Glass furnished and installed the guest room and public area glazing for the DFW Hyatt in Dallas, TX. The core of the package was one shower enclosure design, produced and installed in every guest room.",
     scopeList: [
       "Digitally printed 3/8\" low-iron tempered shower enclosures with polished stainless hardware",
       "Frameless 1/2\" tempered glass doors with panic hardware and electric strikes on the 9th floor",
@@ -809,7 +808,6 @@ export const PROJECTS: Project[] = [
     extraFacts: [{ label: "Key figures", value: "9 doors" }],
     photos: [
       { src: "/images/work/parkside-sketch.jpg", alt: "Parkside Village Clubhouse, Aldie, VA (architectural illustration)" },
-      { src: "/images/work/parkside-2.jpg", alt: "Parkside Village Clubhouse: 3D rendering of the pool side" },
     ],
   },
   {
@@ -969,11 +967,10 @@ export const PROJECTS: Project[] = [
     status: "Completed",
     location: "McLean, VA",
     states: ["VA"],
-    gc: "Remington",
     systems: "YKK AP YES 45 TU, YOW 225 TU, 35D door",
     overview:
-      "Storefront windows and entrance for FAZ DayCare in McLean, VA, under Remington.",
-    scope: "Storefront windows and entrance for FAZ DayCare in McLean, VA, under Remington.",
+      "Storefront windows and entrance for FAZ DayCare in McLean, VA.",
+    scope: "Storefront windows and entrance for FAZ DayCare in McLean, VA.",
     scopeList: [
       "YKK AP YES 45 TU thermally broken storefront windows, including clerestories",
       "YKK AP YOW 225 TU awning window and operable vents",
@@ -995,11 +992,10 @@ export const PROJECTS: Project[] = [
     status: "Completed",
     location: "Washington, DC",
     states: ["DC"],
-    gc: "Remington",
     systems: "Aluminum storefront",
     overview:
-      "Ground-floor storefront replacement at 3408 Connecticut Avenue in Washington, DC, under Remington.",
-    scope: "Ground-floor storefront replacement at 3408 Connecticut Avenue in Washington, DC, under Remington.",
+      "Ground-floor storefront replacement at 3408 Connecticut Avenue in Washington, DC.",
+    scope: "Ground-floor storefront replacement at 3408 Connecticut Avenue in Washington, DC.",
     scopeList: [
       "Aluminum storefronts and doors across the entire ground floor",
       "Selected windows on the upper floors",
@@ -1200,7 +1196,6 @@ export const PROJECTS: Project[] = [
     extraFacts: [{ label: "Key figures", value: "250+ balcony doors · 180+ windows" }],
     photos: [
       { src: "/images/work/beckwith-sketch.jpg", alt: "The Beckwith, Crested Butte, CO (architectural illustration)" },
-      { src: "/images/work/beckwith-1.jpg", alt: "The Beckwith (former Elevation Hotel), Crested Butte, CO, before renovation" },
     ],
   },
 ];

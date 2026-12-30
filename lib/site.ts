@@ -77,7 +77,7 @@ export const SERVICES = [
   "Interior glass & partitions",
   "Commercial doors & hardware",
   "Mirrors",
-  "Fire-rated & security glazing",
+  "Fire-rated glazing",
   "Engineering & submittals",
 ];
 
