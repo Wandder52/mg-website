@@ -110,7 +110,7 @@ export const SYSTEMS = ["YKK AP", "Kawneer", "CRL", "Dorma", "SAFTI FIRST"];
 export const FOUNDER = {
   name: "Ilia Lukoianov",
   role: "Co-Founder & President",
-  photo: "/images/team/ilia-lukoianov.jpg",
+  photo: "/images/team/ilia-lukoianov-2.jpg",
   text: "20+ years leading manufacturing businesses. Leads Mega Glass operations and development.",
 };
 
