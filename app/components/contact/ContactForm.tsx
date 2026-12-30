@@ -3,6 +3,7 @@
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import Link from "next/link";
 import { SMS_CONSENT } from "@/lib/constants";
+import { track } from "@/lib/analytics";
 
 // Form delivery: Web3Forms, same access key as the previous site.
 const WEB3FORMS_KEY = "1c622b54-d498-48ed-ae76-708c3288eecc";
@@ -60,6 +61,7 @@ export function ContactForm() {
       const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
       const json = await res.json();
       if (res.ok && json.success) {
+        track("generate_lead", { form_topic: data.topic });
         setSent(true);
         setData(initial);
       } else {
