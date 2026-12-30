@@ -1005,30 +1005,6 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    slug: "the-blairs",
-    name: "The Blairs",
-    market: "Offices & Commercial",
-    status: "Completed",
-    location: "Silver Spring, MD",
-    states: ["MD"],
-    gc: "LF Jennings",
-    systems: "Kawneer Trifab 451T, PVDF Kynar finish",
-    overview:
-      "Exterior storefronts for The Blairs in Silver Spring, MD, under LF Jennings.",
-    scope: "Exterior storefronts for The Blairs in Silver Spring, MD, under LF Jennings.",
-    scopeList: [
-      "Kawneer Trifab 451T storefronts with medium stile doors",
-      "70% PVDF Kynar painted finish",
-      "Brake metal trims at columns and corners",
-    ],
-    highlightList: [
-      "Long-life finish. A 70% PVDF coating for color retention on an exposed facade.",
-    ],
-    photos: [
-      { src: "/images/work/blairs-1.jpg", alt: "The Blairs retail building (illustration)" },
-    ],
-  },
-  {
     slug: "kaplon-building-facade",
     name: "Kaplon Building Facade",
     market: "Offices & Commercial",

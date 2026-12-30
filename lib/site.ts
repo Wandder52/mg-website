@@ -14,7 +14,7 @@ export const SITE = {
 export type NavGroup = { label: string; href: string; items: { label: string; href: string }[] };
 
 export const NAV: NavGroup[] = [
-  { label: "Who we are", href: "/#who-we-are", items: [] },
+  { label: "Who we are", href: "/about", items: [] },
   {
     label: "Capabilities",
     href: "/#capabilities",
