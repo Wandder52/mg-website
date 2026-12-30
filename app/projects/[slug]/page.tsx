@@ -114,7 +114,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <main className="pt-[84px]">
         <section className="py-12 md:py-16">
           <Wrap>
-            <Link href="/projects" className="text-sm font-semibold text-mg-teal hover:text-mg-orange">
+            <Link href="/projects" className="inline-block py-2 text-sm font-semibold text-mg-teal hover:text-mg-orange">
               ← All projects
             </Link>
             <Eyebrow className="mt-8">
