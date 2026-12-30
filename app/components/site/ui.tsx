@@ -13,7 +13,7 @@ export function Eyebrow({ children, className }: { children: ReactNode; classNam
 
 export function H2({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <h2 className={cn("mg-hang mt-3 text-3xl font-bold tracking-tight text-mg-ink md:text-[42px] md:leading-[1.1]", className)}>
+    <h2 className={cn("mg-hang mt-3 text-3xl font-bold tracking-tight text-mg-ink md:text-[46px] md:leading-[1.1] [&>span]:font-light", className)}>
       {children}
     </h2>
   );
@@ -37,7 +37,7 @@ export function ButtonLink({
     "outline-light": "border border-white/70 text-white hover:border-mg-orange hover:bg-mg-orange",
   }[variant];
   return (
-    <Link href={href} className={cn("inline-flex items-center gap-2 rounded-lg px-6 py-3.5 text-[15px] font-semibold transition-colors duration-300", styles, className)}>
+    <Link href={href} className={cn("inline-flex items-center gap-2 rounded-lg px-7 py-4 text-base font-semibold transition-colors duration-300", styles, className)}>
       {typeof children === "string" && children.endsWith("→") ? (
         <>
           {children.slice(0, -1).trimEnd()}

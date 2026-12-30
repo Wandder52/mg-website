@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Pause, Play } from "lucide-react";
 
-export type HeroSlide = { src: string; alt: string; name: string; place: string; href: string };
+export type HeroSlide = { src: string; alt: string; name: string; place: string; href: string; pos?: string };
 
 const STEP_MS = 6000;
 const FADE_MS = 1100;
@@ -56,6 +56,7 @@ export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
                 sizes="100vw"
                 className="object-cover"
                 style={{
+                  objectPosition: s.pos,
                   transform: active && !reduced ? "scale(1.03)" : "scale(1)",
                   transition: active ? `transform ${STEP_MS + FADE_MS}ms linear` : `transform 0ms linear ${FADE_MS}ms`,
                 }}

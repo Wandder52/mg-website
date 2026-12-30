@@ -25,14 +25,14 @@ function ProjectCard({ p }: { p: Project }) {
           <PhotoPending label={p.name} />
         )}
       </div>
-      <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-mg-teal">
+      <p className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-mg-teal">
         {p.market} · {p.status}
       </p>
-      <h3 className="mt-1 text-xl font-bold text-mg-ink transition-colors duration-300 group-hover:text-mg-orange">{p.name}</h3>
+      <h3 className="mt-1 text-2xl font-bold text-mg-ink transition-colors duration-300 group-hover:text-mg-orange">{p.name}</h3>
       <p className="mt-1 text-sm text-mg-muted">{projectMeta(p)}</p>
       {p.scope && <p className="mt-2 line-clamp-2 text-sm leading-6 text-mg-ink/80">{plainText(p.scope)}</p>}
       {p.locations && (
-        <span className="mt-2 self-start rounded-md bg-mg-mist px-2 py-1 text-[10px] font-semibold uppercase tracking-wider text-mg-teal">
+        <span className="mt-2 self-start rounded-md bg-mg-mist px-2 py-1 text-[11px] font-semibold uppercase tracking-wider text-mg-teal">
           {p.locations}
         </span>
       )}
