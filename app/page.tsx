@@ -12,10 +12,10 @@ import { LogoCarousel } from "./components/site/LogoCarousel";
 import { HeroSlider, type HeroSlide } from "./components/site/HeroSlider";
 
 const HERO_SLIDES: HeroSlide[] = [
-  { src: "/images/work/dfw-hyatt-1.jpg", alt: "Grand Hyatt DFW", name: "Grand Hyatt DFW", place: "Dallas, TX", href: "/projects/dfw-hyatt" },
-  { src: "/images/work/uf-1.jpg", alt: "University of Florida residence hall", name: "University of Florida", place: "Gainesville, FL", href: "/projects/university-of-florida" },
-  { src: "/images/work/academy-1.jpg", alt: "Academy Sports + Outdoors storefront", name: "Academy Sports + Outdoors", place: "Multi-site program", href: "/projects/academy-sports", pos: "center 85%" },
-  { src: "/images/work/gdit-a4.jpg", alt: "GDIT Innovation Center", name: "GDIT Innovation Center", place: "Springfield, VA", href: "/projects/gdit-innovation-center" },
+  { src: "/images/work/dfw-hyatt-1.jpg", alt: "Grand Hyatt DFW", name: "Grand Hyatt DFW", place: "Dallas, TX", href: "/projects/dfw-hyatt", mpos: "60% 50%" },
+  { src: "/images/work/uf-1.jpg", alt: "University of Florida residence hall", name: "University of Florida", place: "Gainesville, FL", href: "/projects/university-of-florida", mpos: "65% 50%" },
+  { src: "/images/work/academy-1.jpg", alt: "Academy Sports + Outdoors storefront", name: "Academy Sports + Outdoors", place: "Multi-site program", href: "/projects/academy-sports", pos: "center 85%", mpos: "72% 50%" },
+  { src: "/images/work/gdit-a4.jpg", alt: "GDIT Innovation Center", name: "GDIT Innovation Center", place: "Springfield, VA", href: "/projects/gdit-innovation-center", mpos: "30% 50%" },
 ];
 
 const HOME_PROJECTS = ["dfw-hyatt", "academy-sports", "tesla", "university-of-florida", "gdit-innovation-center", "keller-williams-tysons"]
@@ -102,17 +102,19 @@ export default function Home() {
         </section>
 
         {/* Numbers */}
-        <section className="bg-mg-mist py-16">
-          <Wrap className="grid gap-3 sm:grid-cols-3">
+        <section className="bg-mg-mist py-12 sm:py-16">
+          <Wrap className="grid gap-2.5 sm:grid-cols-3 sm:gap-3">
             {[
               { value: "150+", label: "Completed projects", href: "/projects", cta: "View projects" },
               { value: "15+", label: "States with project experience", href: "/#footprint", cta: "See our footprint" },
               { value: "20+", label: "Years leading industrial businesses", href: "/about", cta: "Who we are" },
             ].map((s) => (
-              <Link key={s.label} href={s.href} className="group rounded-xl bg-white p-6 transition-shadow duration-300 hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)] md:p-8">
-                <p className="text-4xl font-bold text-mg-ink md:text-5xl"><CountUp value={s.value} /></p>
-                <p className="mt-2 text-sm text-mg-muted md:text-base">{s.label}</p>
-                <p className="mt-4 text-sm font-semibold text-mg-teal transition-colors group-hover:text-mg-orange">{s.cta} <span aria-hidden className="mg-arrow">→</span></p>
+              <Link key={s.label} href={s.href} className="group flex items-center gap-4 rounded-xl bg-white px-5 py-4 transition-shadow duration-300 hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)] sm:block sm:p-6 md:p-8">
+                <p className="w-[88px] shrink-0 text-3xl font-bold text-mg-ink sm:w-auto sm:text-4xl md:text-5xl"><CountUp value={s.value} /></p>
+                <div className="min-w-0">
+                  <p className="text-sm leading-5 text-mg-muted sm:mt-2 md:text-base">{s.label}</p>
+                  <p className="mt-1 text-sm font-semibold text-mg-teal transition-colors group-hover:text-mg-orange sm:mt-4">{s.cta} <span aria-hidden className="mg-arrow">→</span></p>
+                </div>
               </Link>
             ))}
           </Wrap>
