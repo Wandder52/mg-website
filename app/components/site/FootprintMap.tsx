@@ -28,6 +28,16 @@ export function FootprintMap() {
   }, []);
   const current = ORDER[i];
 
+  // Tap or click a state: show it and hold the cycle for a few seconds (touch has no mouseleave).
+  const resume = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const pick = (n: number) => {
+    if (n < 0) return;
+    setI(n);
+    setPaused(true);
+    if (resume.current) clearTimeout(resume.current);
+    resume.current = setTimeout(() => setPaused(false), 8000);
+  };
+
   useEffect(() => {
     if (paused || !visible || reduced) return;
     const t = setInterval(() => setI((n) => (n + 1) % ORDER.length), STEP_MS);
@@ -57,6 +67,8 @@ export function FootprintMap() {
               stroke="#ffffff"
               strokeWidth={1}
               onMouseEnter={active.has(s.id) ? () => setI(ORDER.indexOf(s.id)) : undefined}
+              onClick={active.has(s.id) ? () => pick(ORDER.indexOf(s.id)) : undefined}
+              style={active.has(s.id) ? { cursor: "pointer" } : undefined}
             >
               <title>{active.has(s.id) ? `${s.name}: project experience` : s.name}</title>
             </path>
@@ -84,9 +96,13 @@ export function FootprintMap() {
             strokeWidth={2}
             className={current === "DC" ? "fill-[#ff5c14] transition-colors duration-500" : "fill-[#0b7f83] transition-colors duration-500 hover:fill-[#ff5c14]"}
             onMouseEnter={() => setI(ORDER.indexOf("DC"))}
+            onClick={() => pick(ORDER.indexOf("DC"))}
+            style={{ cursor: "pointer" }}
           >
             <title>Washington, DC: project experience</title>
           </circle>
+          {/* Larger invisible tap area for the small DC dot */}
+          <circle cx={DC_POINT.x} cy={DC_POINT.y} r={18} fill="transparent" onClick={() => pick(ORDER.indexOf("DC"))} style={{ cursor: "pointer" }} />
           <circle cx={HQ_POINT.x} cy={HQ_POINT.y} r={5} fill="#102a31" stroke="#fff" strokeWidth={1.5}>
             <title>Headquarters: Vienna, VA</title>
           </circle>
@@ -102,15 +118,17 @@ export function FootprintMap() {
           <p key={current} className="mg-state-in mt-2 text-4xl font-bold leading-tight text-mg-ink md:text-5xl">
             {STATE_NAMES[current]}
           </p>
-          <div className="mt-6 flex flex-wrap gap-1.5" aria-hidden>
+          <div className="mt-4 flex flex-wrap" aria-hidden>
             {ORDER.map((s, n) => (
               <button
                 key={s}
                 type="button"
                 tabIndex={-1}
-                onClick={() => setI(n)}
-                className={`h-1.5 rounded-full transition-all duration-500 ${n === i ? "w-6 bg-mg-orange" : "w-1.5 bg-mg-line hover:bg-mg-teal"}`}
-              />
+                onClick={() => pick(n)}
+                className="flex h-8 items-center px-[3px]"
+              >
+                <span className={`block h-1.5 rounded-full transition-all duration-500 ${n === i ? "w-6 bg-mg-orange" : "w-1.5 bg-mg-line hover:bg-mg-teal"}`} />
+              </button>
             ))}
           </div>
         </div>

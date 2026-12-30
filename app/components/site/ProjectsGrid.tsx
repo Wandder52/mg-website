@@ -64,7 +64,7 @@ export function ProjectsGrid({
   return (
     <div className={className}>
       {withFilters && (
-        <div className="mb-10 flex flex-wrap gap-2" role="tablist" aria-label="Filter by market">
+        <div className="-mx-4 mb-10 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0" role="tablist" aria-label="Filter by market">
           {(["All", ...available] as const).map((m) => (
             <button
               key={m}
@@ -73,7 +73,7 @@ export function ProjectsGrid({
               aria-selected={market === m}
               onClick={() => setMarket(m)}
               className={cn(
-                "rounded-lg border px-4 py-2.5 text-sm font-semibold transition duration-200",
+                "min-h-11 shrink-0 whitespace-nowrap rounded-lg border px-4 py-2.5 text-sm font-semibold transition duration-200",
                 market === m
                   ? "border-mg-orange bg-mg-orange text-white"
                   : "border-mg-line bg-white text-mg-ink hover:border-mg-orange hover:text-mg-orange",

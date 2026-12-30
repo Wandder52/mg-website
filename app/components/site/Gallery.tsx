@@ -82,7 +82,7 @@ export function GalleryLightbox({ photos }: { photos: Photo[] }) {
           type="button"
           onClick={close}
           aria-label="Close"
-          className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
         >
           <X className="h-6 w-6" />
         </button>
