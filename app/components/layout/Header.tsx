@@ -2,139 +2,189 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState, useEffect } from "react";
-import { X } from "lucide-react";
-import { Navigation } from "./Navigation";
-import { Container } from "../ui/container";
-import { BRAND, NAVIGATION_LINKS } from "@/lib/constants";
+import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { ChevronDown, Menu, X } from "lucide-react";
+import { NAV, SITE } from "@/lib/site";
+import { IS_PREVIEW } from "@/lib/preview";
 
 export function Header() {
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [openGroup, setOpenGroup] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const isHome = usePathname() === "/";
 
-  // Prevent body scroll when mobile menu is open
   useEffect(() => {
-    if (isMobileMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "unset";
-    }
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
-    return () => {
-      document.body.style.overflow = "unset";
-    };
-  }, [isMobileMenuOpen]);
+  // On the homepage the header sits transparent over the hero photo until the page scrolls.
+  const overlay = isHome && !scrolled && !open;
+  const linkColor = overlay ? "text-white hover:text-mg-orange" : "text-mg-ink hover:text-mg-orange";
+  const subColor = overlay ? "text-white/80 hover:text-mg-orange" : "text-mg-muted hover:text-mg-orange";
 
-  // Close menu on ESC key
+  // Anchor links land each section right under the fixed header (84px bar + preview banner, if any).
   useEffect(() => {
-    const handleEscape = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setIsMobileMenuOpen(false);
-      }
-    };
+    const banner = document.getElementById("mg-preview-banner");
+    const set = () =>
+      document.documentElement.style.setProperty("--mg-header", `${84 + (banner ? banner.offsetHeight : 0)}px`);
+    set();
+    window.addEventListener("resize", set);
+    return () => window.removeEventListener("resize", set);
+  }, []);
 
-    if (isMobileMenuOpen) {
-      document.addEventListener("keydown", handleEscape);
-    }
-
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
     return () => {
-      document.removeEventListener("keydown", handleEscape);
+      document.body.style.overflow = "";
     };
-  }, [isMobileMenuOpen]);
-
-  const closeMobileMenu = () => setIsMobileMenuOpen(false);
+  }, [open]);
 
   return (
-    <header className="absolute left-0 right-0 top-0 z-50 py-6">
-      <Container>
-        <div className="flex items-center justify-between">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 transition-opacity hover:opacity-80">
-            <Image
-              src={BRAND.logo.src}
-              alt={BRAND.logo.alt}
-              width={125}
-              height={0}
-              priority
-              objectFit="contain"
-            />
+    <header className="fixed inset-x-0 top-0 z-50 mg-noprint">
+      {IS_PREVIEW && (
+        <div id="mg-preview-banner" className="bg-amber-100 px-4 py-1 text-center text-[11px] text-amber-900">
+          Preview for internal review. Not published. Items marked &ldquo;to confirm&rdquo; and
+          &ldquo;photo pending&rdquo; need approval before launch.
+        </div>
+      )}
+      <div className={`transition-[background-color,border-color,box-shadow] duration-500 ease-out ${overlay ? "border-b border-transparent bg-transparent" : "border-b border-mg-line bg-white/95 shadow-[0_1px_12px_rgba(16,60,67,0.06)] backdrop-blur"}`}>
+        <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 transition-[height] duration-500 ease-out sm:px-6 lg:px-8 ${overlay ? "h-[108px]" : "h-[84px]"}`}>
+          <Link href="/" className="flex items-center" aria-label="Mega Glass home">
+            <span className={`relative block transition-all duration-500 ${overlay ? "h-16" : "h-12"}`} style={{ aspectRatio: "640 / 315" }}>
+              <Image
+                src={SITE.logoHero}
+                alt=""
+                width={640}
+                height={315}
+                priority
+                className={`absolute inset-0 h-full w-full transition-opacity duration-500 ${overlay ? "opacity-100" : "opacity-0"}`}
+              />
+              <Image
+                src={SITE.logo}
+                alt="Mega Glass"
+                width={640}
+                height={315}
+                priority
+                className={`absolute inset-0 h-full w-full transition-opacity duration-500 ${overlay ? "opacity-0" : "opacity-100"}`}
+              />
+            </span>
           </Link>
 
-          {/* Desktop Navigation */}
-          <Navigation className="hidden md:flex" />
+          <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
+            {NAV.map((g) => (
+              <div key={g.label} className="group relative">
+                <Link
+                  href={g.href}
+                  className={`flex items-center gap-1.5 px-3.5 py-7 text-[15px] font-semibold tracking-tight transition-colors duration-500 ${linkColor}`}
+                >
+                  {g.label}
+                  {g.items.length > 0 && <ChevronDown className="h-4 w-4 opacity-70 transition-transform duration-200 group-hover:rotate-180" />}
+                </Link>
+                {g.items.length > 0 && (
+                <div className="invisible absolute left-0 top-full w-60 translate-y-1.5 overflow-hidden rounded-xl border border-mg-line bg-white py-2 opacity-0 shadow-lg transition-[opacity,transform,visibility] duration-200 ease-out group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                  {g.items.map((it) => (
+                    <Link
+                      key={it.label}
+                      href={it.href}
+                      className="block border-l-2 border-transparent px-4 py-2.5 text-sm text-mg-ink transition hover:border-mg-orange hover:bg-mg-mist hover:text-mg-orange"
+                    >
+                      {it.label}
+                    </Link>
+                  ))}
+                </div>
+                )}
+              </div>
+            ))}
+            <a
+              href={SITE.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`px-3 text-[15px] transition-colors duration-500 ${subColor}`}
+            >
+              LinkedIn
+            </a>
+            <a href={SITE.phoneHref} className={`px-3 text-[15px] transition-colors duration-500 ${subColor}`}>
+              {SITE.phone}
+            </a>
+            <Link
+              href="/contact"
+              className="ml-3 rounded-lg bg-mg-orange px-6 py-3 text-[15px] font-semibold text-white transition hover:bg-mg-orange-dark"
+            >
+              Contact
+            </Link>
+          </nav>
 
-          {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-white z-50 relative"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
-            aria-expanded={isMobileMenuOpen}
+            type="button"
+            className={`p-2 lg:hidden ${overlay ? "text-white" : "text-mg-ink"}`}
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            onClick={() => setOpen(!open)}
           >
-            <div className="w-6 h-6 flex flex-col justify-center items-center">
-              <span
-                className={`block h-0.5 w-6 bg-current transition-all duration-300 ease-out ${
-                  isMobileMenuOpen ? "rotate-45 translate-y-0.5" : "-translate-y-1.5"
-                }`}
-              />
-              <span
-                className={`block h-0.5 w-6 bg-current transition-all duration-300 ease-out ${
-                  isMobileMenuOpen ? "opacity-0" : "opacity-100"
-                }`}
-              />
-              <span
-                className={`block h-0.5 w-6 bg-current transition-all duration-300 ease-out ${
-                  isMobileMenuOpen ? "-rotate-45 -translate-y-0.5" : "translate-y-1.5"
-                }`}
-              />
-            </div>
+            {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
-      </Container>
+      </div>
 
-      {/* Mobile Menu Overlay */}
-      {isMobileMenuOpen && (
-        <>
-          {/* Backdrop */}
-          <div
-            className="fixed inset-0 bg-black/50 z-40 md:hidden"
-            onClick={closeMobileMenu}
-            aria-hidden="true"
-          />
-
-          {/* Mobile Menu Panel */}
-          <div
-            className="fixed top-0 right-0 bottom-0 w-70 bg-[#1A1A1A] z-50 md:hidden shadow-2xl animate-slide-in-right"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Mobile navigation menu"
-          >
-            <div className="flex flex-col h-full">
-              {/* Close Button */}
-              <div className="flex justify-end p-6">
-                <button
-                  onClick={closeMobileMenu}
-                  className="text-white hover:opacity-80 transition-opacity"
-                  aria-label="Close menu"
+      {open && (
+        <div className="h-[calc(100vh-84px)] overflow-y-auto border-b border-mg-line bg-white px-4 pb-10 lg:hidden">
+          {NAV.map((g) => (
+            <div key={g.label} className="border-b border-mg-line">
+              {g.items.length === 0 ? (
+                <Link
+                  href={g.href}
+                  onClick={() => setOpen(false)}
+                  className="block py-4 font-medium text-mg-ink"
                 >
-                  <X className="h-6 w-6" />
-                </button>
-              </div>
-
-              {/* Navigation Links */}
-              <nav className="flex flex-col gap-2 px-6 flex-1">
-                {NAVIGATION_LINKS.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    onClick={closeMobileMenu}
-                    className="text-white text-lg font-medium py-3 px-4 rounded-lg hover:bg-white/10 transition-colors"
-                  >
-                    {item.label}
-                  </Link>
-                ))}
-              </nav>
+                  {g.label}
+                </Link>
+              ) : (
+              <>
+              <button
+                type="button"
+                className="flex w-full items-center justify-between py-4 text-left font-medium text-mg-ink"
+                onClick={() => setOpenGroup(openGroup === g.label ? null : g.label)}
+                aria-expanded={openGroup === g.label}
+              >
+                {g.label}
+                <ChevronDown className={`h-4 w-4 transition ${openGroup === g.label ? "rotate-180" : ""}`} />
+              </button>
+              {openGroup === g.label && (
+                <div className="pb-3">
+                  {g.items.map((it) => (
+                    <Link
+                      key={it.label}
+                      href={it.href}
+                      onClick={() => setOpen(false)}
+                      className="block py-2 pl-3 text-sm text-mg-muted hover:text-mg-orange"
+                    >
+                      {it.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
+              </>
+              )}
             </div>
+          ))}
+          <div className="flex flex-col gap-3 pt-6">
+            <a href={SITE.phoneHref} className="text-mg-ink">{SITE.phone}</a>
+            <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer" className="text-mg-ink">
+              LinkedIn
+            </a>
+            <Link
+              href="/contact"
+              onClick={() => setOpen(false)}
+              className="mt-2 bg-mg-orange px-5 py-3 text-center font-semibold text-white"
+            >
+              Contact
+            </Link>
           </div>
-        </>
+        </div>
       )}
     </header>
   );

@@ -8,9 +8,19 @@
   --color-mega-yellow: #fdb913;
   --color-mega-teal: #007D82;
   --color-mega-dark-teal: #2c7a7b;
+  --color-mg-teal: #008f95;
+  --color-mg-teal-dark: #00767b;
+  --color-mg-ink: #103c43;
+  --color-mg-orange: #ff5c14;
+  --color-mg-orange-dark: #e64d08;
+  --color-mg-night: #103c43;
+  --color-mg-deep: #0b2d33;
+  --color-mg-mist: #dce8e8;
+  --color-mg-line: #c9dada;
+  --color-mg-muted: #4f6569;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-mono: var(--font-geist-mono);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -163,3 +173,153 @@
     animation: slide-in-right 0.3s ease-out;
   }
 }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--mg-header, 84px);
+}
+
+/* Desktop only: everything ~10% larger. Phones keep the normal size. */
+@media (min-width: 768px) {
+  html { font-size: 110%; }
+}
+
+.mg-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-mg-teal);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Small orange accent mark before section labels */
+.mg-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 1.75rem;
+  height: 2px;
+  background: var(--color-mg-orange);
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-mg-ink);
+}
+
+/* Optical alignment: pull big headings so the first letter sits on the grid line */
+.mg-hang {
+  margin-left: -0.05em;
+}
+
+.mg-pending {
+  background:
+    linear-gradient(115deg, transparent 0 18%, rgba(255,255,255,.55) 18% 19%, transparent 19% 100%),
+    linear-gradient(90deg, transparent 0 30%, rgba(120,150,155,.25) 30% 32%, transparent 32% 66%, rgba(120,150,155,.25) 66% 68%, transparent 68%),
+    #e6eeee;
+}
+
+@media print {
+  .mg-noprint { display: none !important; }
+  body { background: #fff; }
+}
+
+@keyframes mg-state-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.mg-state-in { animation: mg-state-in 500ms ease both; }
+
+/* Mobile: card rows scroll sideways instead of stacking */
+@media (max-width: 639px) {
+  .mg-swipe {
+    display: flex !important;
+    gap: 16px !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding: 0 1rem 4px;
+    scroll-padding-left: 1rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .mg-swipe::-webkit-scrollbar { display: none; }
+  .mg-swipe > * { flex: 0 0 80%; scroll-snap-align: start; }
+  .mg-swipe-sm { gap: 10px !important; }
+  .mg-swipe-sm > * { flex-basis: 42%; }
+}
+
+/* Market tiles styled as glass panes */
+.mg-glass-tile {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(11, 127, 131, 0.18) 0%, rgba(11, 127, 131, 0.07) 55%, rgba(11, 127, 131, 0.14) 100%);
+  border: 1px solid rgba(11, 127, 131, 0.35);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 0 0 3px rgba(255, 255, 255, 0.35), 0 1px 2px rgba(16, 60, 67, 0.06);
+  backdrop-filter: blur(6px);
+  transition: background 250ms ease, border-color 250ms ease, color 250ms ease, transform 250ms ease;
+}
+.mg-glass-tile::before {
+  content: "";
+  position: absolute;
+  inset: -40% auto -40% -30%;
+  width: 45%;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.55) 50%, rgba(255, 255, 255, 0) 100%);
+  transform: rotate(18deg);
+  transition: left 600ms ease;
+  pointer-events: none;
+}
+.mg-glass-tile:hover {
+  background: var(--color-mg-orange);
+  border-color: var(--color-mg-orange);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.mg-glass-tile:hover::before { left: 110%; }
+
+/* ---------- Motion system: one calm pace across the site ---------- */
+:root {
+  --mg-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@keyframes mg-hero-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.mg-hero-progress { transform-origin: left; animation-name: mg-hero-progress; animation-timing-function: linear; animation-fill-mode: both; }
+
+@keyframes mg-fade-in { from { opacity: 0; } to { opacity: 1; } }
+.mg-fade-in { animation: mg-fade-in 700ms var(--mg-ease) both; }
+
+.mg-arrow { display: inline-block; transition: transform 250ms var(--mg-ease); }
+a:hover .mg-arrow, button:hover .mg-arrow { transform: translateX(4px); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Reveal on scroll (active only once JS has run) */
+.mg-js [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 700ms var(--mg-ease), transform 700ms var(--mg-ease);
+  transition-delay: var(--mg-delay, 0ms);
+}
+.mg-js [data-reveal].is-in { opacity: 1; transform: none; }
+
+/* Orange mark before section labels draws in from the left */
+.mg-eyebrow::before { transform-origin: left center; transition: transform 800ms var(--mg-ease) 150ms; }
+.mg-js .mg-eyebrow:not(.is-in)::before { transform: scaleX(0); }
+
+/* Contractor logos: continuous strip */
+@keyframes mg-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.mg-marquee-track { animation: mg-marquee linear infinite; will-change: transform; }
+.mg-marquee:hover .mg-marquee-track { animation-play-state: paused; }
+.mg-marquee-item { width: 50vw; max-width: 220px; }
+@media (min-width: 640px) { .mg-marquee-item { width: 220px; } }
+.mg-lightbox { animation: mg-fade-in 250ms var(--mg-ease) both; }

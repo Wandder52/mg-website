@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { GeistSans } from "geist/font/sans";
+import { GeistMono } from "geist/font/mono";
 import "./globals.css";
+import { RevealObserver } from "./components/site/RevealObserver";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
-  title: "Mega Glass",
-  description: "Mega Glass site",
+  metadataBase: new URL("https://megaglassdc.com"),
+  title: "Mega Glass LLC | Commercial Glazing Contractor, Vienna, VA",
+  description:
+    "Commercial glazing subcontractor in Vienna, VA. Storefronts, curtain walls and interior glazing for general contractors in Virginia, Maryland, DC and 15+ states.",
+  openGraph: {
+    title: "Mega Glass LLC | Commercial glazing & aluminum systems",
+    description: "Storefronts, curtain walls and interior glazing, from estimating through installation.",
+    images: ["/images/work/hero-pinnacle.jpg"],
+  },
 };
 
 export default function RootLayout({
@@ -25,9 +25,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${GeistSans.variable} ${GeistMono.variable} antialiased`}
       >
         {children}
+        <RevealObserver />
       </body>
     </html>
   );
