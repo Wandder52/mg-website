@@ -7,6 +7,7 @@ import { ProjectsGrid } from "./components/site/ProjectsGrid";
 import { MARKETS, PROJECTS } from "@/lib/projects";
 import { FootprintMap } from "./components/site/FootprintMap";
 import { CAPABILITIES, KEY_CONTRACTORS, MATERIALS, MORE_CONTRACTOR_LOGOS } from "@/lib/site";
+import { CountUp } from "./components/site/CountUp";
 import { LogoCarousel } from "./components/site/LogoCarousel";
 import { HeroSlider, type HeroSlide } from "./components/site/HeroSlider";
 
@@ -66,8 +67,27 @@ export default function Home() {
           </Wrap>
         </section>
 
+        {/* Markets */}
+        <section id="markets" className="bg-mg-mist py-20">
+          <Wrap>
+            <Eyebrow>Markets</Eyebrow>
+            <H2>Commercial <span className="text-mg-teal">environments</span></H2>
+            <div className="mt-10 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
+              {MARKETS.map((m) => (
+                <Link
+                  key={m}
+                  href={`/projects?market=${encodeURIComponent(m)}`}
+                  className="flex min-h-[56px] items-center justify-center rounded-xl bg-[#0b7f83] px-3 text-center text-[13px] font-semibold leading-tight text-white transition-colors duration-300 hover:bg-mg-orange sm:min-h-[72px] sm:text-sm"
+                >
+                  {m}
+                </Link>
+              ))}
+            </div>
+          </Wrap>
+        </section>
+
         {/* Featured projects */}
-        <section id="projects" className="bg-mg-mist py-20">
+        <section id="projects" className="py-20">
           <Wrap>
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
               <div>
@@ -78,6 +98,23 @@ export default function Home() {
               <ButtonLink href="/projects" variant="outline">All projects →</ButtonLink>
             </div>
             <ProjectsGrid projects={HOME_PROJECTS} className="mt-12" swipeOnMobile />
+          </Wrap>
+        </section>
+
+        {/* Numbers */}
+        <section className="bg-mg-mist py-16">
+          <Wrap className="grid gap-3 sm:grid-cols-3">
+            {[
+              { value: "150+", label: "Completed projects", href: "/projects", cta: "View projects" },
+              { value: "15+", label: "States with project experience", href: "/#footprint", cta: "See our footprint" },
+              { value: "20+", label: "Years leading industrial businesses", href: "/about", cta: "Who we are" },
+            ].map((s) => (
+              <Link key={s.label} href={s.href} className="group rounded-xl bg-white p-6 transition-shadow duration-300 hover:shadow-[0_8px_24px_rgba(16,60,67,0.08)] md:p-8">
+                <p className="text-4xl font-bold text-mg-ink md:text-5xl"><CountUp value={s.value} /></p>
+                <p className="mt-2 text-sm text-mg-muted md:text-base">{s.label}</p>
+                <p className="mt-4 text-sm font-semibold text-mg-teal transition-colors group-hover:text-mg-orange">{s.cta} <span aria-hidden className="mg-arrow">→</span></p>
+              </Link>
+            ))}
           </Wrap>
         </section>
 
@@ -136,27 +173,8 @@ export default function Home() {
           </Wrap>
         </section>
 
-        {/* Markets */}
-        <section id="markets" className="py-20">
-          <Wrap>
-            <Eyebrow>Markets</Eyebrow>
-            <H2>Commercial <span className="text-mg-teal">environments</span></H2>
-            <div className="mt-10 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
-              {MARKETS.map((m) => (
-                <Link
-                  key={m}
-                  href={`/projects?market=${encodeURIComponent(m)}`}
-                  className="flex min-h-[56px] items-center justify-center rounded-xl bg-[#0b7f83] px-3 text-center text-[13px] font-semibold leading-tight text-white transition-colors duration-300 hover:bg-mg-orange sm:min-h-[72px] sm:text-sm"
-                >
-                  {m}
-                </Link>
-              ))}
-            </div>
-          </Wrap>
-        </section>
-
         {/* Footprint */}
-        <section id="footprint" className="bg-mg-mist py-20">
+        <section id="footprint" className="py-20">
           <Wrap>
             <Eyebrow>Our footprint</Eyebrow>
             <H2>Based in Virginia <span className="text-mg-teal">building beyond</span></H2>
