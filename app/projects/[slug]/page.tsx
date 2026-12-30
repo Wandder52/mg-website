@@ -14,7 +14,7 @@ function ProjectStory({ p }: { p: Project }) {
   return (
     <>
       <h2 className="text-2xl font-bold text-mg-ink">
-        Project <span className="text-mg-teal">overview</span>
+        Project <span className="font-light">overview</span>
       </h2>
       <p className="mt-3 text-base leading-7 text-mg-ink/85 md:text-lg md:leading-8">{p.overview}</p>
       {p.scopeList && p.scopeList.length > 0 && (
@@ -157,7 +157,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 ) : (
                 <>
                 <h2 className="text-2xl font-bold text-mg-ink">
-                  Scope <span className="text-mg-teal">of work</span>
+                  Scope <span className="font-light">of work</span>
                 </h2>
                 {p.scope ? <Rich text={p.scope} /> : <p className="mt-4 text-lg leading-8 text-mg-ink/85">Scope description to be added.</p>}
                 {p.highlights && <p className="mt-4 leading-7 text-mg-ink/85">{p.highlights}</p>}
@@ -179,7 +179,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
               <aside className="rounded-xl bg-mg-mist p-6 md:p-8">
                 <h2 className="text-xl font-bold text-mg-ink">
-                  Project <span className="text-mg-teal">facts</span>
+                  Project <span className="font-light">facts</span>
                 </h2>
                 <dl className="mt-4">
                   <Fact label="Location" value={p.locations ? `${p.locations} · ${p.location}` : p.location || undefined} />
@@ -213,7 +213,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <section className="bg-mg-mist py-16">
             <Wrap>
               <h2 className="text-3xl font-bold tracking-tight text-mg-ink">
-                More in <span className="text-mg-teal">{p.market}</span>
+                More in <span className="font-light">{p.market}</span>
               </h2>
               <ProjectsGrid projects={more} className="mt-10" />
             </Wrap>
