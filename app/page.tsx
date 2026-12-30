@@ -27,11 +27,11 @@ export default function Home() {
       <Header />
       <main>
         {/* Hero */}
-        <section className="relative min-h-[680px] overflow-hidden bg-mg-deep text-white md:min-h-[980px]">
+        <section className="relative min-h-[680px] overflow-hidden bg-mg-deep text-white md:min-h-[max(860px,100vh)]">
           <HeroSlider slides={HERO_SLIDES} />
           <div className="absolute inset-0 z-[2] bg-gradient-to-r from-[#0b2d33]/95 via-[#103c43]/75 to-[#008f95]/20" />
           <div className="absolute inset-x-0 top-0 z-[2] h-48 bg-gradient-to-b from-[#0b2d33]/80 to-transparent" />
-          <Wrap className="relative z-[3] flex min-h-[680px] flex-col justify-center pb-20 pt-36 md:min-h-[980px] md:pb-24 md:pt-48">
+          <Wrap className="relative z-[3] flex min-h-[680px] flex-col justify-center pb-20 pt-36 md:min-h-[max(860px,100vh)] md:pb-24 md:pt-48">
             <span className="block h-1 w-14 bg-mg-orange" />
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.3em] text-white/85 md:mt-8 md:text-sm">
               Design <span className="mx-2 text-mg-orange">/</span> Supply <span className="mx-2 text-mg-orange">/</span> Install
@@ -141,14 +141,15 @@ export default function Home() {
           <Wrap>
             <Eyebrow>Markets</Eyebrow>
             <H2>Commercial <span className="text-mg-teal">environments</span></H2>
-            <div className="mt-10 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
+            <div className="mt-10 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3 lg:grid-cols-5">
               {MARKETS.map((m) => (
                 <Link
                   key={m}
                   href={`/projects?market=${encodeURIComponent(m)}`}
-                  className="flex min-h-[56px] items-center justify-center rounded-xl bg-mg-night px-3 text-center text-[14px] font-semibold leading-tight text-white transition-colors duration-300 hover:bg-mg-orange sm:min-h-[76px] sm:text-[15px]"
+                  className="group flex min-h-[64px] items-center justify-between gap-3 rounded-lg bg-[#0b7f83] px-5 text-left text-[15px] font-semibold leading-tight text-white transition-colors duration-300 hover:bg-mg-orange sm:min-h-[88px] sm:text-base"
                 >
-                  {m}
+                  <span>{m}</span>
+                  <span aria-hidden className="mg-arrow shrink-0 opacity-80">→</span>
                 </Link>
               ))}
             </div>
