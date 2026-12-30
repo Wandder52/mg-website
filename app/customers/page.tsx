@@ -18,7 +18,7 @@ export default function CustomersPage() {
           <Wrap>
             <Eyebrow>Company / Our customers</Eyebrow>
             <h1 className="mg-hang mt-3 text-4xl font-bold tracking-tight text-mg-ink md:text-6xl">
-              Our <span className="text-mg-teal">customers</span>
+              Our <span className="font-light">customers</span>
             </h1>
             <p className="mt-5 max-w-2xl text-mg-muted">
               General contractors and brands represented in our commercial project portfolio.
