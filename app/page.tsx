@@ -32,7 +32,7 @@ export default function Home() {
           <HeroSlider slides={HERO_SLIDES} />
           <div className="absolute inset-0 z-[2] bg-gradient-to-r from-[#0b2d33]/95 via-[#103c43]/75 to-[#008f95]/20" />
           <div className="absolute inset-x-0 top-0 z-[2] h-48 bg-gradient-to-b from-[#0b2d33]/80 to-transparent" />
-          <Wrap className="relative z-[3] flex min-h-[680px] flex-col justify-center pb-20 pt-36 md:min-h-[max(860px,100vh)] md:pb-24 md:pt-48">
+          <Wrap className="relative z-[3] flex min-h-[680px] flex-col justify-center pb-28 pt-32 md:min-h-[max(860px,100vh)] md:pb-44 md:pt-40">
             <span className="block h-1 w-14 bg-mg-orange" />
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.3em] text-white/85 md:mt-8 md:text-sm">
               Design <span className="mx-2 text-mg-orange">/</span> Supply <span className="mx-2 text-mg-orange">/</span> Install
