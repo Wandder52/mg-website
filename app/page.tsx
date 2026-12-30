@@ -39,7 +39,7 @@ export default function Home() {
             <h1 className="mg-hang mt-10 max-w-5xl text-5xl font-bold leading-[1.02] tracking-tight md:text-[84px]">
               Commercial glazing
             </h1>
-            <p className="mg-hang mt-1 max-w-5xl text-5xl font-light leading-[1.02] tracking-tight text-[#19a9ae] md:text-[84px]">
+            <p className="mg-hang mt-1 max-w-5xl text-5xl font-light leading-[1.02] tracking-tight text-white md:text-[84px]">
               &amp; aluminum systems
             </p>
             <p className="mt-10 max-w-2xl text-xl text-white/85">
@@ -159,7 +159,7 @@ export default function Home() {
         <section id="footprint" className="bg-mg-mist py-20">
           <Wrap>
             <Eyebrow>Our footprint</Eyebrow>
-            <H2>Based in Virginia <span className="text-mg-teal">Building beyond</span></H2>
+            <H2>Based in Virginia <span className="text-mg-teal">building beyond</span></H2>
             <p className="mt-4 max-w-2xl text-mg-muted">
               Project experience across 15+ states, including current work.
             </p>
