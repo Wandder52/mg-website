@@ -1005,6 +1005,34 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    slug: "the-blairs",
+    name: "The Blairs Pad Building",
+    market: "Retail",
+    status: "Completed",
+    completion: "2026",
+    location: "Silver Spring, MD",
+    states: ["MD"],
+    gc: "LF Jennings",
+    systems: "Kawneer Trifab 451T, PVDF Kynar finish",
+    overview:
+      "Mega Glass delivered the exterior glazing package for The Blairs pad building, a new retail building at 1294 East West Highway in Silver Spring, MD, under LF Jennings.",
+    scope: "Mega Glass delivered the exterior glazing package for The Blairs pad building, a new retail building at 1294 East West Highway in Silver Spring, MD, under LF Jennings.",
+    scopeList: [
+      "Kawneer Trifab 451T aluminum storefronts",
+      "Single and pair entrance doors with hardware",
+      "Insulated glass units",
+      "Brake metal trims at columns and corners",
+      "Shop drawings, field measurements, supply and installation",
+    ],
+    highlightList: [
+      "One package, one sub. Storefronts, doors and metal trims furnished and installed by one team, from shop drawings to closeout.",
+    ],
+    extraFacts: [{ label: "Architect", value: "BCT Design Group" }],
+    photos: [
+      { src: "/images/work/blairs-1.jpg", alt: "The Blairs Pad Building, Silver Spring, MD (architectural illustration)" },
+    ],
+  },
+  {
     slug: "kaplon-building-facade",
     name: "Kaplon Building Facade",
     market: "Offices & Commercial",
