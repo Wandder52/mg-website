@@ -40,11 +40,11 @@ export default function AboutPage() {
                   drawings approved on time, material ordered once, crews on site when the site is ready.
                 </p>
               </div>
-              <div className="mt-8 grid max-w-xl grid-cols-3 gap-3">
+              <div className="mt-8 grid max-w-xl grid-cols-3 gap-2 sm:gap-3">
                 {STATS.map((s) => (
-                  <div key={s.label} className="rounded-xl bg-white p-5">
-                    <p className="text-3xl font-bold text-mg-ink md:text-4xl"><CountUp value={s.value} /></p>
-                    <p className="mt-2 text-sm leading-5 text-mg-muted">{s.label}</p>
+                  <div key={s.label} className="rounded-xl bg-white p-3 sm:p-5">
+                    <p className="text-2xl font-bold text-mg-ink sm:text-3xl md:text-4xl"><CountUp value={s.value} /></p>
+                    <p className="mt-1.5 text-xs leading-4 text-mg-muted sm:mt-2 sm:text-sm sm:leading-5">{s.label}</p>
                   </div>
                 ))}
               </div>
