@@ -24,7 +24,7 @@ export default function AboutPage() {
               <H2>
                 Manufacturing discipline
                 <br />
-                <span className="text-mg-teal">On every job, from bid to closeout</span>
+                <span className="text-mg-teal">on every job, from bid to closeout</span>
               </H2>
               <div className="mt-6 max-w-xl space-y-4 leading-7 text-mg-muted">
                 <p>
