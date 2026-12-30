@@ -13,7 +13,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mega Glass LLC | Commercial glazing & aluminum systems",
     description: "Storefronts, curtain walls and interior glazing, from estimating through installation.",
-    images: ["/images/work/hero-pinnacle.jpg"],
+    images: [{ url: "/images/og-cover.jpg", width: 1200, height: 630, alt: "Mega Glass: commercial glazing & aluminum systems" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-cover.jpg"],
   },
 };
 
